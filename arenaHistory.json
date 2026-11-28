@@ -210,14 +210,14 @@
     ]
   },
   {
-    "currentArena": "SAP Center",
+    "currentArena": "SAP Center at San Jose",
     "teamName": "San Jose Sharks",
     "league": "NHL",
     "history": [
       { "name": "San Jose Arena", "from": "1993-09-01", "to": "2001-09-30" },
       { "name": "Compaq Center", "from": "2001-10-01", "to": "2002-09-30" },
       { "name": "HP Pavilion", "from": "2002-10-01", "to": "2013-09-30" },
-      { "name": "SAP Center", "from": "2013-10-01", "to": null }
+      { "name": "SAP Center at San Jose", "from": "2013-10-01", "to": null }
     ]
   },
   {
