@@ -1,196 +1,16 @@
 [
   {
-  "id": "ncaa1_2026110701",
+  "id": "ncaa1_20261128194",
   "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "4",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-11-07T02:05:00Z"
+  "team": "Colgate Raiders",
+  "opponent": "Minnesota Duluth Bulldogs",
+  "arena": "Class of 1965 Arena",
+  "city": "Hamilton, New York",
+  "date": "2026-11-28T20:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026110802",
-  "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "0",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-11-08T00:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026111303",
-  "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "Bentley Falcons",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-11-13T02:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026111404",
-  "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "Bentley Falcons",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-11-14T02:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026112105",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Nanooks",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "Carlson Center",
-  "city": "Fairbanks, Alaska",
-  "date": "2026-11-21T04:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112206",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Nanooks",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "Carlson Center",
-  "city": "Fairbanks, Alaska",
-  "date": "2026-11-22T04:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026110707",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "6",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-11-07T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110808",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "1",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-11-08T19:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112809",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-11-28T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112910",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111411",
-  "league": "NCAA DIV 1",
-  "team": "Army Black Knights",
-  "opponent": "Sacred Heart Pioneers",
-  "arena": "Tate Rink",
-  "city": "West Point, New York",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111512",
-  "league": "NCAA DIV 1",
-  "team": "Army Black Knights",
-  "opponent": "Sacred Heart Pioneers",
-  "arena": "Tate Rink",
-  "city": "West Point, New York",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112913",
-  "league": "NCAA DIV 1",
-  "team": "Army Black Knights",
-  "opponent": "RPI Engineers",
-  "arena": "Tate Rink",
-  "city": "West Point, New York",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111414",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Ferris State Bulldogs",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-11-14T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026111515",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Ferris State Bulldogs",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-11-15T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026111416",
-  "league": "NCAA DIV 1",
-  "team": "Bemidji State Beavers",
-  "opponent": "Minnesota State Mavericks",
-  "arena": "Sanford Center",
-  "city": "Bemidji, Minnesota",
-  "date": "2026-11-14T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026111517",
-  "league": "NCAA DIV 1",
-  "team": "Bemidji State Beavers",
-  "opponent": "Minnesota State Mavericks",
-  "arena": "Sanford Center",
-  "city": "Bemidji, Minnesota",
-  "date": "2026-11-15T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112618",
-  "league": "NCAA DIV 1",
-  "team": "Bemidji State Beavers",
-  "opponent": "St. Thomas Tommies",
-  "arena": "Sanford Center",
-  "city": "Bemidji, Minnesota",
-  "date": "2026-11-26T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026110719",
-  "league": "NCAA DIV 1",
-  "team": "Bentley Falcons",
-  "opponent": "3",
-  "arena": "Bentley Arena",
-  "city": "Waltham, Massachusetts",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112820",
+  "id": "ncaa1_20261128195",
   "league": "NCAA DIV 1",
   "team": "Bentley Falcons",
   "opponent": "LIU Sharks",
@@ -200,87 +20,47 @@
 },
 
 {
-  "id": "ncaa1_2026112921",
+  "id": "ncaa1_20261128196",
   "league": "NCAA DIV 1",
-  "team": "Bentley Falcons",
-  "opponent": "LIU Sharks",
-  "arena": "Bentley Arena",
-  "city": "Waltham, Massachusetts",
-  "date": "2026-11-29T20:00:00Z"
+  "team": "New Hampshire Wildcats",
+  "opponent": "Brown Bears",
+  "arena": "Whittemore Center Arena",
+  "city": "Durham, New Hampshire",
+  "date": "2026-11-28T21:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026110622",
+  "id": "ncaa1_20261128197",
   "league": "NCAA DIV 1",
-  "team": "Boston College Eagles",
-  "opponent": "5",
-  "arena": "Conte Forum",
-  "city": "Chestnut Hill, Massachusetts",
-  "date": "2026-11-06T00:00:00Z"
+  "team": "RIT Tigers",
+  "opponent": "St. Lawrence Saints",
+  "arena": "Gene Polisseni Center",
+  "city": "Henrietta, New York",
+  "date": "2026-11-28T21:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026110723",
+  "id": "ncaa1_20261128198",
   "league": "NCAA DIV 1",
-  "team": "Boston College Eagles",
-  "opponent": "4",
-  "arena": "Conte Forum",
-  "city": "Chestnut Hill, Massachusetts",
-  "date": "2026-11-07T00:00:00Z"
+  "team": "Holy Cross Crusaders",
+  "opponent": "Air Force Falcons",
+  "arena": "Hart Center",
+  "city": "Worcester, Massachusetts",
+  "date": "2026-11-28T22:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026111524",
+  "id": "ncaa1_20261128199",
   "league": "NCAA DIV 1",
-  "team": "Boston College Eagles",
-  "opponent": "UMass Minutemen",
-  "arena": "Conte Forum",
-  "city": "Chestnut Hill, Massachusetts",
-  "date": "2026-11-15T00:00:00Z"
+  "team": "Union Garnet Chargers",
+  "opponent": "Ohio State Buckeyes",
+  "arena": "Achilles Rink",
+  "city": "Schenectady, New York",
+  "date": "2026-11-28T22:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026111125",
-  "league": "NCAA DIV 1",
-  "team": "Boston University Terriers",
-  "opponent": "Harvard Crimson",
-  "arena": "Agganis Arena",
-  "city": "Boston, Massachusetts",
-  "date": "2026-11-11T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111926",
-  "league": "NCAA DIV 1",
-  "team": "Boston University Terriers",
-  "opponent": "Quinnipiac Bobcats",
-  "arena": "Agganis Arena",
-  "city": "Boston, Massachusetts",
-  "date": "2026-11-19T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112127",
-  "league": "NCAA DIV 1",
-  "team": "Boston University Terriers",
-  "opponent": "Merrimack Warriors",
-  "arena": "Agganis Arena",
-  "city": "Boston, Massachusetts",
-  "date": "2026-11-21T23:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112728",
-  "league": "NCAA DIV 1",
-  "team": "Boston University Terriers",
-  "opponent": "Denver Pioneers",
-  "arena": "Agganis Arena",
-  "city": "Boston, Massachusetts",
-  "date": "2026-11-27T23:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112829",
+  "id": "ncaa1_20261128200",
   "league": "NCAA DIV 1",
   "team": "Boston University Terriers",
   "opponent": "Denver Pioneers",
@@ -290,207 +70,147 @@
 },
 
 {
-  "id": "ncaa1_2026110730",
+  "id": "ncaa1_20261129201",
   "league": "NCAA DIV 1",
-  "team": "Bowling Green Falcons",
-  "opponent": "2",
-  "arena": "Slater Family Ice Arena",
-  "city": "Bowling Green, Ohio",
-  "date": "2026-11-07T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026110731",
-  "league": "NCAA DIV 1",
-  "team": "Bowling Green Falcons",
-  "opponent": "3",
-  "arena": "Slater Family Ice Arena",
-  "city": "Bowling Green, Ohio",
-  "date": "2026-11-07T23:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112132",
-  "league": "NCAA DIV 1",
-  "team": "Bowling Green Falcons",
-  "opponent": "Augustana Vikings",
-  "arena": "Slater Family Ice Arena",
-  "city": "Bowling Green, Ohio",
-  "date": "2026-11-21T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112833",
-  "league": "NCAA DIV 1",
-  "team": "Bowling Green Falcons",
-  "opponent": "Maryville Saints",
-  "arena": "Slater Family Ice Arena",
-  "city": "Bowling Green, Ohio",
-  "date": "2026-11-28T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026111434",
-  "league": "NCAA DIV 1",
-  "team": "Brown Bears",
-  "opponent": "Cornell Big Red",
-  "arena": "Meehan Auditorium",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111435",
-  "league": "NCAA DIV 1",
-  "team": "Brown Bears",
-  "opponent": "Colgate Raiders",
-  "arena": "Meehan Auditorium",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-14T23:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112536",
-  "league": "NCAA DIV 1",
-  "team": "Brown Bears",
-  "opponent": "Northeastern Huskies",
-  "arena": "Meehan Auditorium",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-25T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112237",
-  "league": "NCAA DIV 1",
-  "team": "Canisius Golden Griffins",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "LECOM Harborcenter",
-  "city": "Buffalo, New York",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110738",
-  "league": "NCAA DIV 1",
-  "team": "Clarkson Golden Knights",
-  "opponent": "2",
-  "arena": "Cheel Arena",
-  "city": "Potsdam, New York",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110839",
-  "league": "NCAA DIV 1",
-  "team": "Clarkson Golden Knights",
-  "opponent": "0",
-  "arena": "Cheel Arena",
-  "city": "Potsdam, New York",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110740",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "2",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110841",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "4",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112142",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "St. Lawrence Saints",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112243",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "Clarkson Golden Knights",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-11-22T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026112844",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "vs. Connecticut",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112945",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "vs. TBD",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
+  "team": "Arizona State Sun Devils",
+  "opponent": "Alaska Anchorage Seawolves",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
   "date": "2026-11-29T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026110746",
+  "id": "ncaa1_20261129202",
   "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
-  "opponent": "2",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-11-07T02:00:00Z"
+  "team": "Army Black Knights",
+  "opponent": "RPI Engineers",
+  "arena": "Tate Rink",
+  "city": "West Point, New York",
+  "date": "2026-11-29T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026112147",
+  "id": "ncaa1_20261129203",
   "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
+  "team": "UConn Huskies",
+  "opponent": "Providence Friars",
+  "arena": "Toscano Family Ice Forum",
+  "city": "Storrs, Connecticut",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129204",
+  "league": "NCAA DIV 1",
+  "team": "Cornell Big Red",
+  "opponent": "Maine Black Bears",
+  "arena": "Lynah Rink",
+  "city": "Ithaca, New York",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129205",
+  "league": "NCAA DIV 1",
+  "team": "Michigan Wolverines",
+  "opponent": "Ferris State Bulldogs",
+  "arena": "Yost Ice Arena",
+  "city": "Ann Arbor, Michigan",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129206",
+  "league": "NCAA DIV 1",
+  "team": "Omaha Mavericks",
+  "opponent": "Yale Bulldogs",
+  "arena": "Baxter Arena",
+  "city": "Omaha, Nebraska",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129207",
+  "league": "NCAA DIV 1",
+  "team": "Robert Morris Colonials",
+  "opponent": "Niagara Purple Eagles",
+  "arena": "Clearview Arena",
+  "city": "Neville Township, Pennsylvania",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129208",
+  "league": "NCAA DIV 1",
+  "team": "St. Thomas Tommies",
+  "opponent": "Bemidji State Beavers",
+  "arena": "St. Thomas Ice Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2026-11-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261129209",
+  "league": "NCAA DIV 1",
+  "team": "Stonehill Skyhawks",
   "opponent": "Miami Redhawks",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-11-21T02:00:00Z"
+  "arena": "Bridgewater Ice Arena",
+  "city": "Easton, Massachusetts",
+  "date": "2026-11-29T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026112248",
+  "id": "ncaa1_20261129210",
   "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
-  "opponent": "Miami Redhawks",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-11-22T01:00:00Z"
+  "team": "Vermont Catamounts",
+  "opponent": "St. Cloud State Huskies",
+  "arena": "Gutterson Fieldhouse",
+  "city": "Burlington, Vermont",
+  "date": "2026-11-29T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026112849",
+  "id": "ncaa1_20261129211",
   "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
-  "opponent": "Alaska Nanooks",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-11-28T02:00:00Z"
+  "team": "Wisconsin Badgers",
+  "opponent": "Canisius Golden Griffins",
+  "arena": "Kohl Center",
+  "city": "Madison, Wisconsin",
+  "date": "2026-11-29T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026112950",
+  "id": "ncaa1_20261129212",
+  "league": "NCAA DIV 1",
+  "team": "Minnesota State Mavericks",
+  "opponent": "Minnesota Golden Gophers",
+  "arena": "Mayo Clinic Health System Event Center",
+  "city": "Mankato, Minnesota",
+  "date": "2026-11-29T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_20261129213",
+  "league": "NCAA DIV 1",
+  "team": "North Dakota Fighting Hawks",
+  "opponent": "Lindenwood Lions",
+  "arena": "Ralph Engelstad Arena",
+  "city": "Grand Forks, North Dakota",
+  "date": "2026-11-29T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_20261129214",
+  "league": "NCAA DIV 1",
+  "team": "Clarkson Golden Knights",
+  "opponent": "Merrimack Warriors",
+  "arena": "Cheel Arena",
+  "city": "Potsdam, New York",
+  "date": "2026-11-29T00:30:00Z"
+},
+
+{
+  "id": "ncaa1_20261129215",
   "league": "NCAA DIV 1",
   "team": "Colorado College Tigers",
   "opponent": "Alaska Nanooks",
@@ -500,127 +220,7 @@
 },
 
 {
-  "id": "ncaa1_2026110751",
-  "league": "NCAA DIV 1",
-  "team": "UConn Huskies",
-  "opponent": "8",
-  "arena": "Toscano Family Ice Forum",
-  "city": "Storrs, Connecticut",
-  "date": "2026-11-07T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111452",
-  "league": "NCAA DIV 1",
-  "team": "UConn Huskies",
-  "opponent": "Northeastern Huskies",
-  "arena": "Toscano Family Ice Forum",
-  "city": "Storrs, Connecticut",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112053",
-  "league": "NCAA DIV 1",
-  "team": "UConn Huskies",
-  "opponent": "New Hampshire Wildcats",
-  "arena": "Toscano Family Ice Forum",
-  "city": "Storrs, Connecticut",
-  "date": "2026-11-20T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112854",
-  "league": "NCAA DIV 1",
-  "team": "UConn Huskies",
-  "opponent": "vs. Colgate",
-  "arena": "Toscano Family Ice Forum",
-  "city": "Storrs, Connecticut",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112955",
-  "league": "NCAA DIV 1",
-  "team": "UConn Huskies",
-  "opponent": "vs. TBD",
-  "arena": "Toscano Family Ice Forum",
-  "city": "Storrs, Connecticut",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110756",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "4",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110857",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "2",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112158",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "Clarkson Golden Knights",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112259",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "St. Lawrence Saints",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110160",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "0",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-11-01T20:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110761",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "2",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110862",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "1",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112963",
+  "id": "ncaa1_20261129216",
   "league": "NCAA DIV 1",
   "team": "Dartmouth Big Green",
   "opponent": "Northeastern Huskies",
@@ -630,107 +230,17 @@
 },
 
 {
-  "id": "ncaa1_2026111464",
+  "id": "ncaa1_20261129217",
   "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "Lindenwood Lions",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-11-14T02:00:00Z"
+  "team": "Bentley Falcons",
+  "opponent": "LIU Sharks",
+  "arena": "Bentley Arena",
+  "city": "Waltham, Massachusetts",
+  "date": "2026-11-29T20:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026111565",
-  "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "Lindenwood Lions",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-11-15T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112166",
-  "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "St. Thomas Tommies",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-11-21T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112267",
-  "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "St. Thomas Tommies",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-11-22T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110768",
-  "league": "NCAA DIV 1",
-  "team": "Ferris State Bulldogs",
-  "opponent": "1",
-  "arena": "Ewigleben Ice Arena",
-  "city": "Big Rapids, Michigan",
-  "date": "2026-11-07T23:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112169",
-  "league": "NCAA DIV 1",
-  "team": "Ferris State Bulldogs",
-  "opponent": "Northern Michigan Wildcats",
-  "arena": "Ewigleben Ice Arena",
-  "city": "Big Rapids, Michigan",
-  "date": "2026-11-21T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026110770",
-  "league": "NCAA DIV 1",
-  "team": "Harvard Crimson",
-  "opponent": "1",
-  "arena": "Bright-Landry Hockey Center",
-  "city": "Cambridge, Massachusetts",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110871",
-  "league": "NCAA DIV 1",
-  "team": "Harvard Crimson",
-  "opponent": "4",
-  "arena": "Bright-Landry Hockey Center",
-  "city": "Cambridge, Massachusetts",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112572",
-  "league": "NCAA DIV 1",
-  "team": "Harvard Crimson",
-  "opponent": "Bentley Falcons",
-  "arena": "Bright-Landry Hockey Center",
-  "city": "Cambridge, Massachusetts",
-  "date": "2026-11-25T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112873",
-  "league": "NCAA DIV 1",
-  "team": "Harvard Crimson",
-  "opponent": "Dartmouth Big Green",
-  "arena": "Bright-Landry Hockey Center",
-  "city": "Cambridge, Massachusetts",
-  "date": "2026-11-28T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026112974",
+  "id": "ncaa1_20261129218",
   "league": "NCAA DIV 1",
   "team": "Harvard Crimson",
   "opponent": "Boston College Eagles",
@@ -740,807 +250,7 @@
 },
 
 {
-  "id": "ncaa1_2026110875",
-  "league": "NCAA DIV 1",
-  "team": "Holy Cross Crusaders",
-  "opponent": "5",
-  "arena": "Hart Center",
-  "city": "Worcester, Massachusetts",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112876",
-  "league": "NCAA DIV 1",
-  "team": "Holy Cross Crusaders",
-  "opponent": "Air Force Falcons",
-  "arena": "Hart Center",
-  "city": "Worcester, Massachusetts",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110677",
-  "league": "NCAA DIV 1",
-  "team": "Lake Superior State Lakers",
-  "opponent": "0",
-  "arena": "Taffy Abel Arena",
-  "city": "Sault Ste. Marie, Michigan",
-  "date": "2026-11-06T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026110778",
-  "league": "NCAA DIV 1",
-  "team": "Lake Superior State Lakers",
-  "opponent": "4",
-  "arena": "Taffy Abel Arena",
-  "city": "Sault Ste. Marie, Michigan",
-  "date": "2026-11-07T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112179",
-  "league": "NCAA DIV 1",
-  "team": "Lake Superior State Lakers",
-  "opponent": "Bemidji State Beavers",
-  "arena": "Taffy Abel Arena",
-  "city": "Sault Ste. Marie, Michigan",
-  "date": "2026-11-21T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026112180",
-  "league": "NCAA DIV 1",
-  "team": "Lindenwood Lions",
-  "opponent": "LIU Sharks",
-  "arena": "Centene Community Ice Center",
-  "city": "Maryland Heights, Missouri",
-  "date": "2026-11-21T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110781",
-  "league": "NCAA DIV 1",
-  "team": "LIU Sharks",
-  "opponent": "5",
-  "arena": "Northwell Health Ice Center",
-  "city": "Brookville, New York",
-  "date": "2026-11-07T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026110882",
-  "league": "NCAA DIV 1",
-  "team": "LIU Sharks",
-  "opponent": "3",
-  "arena": "Northwell Health Ice Center",
-  "city": "Brookville, New York",
-  "date": "2026-11-08T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026110783",
-  "league": "NCAA DIV 1",
-  "team": "Maine Black Bears",
-  "opponent": "2",
-  "arena": "Harold Alfond Sports Arena",
-  "city": "Orono, Maine",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110884",
-  "league": "NCAA DIV 1",
-  "team": "Maine Black Bears",
-  "opponent": "0",
-  "arena": "Harold Alfond Sports Arena",
-  "city": "Orono, Maine",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112185",
-  "league": "NCAA DIV 1",
-  "team": "Maine Black Bears",
-  "opponent": "Boston College Eagles",
-  "arena": "Harold Alfond Sports Arena",
-  "city": "Orono, Maine",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112286",
-  "league": "NCAA DIV 1",
-  "team": "Maine Black Bears",
-  "opponent": "Boston College Eagles",
-  "arena": "Harold Alfond Sports Arena",
-  "city": "Orono, Maine",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110787",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "3",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-11-07T00:15:00Z"
-},
-
-{
-  "id": "ncaa1_2026111488",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "Union Garnet Chargers",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-11-14T00:15:00Z"
-},
-
-{
-  "id": "ncaa1_2026111489",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "RPI Engineers",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-11-14T21:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026112190",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "Vermont Catamounts",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-11-21T00:15:00Z"
-},
-
-{
-  "id": "ncaa1_2026111491",
-  "league": "NCAA DIV 1",
-  "team": "UMass Minutemen",
-  "opponent": "Boston College Eagles",
-  "arena": "Mullins Center",
-  "city": "Amherst, Massachusetts",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112092",
-  "league": "NCAA DIV 1",
-  "team": "UMass Minutemen",
-  "opponent": "Providence Friars",
-  "arena": "Mullins Center",
-  "city": "Amherst, Massachusetts",
-  "date": "2026-11-20T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110793",
-  "league": "NCAA DIV 1",
-  "team": "Merrimack Warriors",
-  "opponent": "2",
-  "arena": "Lawler Rink",
-  "city": "North Andover, Massachusetts",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111594",
-  "league": "NCAA DIV 1",
-  "team": "Merrimack Warriors",
-  "opponent": "Providence Friars",
-  "arena": "Lawler Rink",
-  "city": "North Andover, Massachusetts",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026112195",
-  "league": "NCAA DIV 1",
-  "team": "Merrimack Warriors",
-  "opponent": "Boston University Terriers",
-  "arena": "Lawler Rink",
-  "city": "North Andover, Massachusetts",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026111496",
-  "league": "NCAA DIV 1",
-  "team": "Miami Redhawks",
-  "opponent": "Omaha Mavericks",
-  "arena": "Goggin Ice Center",
-  "city": "Oxford, Ohio",
-  "date": "2026-11-14T00:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026110797",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "6",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026110798",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "0",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-11-07T21:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026112199",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "Michigan Wolverines",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-11-21T23:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107100",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Tech Huskies",
-  "opponent": "2",
-  "arena": "John MacInnes Student Ice Arena",
-  "city": "Houghton, Michigan",
-  "date": "2026-11-07T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261114101",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Tech Huskies",
-  "opponent": "Lake Superior State Lakers",
-  "arena": "John MacInnes Student Ice Arena",
-  "city": "Houghton, Michigan",
-  "date": "2026-11-14T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261114102",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Penn State Nittany Lions",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115103",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Penn State Nittany Lions",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121104",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Michigan State Spartans",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128105",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Ferris State Bulldogs",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129106",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Ferris State Bulldogs",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107107",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Duluth Bulldogs",
-  "opponent": "3",
-  "arena": "AMSOIL Arena",
-  "city": "Duluth, Minnesota",
-  "date": "2026-11-07T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261108108",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Duluth Bulldogs",
-  "opponent": "1",
-  "arena": "AMSOIL Arena",
-  "city": "Duluth, Minnesota",
-  "date": "2026-11-08T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261121109",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Duluth Bulldogs",
-  "opponent": "Arizona State Sun Devils",
-  "arena": "AMSOIL Arena",
-  "city": "Duluth, Minnesota",
-  "date": "2026-11-21T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261129110",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Duluth Bulldogs",
-  "opponent": "vs. TBD",
-  "arena": "AMSOIL Arena",
-  "city": "Duluth, Minnesota",
-  "date": "2026-11-29T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121111",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota State Mavericks",
-  "opponent": "Michigan Tech Huskies",
-  "arena": "Mayo Clinic Health System Event Center",
-  "city": "Mankato, Minnesota",
-  "date": "2026-11-21T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261122112",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota State Mavericks",
-  "opponent": "Michigan Tech Huskies",
-  "arena": "Mayo Clinic Health System Event Center",
-  "city": "Mankato, Minnesota",
-  "date": "2026-11-22T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261129113",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota State Mavericks",
-  "opponent": "Minnesota Golden Gophers",
-  "arena": "Mayo Clinic Health System Event Center",
-  "city": "Mankato, Minnesota",
-  "date": "2026-11-29T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261106114",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Golden Gophers",
-  "opponent": "1",
-  "arena": "3M Arena at Mariucci",
-  "city": "Minneapolis, Minnesota",
-  "date": "2026-11-06T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108115",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Golden Gophers",
-  "opponent": "6",
-  "arena": "3M Arena at Mariucci",
-  "city": "Minneapolis, Minnesota",
-  "date": "2026-11-08T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114116",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Golden Gophers",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "3M Arena at Mariucci",
-  "city": "Minneapolis, Minnesota",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115117",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Golden Gophers",
-  "opponent": "Alaska Anchorage Seawolves",
-  "arena": "3M Arena at Mariucci",
-  "city": "Minneapolis, Minnesota",
-  "date": "2026-11-15T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261127118",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota Golden Gophers",
-  "opponent": "Minnesota State Mavericks",
-  "arena": "3M Arena at Mariucci",
-  "city": "Minneapolis, Minnesota",
-  "date": "2026-11-27T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108119",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "4",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114120",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "RPI Engineers",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115121",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "Union Garnet Chargers",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121122",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "UConn Huskies",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-11-21T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128123",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "Brown Bears",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-11-28T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114124",
-  "league": "NCAA DIV 1",
-  "team": "Niagara Purple Eagles",
-  "opponent": "Holy Cross Crusaders",
-  "arena": "Dwyer Arena",
-  "city": "Lewiston, New York",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121125",
-  "league": "NCAA DIV 1",
-  "team": "Niagara Purple Eagles",
-  "opponent": "Canisius Golden Griffins",
-  "arena": "Dwyer Arena",
-  "city": "Lewiston, New York",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261125126",
-  "league": "NCAA DIV 1",
-  "team": "Niagara Purple Eagles",
-  "opponent": "Canisius Golden Griffins",
-  "arena": "Dwyer Arena",
-  "city": "Lewiston, New York",
-  "date": "2026-11-25T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107127",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "2",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-07T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261108128",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "1",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-08T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261121129",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "St. Cloud State Huskies",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-21T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261122130",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "St. Cloud State Huskies",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-22T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261128131",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "Lindenwood Lions",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-28T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261129132",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "Lindenwood Lions",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-11-29T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261107133",
-  "league": "NCAA DIV 1",
-  "team": "Northern Michigan Wildcats",
-  "opponent": "1",
-  "arena": "Berry Events Center",
-  "city": "Marquette, Michigan",
-  "date": "2026-11-07T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261107134",
-  "league": "NCAA DIV 1",
-  "team": "Northern Michigan Wildcats",
-  "opponent": "3",
-  "arena": "Berry Events Center",
-  "city": "Marquette, Michigan",
-  "date": "2026-11-07T23:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261114135",
-  "league": "NCAA DIV 1",
-  "team": "Northern Michigan Wildcats",
-  "opponent": "Bowling Green Falcons",
-  "arena": "Berry Events Center",
-  "city": "Marquette, Michigan",
-  "date": "2026-11-14T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_20261113136",
-  "league": "NCAA DIV 1",
-  "team": "Notre Dame Fighting Irish",
-  "opponent": "Michigan State Spartans",
-  "arena": "Compton Family Ice Arena",
-  "city": "Notre Dame, Indiana",
-  "date": "2026-11-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114137",
-  "league": "NCAA DIV 1",
-  "team": "Notre Dame Fighting Irish",
-  "opponent": "Michigan State Spartans",
-  "arena": "Compton Family Ice Arena",
-  "city": "Notre Dame, Indiana",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261124138",
-  "league": "NCAA DIV 1",
-  "team": "Notre Dame Fighting Irish",
-  "opponent": "Bowling Green Falcons",
-  "arena": "Compton Family Ice Arena",
-  "city": "Notre Dame, Indiana",
-  "date": "2026-11-24T23:30:00Z"
-},
-
-{
-  "id": "ncaa1_20261127139",
-  "league": "NCAA DIV 1",
-  "team": "Notre Dame Fighting Irish",
-  "opponent": "Boston College Eagles",
-  "arena": "Compton Family Ice Arena",
-  "city": "Notre Dame, Indiana",
-  "date": "2026-11-27T20:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261102140",
-  "league": "NCAA DIV 1",
-  "team": "Ohio State Buckeyes",
-  "opponent": "5",
-  "arena": "Value City Arena",
-  "city": "Columbus, Ohio",
-  "date": "2026-11-02T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_20261120141",
-  "league": "NCAA DIV 1",
-  "team": "Ohio State Buckeyes",
-  "opponent": "Notre Dame Fighting Irish",
-  "arena": "Value City Arena",
-  "city": "Columbus, Ohio",
-  "date": "2026-11-20T23:30:00Z"
-},
-
-{
-  "id": "ncaa1_20261121142",
-  "league": "NCAA DIV 1",
-  "team": "Ohio State Buckeyes",
-  "opponent": "Notre Dame Fighting Irish",
-  "arena": "Value City Arena",
-  "city": "Columbus, Ohio",
-  "date": "2026-11-21T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107143",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "2",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-07T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108144",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "3",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-08T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121145",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "Western Michigan Broncos",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-21T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261122146",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "Western Michigan Broncos",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-22T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128147",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "Yale Bulldogs",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129148",
-  "league": "NCAA DIV 1",
-  "team": "Omaha Mavericks",
-  "opponent": "Yale Bulldogs",
-  "arena": "Baxter Arena",
-  "city": "Omaha, Nebraska",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107149",
-  "league": "NCAA DIV 1",
-  "team": "Penn State Nittany Lions",
-  "opponent": "5",
-  "arena": "Pegula Ice Arena",
-  "city": "University Park, Pennsylvania",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108150",
-  "league": "NCAA DIV 1",
-  "team": "Penn State Nittany Lions",
-  "opponent": "4",
-  "arena": "Pegula Ice Arena",
-  "city": "University Park, Pennsylvania",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261127151",
-  "league": "NCAA DIV 1",
-  "team": "Penn State Nittany Lions",
-  "opponent": "Princeton Tigers",
-  "arena": "Pegula Ice Arena",
-  "city": "University Park, Pennsylvania",
-  "date": "2026-11-27T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114152",
-  "league": "NCAA DIV 1",
-  "team": "Princeton Tigers",
-  "opponent": "Harvard Crimson",
-  "arena": "Hobey Baker Rink",
-  "city": "Princeton, New Jersey",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115153",
-  "league": "NCAA DIV 1",
-  "team": "Princeton Tigers",
-  "opponent": "Dartmouth Big Green",
-  "arena": "Hobey Baker Rink",
-  "city": "Princeton, New Jersey",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261122154",
-  "league": "NCAA DIV 1",
-  "team": "Princeton Tigers",
-  "opponent": "Air Force Falcons",
-  "arena": "Hobey Baker Rink",
-  "city": "Princeton, New Jersey",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129155",
+  "id": "ncaa1_20261129219",
   "league": "NCAA DIV 1",
   "team": "Princeton Tigers",
   "opponent": "Quinnipiac Bobcats",
@@ -1550,696 +260,26 @@
 },
 
 {
-  "id": "ncaa1_20261106156",
-  "league": "NCAA DIV 1",
-  "team": "Providence Friars",
-  "opponent": "6",
-  "arena": "Schneider Arena",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114157",
-  "league": "NCAA DIV 1",
-  "team": "Providence Friars",
-  "opponent": "Merrimack Warriors",
-  "arena": "Schneider Arena",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121158",
-  "league": "NCAA DIV 1",
-  "team": "Providence Friars",
-  "opponent": "UMass Minutemen",
-  "arena": "Schneider Arena",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-21T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129159",
-  "league": "NCAA DIV 1",
-  "team": "Providence Friars",
-  "opponent": "vs. TBD",
-  "arena": "Schneider Arena",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114160",
-  "league": "NCAA DIV 1",
-  "team": "Quinnipiac Bobcats",
-  "opponent": "Dartmouth Big Green",
-  "arena": "M&T Bank Arena",
-  "city": "Hamden, Connecticut",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115161",
-  "league": "NCAA DIV 1",
-  "team": "Quinnipiac Bobcats",
-  "opponent": "Harvard Crimson",
-  "arena": "M&T Bank Arena",
-  "city": "Hamden, Connecticut",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121162",
-  "league": "NCAA DIV 1",
-  "team": "Quinnipiac Bobcats",
-  "opponent": "Holy Cross Crusaders",
-  "arena": "M&T Bank Arena",
-  "city": "Hamden, Connecticut",
-  "date": "2026-11-21T20:30:00Z"
-},
-
-{
-  "id": "ncaa1_20261114163",
-  "league": "NCAA DIV 1",
-  "team": "RIT Tigers",
-  "opponent": "Canisius Golden Griffins",
-  "arena": "Gene Polisseni Center",
-  "city": "Henrietta, New York",
-  "date": "2026-11-14T22:05:00Z"
-},
-
-{
-  "id": "ncaa1_20261121164",
-  "league": "NCAA DIV 1",
-  "team": "RPI Engineers",
-  "opponent": "Brown Bears",
-  "arena": "Houston Field House",
-  "city": "Troy, New York",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261122165",
-  "league": "NCAA DIV 1",
-  "team": "RPI Engineers",
-  "opponent": "Yale Bulldogs",
-  "arena": "Houston Field House",
-  "city": "Troy, New York",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128166",
-  "league": "NCAA DIV 1",
-  "team": "RPI Engineers",
-  "opponent": "Army Black Knights",
-  "arena": "Houston Field House",
-  "city": "Troy, New York",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128167",
-  "league": "NCAA DIV 1",
-  "team": "Robert Morris Colonials",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Clearview Arena",
-  "city": "Neville Township, Pennsylvania",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129168",
-  "league": "NCAA DIV 1",
-  "team": "Robert Morris Colonials",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Clearview Arena",
-  "city": "Neville Township, Pennsylvania",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107169",
-  "league": "NCAA DIV 1",
-  "team": "Sacred Heart Pioneers",
-  "opponent": "2",
-  "arena": "Martire Family Arena",
-  "city": "Fairfield, Connecticut",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121170",
-  "league": "NCAA DIV 1",
-  "team": "Sacred Heart Pioneers",
-  "opponent": "Robert Morris Colonials",
-  "arena": "Martire Family Arena",
-  "city": "Fairfield, Connecticut",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114171",
-  "league": "NCAA DIV 1",
-  "team": "St. Cloud State Huskies",
-  "opponent": "Minnesota Duluth Bulldogs",
-  "arena": "Herb Brooks National Hockey Center",
-  "city": "St. Cloud, Minnesota",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115172",
-  "league": "NCAA DIV 1",
-  "team": "St. Cloud State Huskies",
-  "opponent": "Minnesota Duluth Bulldogs",
-  "arena": "Herb Brooks National Hockey Center",
-  "city": "St. Cloud, Minnesota",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107173",
-  "league": "NCAA DIV 1",
-  "team": "St. Lawrence Saints",
-  "opponent": "2",
-  "arena": "Appleton Arena",
-  "city": "Canton, New York",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108174",
-  "league": "NCAA DIV 1",
-  "team": "St. Lawrence Saints",
-  "opponent": "1",
-  "arena": "Appleton Arena",
-  "city": "Canton, New York",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107175",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "2",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-11-07T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108176",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "4",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114177",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "North Dakota Fighting Hawks",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115178",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "North Dakota Fighting Hawks",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129179",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "Bemidji State Beavers",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261107180",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "2",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261108181",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "3",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261120182",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "Northeastern Huskies",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-20T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121183",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "Northeastern Huskies",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128184",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "Miami Redhawks",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129185",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "Miami Redhawks",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121186",
-  "league": "NCAA DIV 1",
-  "team": "Union Garnet Chargers",
-  "opponent": "Yale Bulldogs",
-  "arena": "Achilles Rink",
-  "city": "Schenectady, New York",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261122187",
-  "league": "NCAA DIV 1",
-  "team": "Union Garnet Chargers",
-  "opponent": "Brown Bears",
-  "arena": "Achilles Rink",
-  "city": "Schenectady, New York",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128188",
-  "league": "NCAA DIV 1",
-  "team": "Union Garnet Chargers",
-  "opponent": "Ohio State Buckeyes",
-  "arena": "Achilles Rink",
-  "city": "Schenectady, New York",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114189",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "Maine Black Bears",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261128190",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "St. Cloud State Huskies",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129191",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "St. Cloud State Huskies",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114192",
-  "league": "NCAA DIV 1",
-  "team": "Western Michigan Broncos",
-  "opponent": "Colorado College Tigers",
-  "arena": "Lawson Arena",
-  "city": "Kalamazoo, Michigan",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261114193",
-  "league": "NCAA DIV 1",
-  "team": "Wisconsin Badgers",
-  "opponent": "Ohio State Buckeyes",
-  "arena": "Kohl Center",
-  "city": "Madison, Wisconsin",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261115194",
-  "league": "NCAA DIV 1",
-  "team": "Wisconsin Badgers",
-  "opponent": "Ohio State Buckeyes",
-  "arena": "Kohl Center",
-  "city": "Madison, Wisconsin",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261121195",
-  "league": "NCAA DIV 1",
-  "team": "Wisconsin Badgers",
-  "opponent": "Penn State Nittany Lions",
-  "arena": "Kohl Center",
-  "city": "Madison, Wisconsin",
-  "date": "2026-11-21T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261122196",
-  "league": "NCAA DIV 1",
-  "team": "Wisconsin Badgers",
-  "opponent": "Penn State Nittany Lions",
-  "arena": "Kohl Center",
-  "city": "Madison, Wisconsin",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261129197",
+  "id": "ncaa1_20261129220",
   "league": "NCAA DIV 1",
   "team": "Wisconsin Badgers",
   "opponent": "Canisius Golden Griffins",
   "arena": "Kohl Center",
   "city": "Madison, Wisconsin",
-  "date": "2026-11-29T00:00:00Z"
+  "date": "2026-11-29T23:00:00Z"
 },
 
-{
-  "id": "ncaa1_20261114198",
-  "league": "NCAA DIV 1",
-  "team": "Yale Bulldogs",
-  "opponent": "Colgate Raiders",
-  "arena": "Ingalls Rink",
-  "city": "New Haven, Connecticut",
-  "date": "2026-11-14T00:00:00Z"
-},
+
+
+
+
+
+
+
+
 
 {
-  "id": "ncaa1_20261115199",
-  "league": "NCAA DIV 1",
-  "team": "Yale Bulldogs",
-  "opponent": "Cornell Big Red",
-  "arena": "Ingalls Rink",
-  "city": "New Haven, Connecticut",
-  "date": "2026-11-15T00:00:00Z"
-},
-  {
-  "id": "ncaa1_2026120501",
-  "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-12-05T02:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026120602",
-  "league": "NCAA DIV 1",
-  "team": "Air Force Falcons",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Cadet Ice Arena",
-  "city": "USAF Academy, Colorado",
-  "date": "2026-12-06T00:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026120503",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Anchorage Seawolves",
-  "opponent": "Alaska Nanooks",
-  "arena": "Avis Alaska Sports Complex",
-  "city": "Anchorage, Alaska",
-  "date": "2026-12-05T04:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120604",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Anchorage Seawolves",
-  "opponent": "Alaska Nanooks",
-  "arena": "Avis Alaska Sports Complex",
-  "city": "Anchorage, Alaska",
-  "date": "2026-12-06T03:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121205",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Anchorage Seawolves",
-  "opponent": "LIU Sharks",
-  "arena": "Avis Alaska Sports Complex",
-  "city": "Anchorage, Alaska",
-  "date": "2026-12-12T04:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121306",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Anchorage Seawolves",
-  "opponent": "LIU Sharks",
-  "arena": "Avis Alaska Sports Complex",
-  "city": "Anchorage, Alaska",
-  "date": "2026-12-13T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2027010107",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Anchorage Seawolves",
-  "opponent": "Colorado College Tigers",
-  "arena": "Avis Alaska Sports Complex",
-  "city": "Anchorage, Alaska",
-  "date": "2027-01-01T03:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121208",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Nanooks",
-  "opponent": "Union Garnet Chargers",
-  "arena": "Carlson Center",
-  "city": "Fairbanks, Alaska",
-  "date": "2026-12-12T04:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121309",
-  "league": "NCAA DIV 1",
-  "team": "Alaska Nanooks",
-  "opponent": "Union Garnet Chargers",
-  "arena": "Carlson Center",
-  "city": "Fairbanks, Alaska",
-  "date": "2026-12-13T04:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120510",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Colorado College Tigers",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-12-05T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120611",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Colorado College Tigers",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121212",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Western Michigan Broncos",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-12-12T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121313",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "Western Michigan Broncos",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123114",
-  "league": "NCAA DIV 1",
-  "team": "Arizona State Sun Devils",
-  "opponent": "vs. TBD",
-  "arena": "Mullett Arena",
-  "city": "Tempe, Arizona",
-  "date": "2026-12-31T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120515",
-  "league": "NCAA DIV 1",
-  "team": "Army Black Knights",
-  "opponent": "Bentley Falcons",
-  "arena": "Tate Rink",
-  "city": "West Point, New York",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123016",
-  "league": "NCAA DIV 1",
-  "team": "Army Black Knights",
-  "opponent": "vs. TBD",
-  "arena": "Tate Rink",
-  "city": "West Point, New York",
-  "date": "2026-12-30T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120517",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Bemidji State Beavers",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-12-05T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120618",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Bemidji State Beavers",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-12-06T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121919",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Alaska Nanooks",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-12-19T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026122020",
-  "league": "NCAA DIV 1",
-  "team": "Augustana Vikings",
-  "opponent": "Alaska Nanooks",
-  "arena": "Midco Arena",
-  "city": "Sioux Falls, South Dakota",
-  "date": "2026-12-20T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121221",
-  "league": "NCAA DIV 1",
-  "team": "Bemidji State Beavers",
-  "opponent": "Michigan Tech Huskies",
-  "arena": "Sanford Center",
-  "city": "Bemidji, Minnesota",
-  "date": "2026-12-12T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121322",
-  "league": "NCAA DIV 1",
-  "team": "Bemidji State Beavers",
-  "opponent": "Michigan Tech Huskies",
-  "arena": "Sanford Center",
-  "city": "Bemidji, Minnesota",
-  "date": "2026-12-13T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120523",
-  "league": "NCAA DIV 1",
-  "team": "Boston College Eagles",
-  "opponent": "UMass Lowell River Hawks",
-  "arena": "Conte Forum",
-  "city": "Chestnut Hill, Massachusetts",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121224",
-  "league": "NCAA DIV 1",
-  "team": "Boston University Terriers",
-  "opponent": "Northeastern Huskies",
-  "arena": "Agganis Arena",
-  "city": "Boston, Massachusetts",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121225",
-  "league": "NCAA DIV 1",
-  "team": "Bowling Green Falcons",
-  "opponent": "Ferris State Bulldogs",
-  "arena": "Slater Family Ice Arena",
-  "city": "Bowling Green, Ohio",
-  "date": "2026-12-12T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120226",
+  "id": "ncaa1_2026120201",
   "league": "NCAA DIV 1",
   "team": "Brown Bears",
   "opponent": "Sacred Heart Pioneers",
@@ -2249,477 +289,7 @@
 },
 
 {
-  "id": "ncaa1_2026120627",
-  "league": "NCAA DIV 1",
-  "team": "Brown Bears",
-  "opponent": "Stonehill Skyhawks",
-  "arena": "Meehan Auditorium",
-  "city": "Providence, Rhode Island",
-  "date": "2026-12-06T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120528",
-  "league": "NCAA DIV 1",
-  "team": "Canisius Golden Griffins",
-  "opponent": "Robert Morris Colonials",
-  "arena": "LECOM Harborcenter",
-  "city": "Buffalo, New York",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120529",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "RIT Tigers",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120530",
-  "league": "NCAA DIV 1",
-  "team": "Colgate Raiders",
-  "opponent": "Boston University Terriers",
-  "arena": "Class of 1965 Arena",
-  "city": "Hamilton, New York",
-  "date": "2026-12-05T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121231",
-  "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
-  "opponent": "St. Thomas Tommies",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-12-12T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121332",
-  "league": "NCAA DIV 1",
-  "team": "Colorado College Tigers",
-  "opponent": "St. Thomas Tommies",
-  "arena": "Ed Robson Arena",
-  "city": "Colorado Springs, Colorado",
-  "date": "2026-12-13T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120533",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "Boston University Terriers",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120634",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "RIT Tigers",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120935",
-  "league": "NCAA DIV 1",
-  "team": "Cornell Big Red",
-  "opponent": "Holy Cross Crusaders",
-  "arena": "Lynah Rink",
-  "city": "Ithaca, New York",
-  "date": "2026-12-09T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121036",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "Stonehill Skyhawks",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-12-10T23:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026121337",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "New Hampshire Wildcats",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-12-13T20:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121538",
-  "league": "NCAA DIV 1",
-  "team": "Dartmouth Big Green",
-  "opponent": "Holy Cross Crusaders",
-  "arena": "Thompson Arena",
-  "city": "Hanover, New Hampshire",
-  "date": "2026-12-15T23:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026120539",
-  "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "North Dakota Fighting Hawks",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-12-05T02:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120640",
-  "league": "NCAA DIV 1",
-  "team": "Denver Pioneers",
-  "opponent": "North Dakota Fighting Hawks",
-  "arena": "Magness Arena",
-  "city": "Denver, Colorado",
-  "date": "2026-12-06T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120541",
-  "league": "NCAA DIV 1",
-  "team": "Ferris State Bulldogs",
-  "opponent": "Lake Superior State Lakers",
-  "arena": "Ewigleben Ice Arena",
-  "city": "Big Rapids, Michigan",
-  "date": "2026-12-05T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026123042",
-  "league": "NCAA DIV 1",
-  "team": "Ferris State Bulldogs",
-  "opponent": "vs. TBD",
-  "arena": "Ewigleben Ice Arena",
-  "city": "Big Rapids, Michigan",
-  "date": "2026-12-30T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121243",
-  "league": "NCAA DIV 1",
-  "team": "Lake Superior State Lakers",
-  "opponent": "Minnesota State Mavericks",
-  "arena": "Taffy Abel Arena",
-  "city": "Sault Ste. Marie, Michigan",
-  "date": "2026-12-12T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121344",
-  "league": "NCAA DIV 1",
-  "team": "Lake Superior State Lakers",
-  "opponent": "Minnesota State Mavericks",
-  "arena": "Taffy Abel Arena",
-  "city": "Sault Ste. Marie, Michigan",
-  "date": "2026-12-13T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121245",
-  "league": "NCAA DIV 1",
-  "team": "Lindenwood Lions",
-  "opponent": "Maryville Saints",
-  "arena": "Centene Community Ice Center",
-  "city": "Maryland Heights, Missouri",
-  "date": "2026-12-12T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123146",
-  "league": "NCAA DIV 1",
-  "team": "Lindenwood Lions",
-  "opponent": "vs. TBD",
-  "arena": "Centene Community Ice Center",
-  "city": "Maryland Heights, Missouri",
-  "date": "2026-12-31T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120547",
-  "league": "NCAA DIV 1",
-  "team": "LIU Sharks",
-  "opponent": "Sacred Heart Pioneers",
-  "arena": "Northwell Health Ice Center",
-  "city": "Brookville, New York",
-  "date": "2026-12-05T00:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026123048",
-  "league": "NCAA DIV 1",
-  "team": "LIU Sharks",
-  "opponent": "vs. TBD",
-  "arena": "Northwell Health Ice Center",
-  "city": "Brookville, New York",
-  "date": "2026-12-30T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121949",
-  "league": "NCAA DIV 1",
-  "team": "Maine Black Bears",
-  "opponent": "Army Black Knights",
-  "arena": "Harold Alfond Sports Arena",
-  "city": "Orono, Maine",
-  "date": "2026-12-19T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120550",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "Boston College Eagles",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-12-05T23:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026121251",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "Maine Black Bears",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026122852",
-  "league": "NCAA DIV 1",
-  "team": "UMass Lowell River Hawks",
-  "opponent": "Holy Cross Crusaders",
-  "arena": "Tsongas Center",
-  "city": "Lowell, Massachusetts",
-  "date": "2026-12-28T19:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026120553",
-  "league": "NCAA DIV 1",
-  "team": "UMass Minutemen",
-  "opponent": "Northeastern Huskies",
-  "arena": "Mullins Center",
-  "city": "Amherst, Massachusetts",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121354",
-  "league": "NCAA DIV 1",
-  "team": "UMass Minutemen",
-  "opponent": "Merrimack Warriors",
-  "arena": "Mullins Center",
-  "city": "Amherst, Massachusetts",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123155",
-  "league": "NCAA DIV 1",
-  "team": "UMass Minutemen",
-  "opponent": "vs. TBD",
-  "arena": "Mullins Center",
-  "city": "Amherst, Massachusetts",
-  "date": "2026-12-31T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120556",
-  "league": "NCAA DIV 1",
-  "team": "Merrimack Warriors",
-  "opponent": "Brown Bears",
-  "arena": "Lawler Rink",
-  "city": "North Andover, Massachusetts",
-  "date": "2026-12-05T23:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121257",
-  "league": "NCAA DIV 1",
-  "team": "Merrimack Warriors",
-  "opponent": "UMass Minutemen",
-  "arena": "Lawler Rink",
-  "city": "North Andover, Massachusetts",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121258",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "Minnesota Golden Gophers",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121359",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "Minnesota Golden Gophers",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123160",
-  "league": "NCAA DIV 1",
-  "team": "Michigan State Spartans",
-  "opponent": "vs. TBD",
-  "arena": "Munn Ice Arena",
-  "city": "East Lansing, Michigan",
-  "date": "2026-12-31T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120561",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Tech Huskies",
-  "opponent": "Northern Michigan Wildcats",
-  "arena": "John MacInnes Student Ice Arena",
-  "city": "Houghton, Michigan",
-  "date": "2026-12-05T23:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026123162",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Tech Huskies",
-  "opponent": "vs. TBD",
-  "arena": "John MacInnes Student Ice Arena",
-  "city": "Houghton, Michigan",
-  "date": "2026-12-31T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120563",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Wisconsin Badgers",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-12-05T01:30:00Z"
-},
-
-{
-  "id": "ncaa1_2026120664",
-  "league": "NCAA DIV 1",
-  "team": "Michigan Wolverines",
-  "opponent": "Wisconsin Badgers",
-  "arena": "Yost Ice Arena",
-  "city": "Ann Arbor, Michigan",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120565",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota State Mavericks",
-  "opponent": "Bowling Green Falcons",
-  "arena": "Mayo Clinic Health System Event Center",
-  "city": "Mankato, Minnesota",
-  "date": "2026-12-05T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120666",
-  "league": "NCAA DIV 1",
-  "team": "Minnesota State Mavericks",
-  "opponent": "Bowling Green Falcons",
-  "arena": "Mayo Clinic Health System Event Center",
-  "city": "Mankato, Minnesota",
-  "date": "2026-12-06T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120567",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "Maine Black Bears",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120668",
-  "league": "NCAA DIV 1",
-  "team": "New Hampshire Wildcats",
-  "opponent": "Maine Black Bears",
-  "arena": "Whittemore Center Arena",
-  "city": "Durham, New Hampshire",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121269",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "Minnesota Duluth Bulldogs",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-12-12T01:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121370",
-  "league": "NCAA DIV 1",
-  "team": "North Dakota Fighting Hawks",
-  "opponent": "Minnesota Duluth Bulldogs",
-  "arena": "Ralph Engelstad Arena",
-  "city": "Grand Forks, North Dakota",
-  "date": "2026-12-13T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120571",
-  "league": "NCAA DIV 1",
-  "team": "Northern Michigan Wildcats",
-  "opponent": "Michigan Tech Huskies",
-  "arena": "Berry Events Center",
-  "city": "Marquette, Michigan",
-  "date": "2026-12-05T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026121272",
-  "league": "NCAA DIV 1",
-  "team": "Northern Michigan Wildcats",
-  "opponent": "Augustana Vikings",
-  "arena": "Berry Events Center",
-  "city": "Marquette, Michigan",
-  "date": "2026-12-12T00:07:00Z"
-},
-
-{
-  "id": "ncaa1_2026120573",
-  "league": "NCAA DIV 1",
-  "team": "Notre Dame Fighting Irish",
-  "opponent": "Minnesota Golden Gophers",
-  "arena": "Compton Family Ice Arena",
-  "city": "Notre Dame, Indiana",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120474",
+  "id": "ncaa1_2026120402",
   "league": "NCAA DIV 1",
   "team": "Ohio State Buckeyes",
   "opponent": "Michigan State Spartans",
@@ -2729,47 +299,97 @@
 },
 
 {
-  "id": "ncaa1_2026121175",
+  "id": "ncaa1_2026120403",
   "league": "NCAA DIV 1",
   "team": "Ohio State Buckeyes",
-  "opponent": "UConn Huskies",
+  "opponent": "Michigan State Spartans",
   "arena": "Value City Arena",
   "city": "Columbus, Ohio",
-  "date": "2026-12-11T23:30:00Z"
+  "date": "2026-12-04T23:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026121276",
+  "id": "ncaa1_2026120504",
   "league": "NCAA DIV 1",
-  "team": "Ohio State Buckeyes",
-  "opponent": "UConn Huskies",
-  "arena": "Value City Arena",
-  "city": "Columbus, Ohio",
-  "date": "2026-12-12T22:00:00Z"
+  "team": "Army Black Knights",
+  "opponent": "Bentley Falcons",
+  "arena": "Tate Rink",
+  "city": "West Point, New York",
+  "date": "2026-12-05T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026121277",
+  "id": "ncaa1_2026120505",
   "league": "NCAA DIV 1",
-  "team": "Penn State Nittany Lions",
-  "opponent": "Army Black Knights",
-  "arena": "Pegula Ice Arena",
-  "city": "University Park, Pennsylvania",
-  "date": "2026-12-12T22:00:00Z"
+  "team": "Boston College Eagles",
+  "opponent": "UMass Lowell River Hawks",
+  "arena": "Conte Forum",
+  "city": "Chestnut Hill, Massachusetts",
+  "date": "2026-12-05T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2027010178",
+  "id": "ncaa1_2026120506",
   "league": "NCAA DIV 1",
-  "team": "Penn State Nittany Lions",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Pegula Ice Arena",
-  "city": "University Park, Pennsylvania",
-  "date": "2027-01-01T00:00:00Z"
+  "team": "Canisius Golden Griffins",
+  "opponent": "Robert Morris Colonials",
+  "arena": "LECOM Harborcenter",
+  "city": "Buffalo, New York",
+  "date": "2026-12-05T00:00:00Z"
 },
 
 {
-  "id": "ncaa1_2026120579",
+  "id": "ncaa1_2026120507",
+  "league": "NCAA DIV 1",
+  "team": "Colgate Raiders",
+  "opponent": "RIT Tigers",
+  "arena": "Class of 1965 Arena",
+  "city": "Hamilton, New York",
+  "date": "2026-12-05T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120508",
+  "league": "NCAA DIV 1",
+  "team": "Cornell Big Red",
+  "opponent": "Boston University Terriers",
+  "arena": "Lynah Rink",
+  "city": "Ithaca, New York",
+  "date": "2026-12-05T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120509",
+  "league": "NCAA DIV 1",
+  "team": "UMass Minutemen",
+  "opponent": "Northeastern Huskies",
+  "arena": "Mullins Center",
+  "city": "Amherst, Massachusetts",
+  "date": "2026-12-05T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120510",
+  "league": "NCAA DIV 1",
+  "team": "New Hampshire Wildcats",
+  "opponent": "Maine Black Bears",
+  "arena": "Whittemore Center Arena",
+  "city": "Durham, New Hampshire",
+  "date": "2026-12-05T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120511",
+  "league": "NCAA DIV 1",
+  "team": "Notre Dame Fighting Irish",
+  "opponent": "Minnesota Golden Gophers",
+  "arena": "Compton Family Ice Arena",
+  "city": "Notre Dame, Indiana",
+  "date": "2026-12-05T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120512",
   "league": "NCAA DIV 1",
   "team": "Princeton Tigers",
   "opponent": "Clarkson Golden Knights",
@@ -2779,27 +399,7 @@
 },
 
 {
-  "id": "ncaa1_2026120680",
-  "league": "NCAA DIV 1",
-  "team": "Princeton Tigers",
-  "opponent": "St. Lawrence Saints",
-  "arena": "Hobey Baker Rink",
-  "city": "Princeton, New Jersey",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121281",
-  "league": "NCAA DIV 1",
-  "team": "Providence Friars",
-  "opponent": "New Hampshire Wildcats",
-  "arena": "Schneider Arena",
-  "city": "Providence, Rhode Island",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120582",
+  "id": "ncaa1_2026120513",
   "league": "NCAA DIV 1",
   "team": "Quinnipiac Bobcats",
   "opponent": "St. Lawrence Saints",
@@ -2809,47 +409,7 @@
 },
 
 {
-  "id": "ncaa1_2026120683",
-  "league": "NCAA DIV 1",
-  "team": "Quinnipiac Bobcats",
-  "opponent": "Clarkson Golden Knights",
-  "arena": "M&T Bank Arena",
-  "city": "Hamden, Connecticut",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121384",
-  "league": "NCAA DIV 1",
-  "team": "Quinnipiac Bobcats",
-  "opponent": "Stonehill Skyhawks",
-  "arena": "M&T Bank Arena",
-  "city": "Hamden, Connecticut",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121285",
-  "league": "NCAA DIV 1",
-  "team": "RIT Tigers",
-  "opponent": "Niagara Purple Eagles",
-  "arena": "Gene Polisseni Center",
-  "city": "Henrietta, New York",
-  "date": "2026-12-12T22:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026123186",
-  "league": "NCAA DIV 1",
-  "team": "RIT Tigers",
-  "opponent": "Guelph",
-  "arena": "Gene Polisseni Center",
-  "city": "Henrietta, New York",
-  "date": "2026-12-31T21:05:00Z"
-},
-
-{
-  "id": "ncaa1_2026120587",
+  "id": "ncaa1_2026120514",
   "league": "NCAA DIV 1",
   "team": "RPI Engineers",
   "opponent": "Harvard Crimson",
@@ -2859,117 +419,7 @@
 },
 
 {
-  "id": "ncaa1_2026120588",
-  "league": "NCAA DIV 1",
-  "team": "RPI Engineers",
-  "opponent": "Dartmouth Big Green",
-  "arena": "Houston Field House",
-  "city": "Troy, New York",
-  "date": "2026-12-05T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120589",
-  "league": "NCAA DIV 1",
-  "team": "Sacred Heart Pioneers",
-  "opponent": "LIU Sharks",
-  "arena": "Martire Family Arena",
-  "city": "Fairfield, Connecticut",
-  "date": "2026-12-05T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026122990",
-  "league": "NCAA DIV 1",
-  "team": "Sacred Heart Pioneers",
-  "opponent": "Yale Bulldogs",
-  "arena": "Martire Family Arena",
-  "city": "Fairfield, Connecticut",
-  "date": "2026-12-29T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121291",
-  "league": "NCAA DIV 1",
-  "team": "St. Cloud State Huskies",
-  "opponent": "Denver Pioneers",
-  "arena": "Herb Brooks National Hockey Center",
-  "city": "St. Cloud, Minnesota",
-  "date": "2026-12-12T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121392",
-  "league": "NCAA DIV 1",
-  "team": "St. Cloud State Huskies",
-  "opponent": "Denver Pioneers",
-  "arena": "Herb Brooks National Hockey Center",
-  "city": "St. Cloud, Minnesota",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121793",
-  "league": "NCAA DIV 1",
-  "team": "St. Cloud State Huskies",
-  "opponent": "Bemidji State Beavers",
-  "arena": "Herb Brooks National Hockey Center",
-  "city": "St. Cloud, Minnesota",
-  "date": "2026-12-17T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026121194",
-  "league": "NCAA DIV 1",
-  "team": "St. Lawrence Saints",
-  "opponent": "Vermont Catamounts",
-  "arena": "Appleton Arena",
-  "city": "Canton, New York",
-  "date": "2026-12-11T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026123095",
-  "league": "NCAA DIV 1",
-  "team": "St. Lawrence Saints",
-  "opponent": "vs. TBD",
-  "arena": "Appleton Arena",
-  "city": "Canton, New York",
-  "date": "2026-12-30T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120596",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "Omaha Mavericks",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-12-05T01:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120697",
-  "league": "NCAA DIV 1",
-  "team": "St. Thomas Tommies",
-  "opponent": "Omaha Mavericks",
-  "arena": "St. Thomas Ice Arena",
-  "city": "Saint Paul, Minnesota",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120698",
-  "league": "NCAA DIV 1",
-  "team": "Stonehill Skyhawks",
-  "opponent": "Yale Bulldogs",
-  "arena": "Bridgewater Ice Arena",
-  "city": "Easton, Massachusetts",
-  "date": "2026-12-06T00:00:00Z"
-},
-
-{
-  "id": "ncaa1_2026120599",
+  "id": "ncaa1_2026120515",
   "league": "NCAA DIV 1",
   "team": "Union Garnet Chargers",
   "opponent": "Dartmouth Big Green",
@@ -2979,47 +429,7 @@
 },
 
 {
-  "id": "ncaa1_20261205100",
-  "league": "NCAA DIV 1",
-  "team": "Union Garnet Chargers",
-  "opponent": "Harvard Crimson",
-  "arena": "Achilles Rink",
-  "city": "Schenectady, New York",
-  "date": "2026-12-05T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261205101",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "Providence Friars",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-12-05T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261212102",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "St. Lawrence Saints",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-12-12T22:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261219103",
-  "league": "NCAA DIV 1",
-  "team": "Vermont Catamounts",
-  "opponent": "Dartmouth Big Green",
-  "arena": "Gutterson Fieldhouse",
-  "city": "Burlington, Vermont",
-  "date": "2026-12-19T21:00:00Z"
-},
-
-{
-  "id": "ncaa1_20261205104",
+  "id": "ncaa1_2026120516",
   "league": "NCAA DIV 1",
   "team": "Western Michigan Broncos",
   "opponent": "Miami Redhawks",
@@ -3029,17 +439,437 @@
 },
 
 {
-  "id": "ncaa1_20261231105",
+  "id": "ncaa1_2026120517",
   "league": "NCAA DIV 1",
-  "team": "Western Michigan Broncos",
-  "opponent": "vs. TBD",
-  "arena": "Lawson Arena",
-  "city": "Kalamazoo, Michigan",
-  "date": "2026-12-31T00:00:00Z"
+  "team": "Ferris State Bulldogs",
+  "opponent": "Lake Superior State Lakers",
+  "arena": "Ewigleben Ice Arena",
+  "city": "Big Rapids, Michigan",
+  "date": "2026-12-05T00:07:00Z"
 },
 
 {
-  "id": "ncaa1_20261211106",
+  "id": "ncaa1_2026120518",
+  "league": "NCAA DIV 1",
+  "team": "Northern Michigan Wildcats",
+  "opponent": "Michigan Tech Huskies",
+  "arena": "Berry Events Center",
+  "city": "Marquette, Michigan",
+  "date": "2026-12-05T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120519",
+  "league": "NCAA DIV 1",
+  "team": "LIU Sharks",
+  "opponent": "Sacred Heart Pioneers",
+  "arena": "Northwell Health Ice Center",
+  "city": "Brookville, New York",
+  "date": "2026-12-05T00:30:00Z"
+},
+
+{
+  "id": "ncaa1_2026120520",
+  "league": "NCAA DIV 1",
+  "team": "St. Thomas Tommies",
+  "opponent": "Omaha Mavericks",
+  "arena": "St. Thomas Ice Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2026-12-05T01:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120521",
+  "league": "NCAA DIV 1",
+  "team": "Augustana Vikings",
+  "opponent": "Bemidji State Beavers",
+  "arena": "Midco Arena",
+  "city": "Sioux Falls, South Dakota",
+  "date": "2026-12-05T01:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120522",
+  "league": "NCAA DIV 1",
+  "team": "Minnesota State Mavericks",
+  "opponent": "Bowling Green Falcons",
+  "arena": "Mayo Clinic Health System Event Center",
+  "city": "Mankato, Minnesota",
+  "date": "2026-12-05T01:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120523",
+  "league": "NCAA DIV 1",
+  "team": "Michigan Wolverines",
+  "opponent": "Wisconsin Badgers",
+  "arena": "Yost Ice Arena",
+  "city": "Ann Arbor, Michigan",
+  "date": "2026-12-05T01:30:00Z"
+},
+
+{
+  "id": "ncaa1_2026120524",
+  "league": "NCAA DIV 1",
+  "team": "Arizona State Sun Devils",
+  "opponent": "Colorado College Tigers",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
+  "date": "2026-12-05T02:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120525",
+  "league": "NCAA DIV 1",
+  "team": "Denver Pioneers",
+  "opponent": "North Dakota Fighting Hawks",
+  "arena": "Magness Arena",
+  "city": "Denver, Colorado",
+  "date": "2026-12-05T02:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120526",
+  "league": "NCAA DIV 1",
+  "team": "Air Force Falcons",
+  "opponent": "Niagara Purple Eagles",
+  "arena": "Cadet Ice Arena",
+  "city": "USAF Academy, Colorado",
+  "date": "2026-12-05T02:05:00Z"
+},
+
+{
+  "id": "ncaa1_2026120527",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Anchorage Seawolves",
+  "opponent": "Alaska Nanooks",
+  "arena": "Avis Alaska Sports Complex",
+  "city": "Anchorage, Alaska",
+  "date": "2026-12-05T04:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120528",
+  "league": "NCAA DIV 1",
+  "team": "Army Black Knights",
+  "opponent": "Bentley Falcons",
+  "arena": "Tate Rink",
+  "city": "West Point, New York",
+  "date": "2026-12-05T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120529",
+  "league": "NCAA DIV 1",
+  "team": "Canisius Golden Griffins",
+  "opponent": "Robert Morris Colonials",
+  "arena": "LECOM Harborcenter",
+  "city": "Buffalo, New York",
+  "date": "2026-12-05T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120530",
+  "league": "NCAA DIV 1",
+  "team": "Notre Dame Fighting Irish",
+  "opponent": "Minnesota Golden Gophers",
+  "arena": "Compton Family Ice Arena",
+  "city": "Notre Dame, Indiana",
+  "date": "2026-12-05T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120531",
+  "league": "NCAA DIV 1",
+  "team": "RPI Engineers",
+  "opponent": "Dartmouth Big Green",
+  "arena": "Houston Field House",
+  "city": "Troy, New York",
+  "date": "2026-12-05T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120532",
+  "league": "NCAA DIV 1",
+  "team": "Colgate Raiders",
+  "opponent": "Boston University Terriers",
+  "arena": "Class of 1965 Arena",
+  "city": "Hamilton, New York",
+  "date": "2026-12-05T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120533",
+  "league": "NCAA DIV 1",
+  "team": "Sacred Heart Pioneers",
+  "opponent": "LIU Sharks",
+  "arena": "Martire Family Arena",
+  "city": "Fairfield, Connecticut",
+  "date": "2026-12-05T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120534",
+  "league": "NCAA DIV 1",
+  "team": "Union Garnet Chargers",
+  "opponent": "Harvard Crimson",
+  "arena": "Achilles Rink",
+  "city": "Schenectady, New York",
+  "date": "2026-12-05T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120535",
+  "league": "NCAA DIV 1",
+  "team": "Vermont Catamounts",
+  "opponent": "Providence Friars",
+  "arena": "Gutterson Fieldhouse",
+  "city": "Burlington, Vermont",
+  "date": "2026-12-05T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120536",
+  "league": "NCAA DIV 1",
+  "team": "UMass Minutemen",
+  "opponent": "Northeastern Huskies",
+  "arena": "Mullins Center",
+  "city": "Amherst, Massachusetts",
+  "date": "2026-12-05T23:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120537",
+  "league": "NCAA DIV 1",
+  "team": "Merrimack Warriors",
+  "opponent": "Brown Bears",
+  "arena": "Lawler Rink",
+  "city": "North Andover, Massachusetts",
+  "date": "2026-12-05T23:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120538",
+  "league": "NCAA DIV 1",
+  "team": "Western Michigan Broncos",
+  "opponent": "Miami Redhawks",
+  "arena": "Lawson Arena",
+  "city": "Kalamazoo, Michigan",
+  "date": "2026-12-05T23:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120539",
+  "league": "NCAA DIV 1",
+  "team": "UMass Lowell River Hawks",
+  "opponent": "Boston College Eagles",
+  "arena": "Tsongas Center",
+  "city": "Lowell, Massachusetts",
+  "date": "2026-12-05T23:05:00Z"
+},
+
+{
+  "id": "ncaa1_2026120540",
+  "league": "NCAA DIV 1",
+  "team": "Ferris State Bulldogs",
+  "opponent": "Lake Superior State Lakers",
+  "arena": "Ewigleben Ice Arena",
+  "city": "Big Rapids, Michigan",
+  "date": "2026-12-05T23:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120541",
+  "league": "NCAA DIV 1",
+  "team": "Michigan Tech Huskies",
+  "opponent": "Northern Michigan Wildcats",
+  "arena": "John MacInnes Student Ice Arena",
+  "city": "Houghton, Michigan",
+  "date": "2026-12-05T23:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120642",
+  "league": "NCAA DIV 1",
+  "team": "Arizona State Sun Devils",
+  "opponent": "Colorado College Tigers",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120643",
+  "league": "NCAA DIV 1",
+  "team": "Cornell Big Red",
+  "opponent": "RIT Tigers",
+  "arena": "Lynah Rink",
+  "city": "Ithaca, New York",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120644",
+  "league": "NCAA DIV 1",
+  "team": "Michigan Wolverines",
+  "opponent": "Wisconsin Badgers",
+  "arena": "Yost Ice Arena",
+  "city": "Ann Arbor, Michigan",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120645",
+  "league": "NCAA DIV 1",
+  "team": "New Hampshire Wildcats",
+  "opponent": "Maine Black Bears",
+  "arena": "Whittemore Center Arena",
+  "city": "Durham, New Hampshire",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120646",
+  "league": "NCAA DIV 1",
+  "team": "Princeton Tigers",
+  "opponent": "St. Lawrence Saints",
+  "arena": "Hobey Baker Rink",
+  "city": "Princeton, New Jersey",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120647",
+  "league": "NCAA DIV 1",
+  "team": "Quinnipiac Bobcats",
+  "opponent": "Clarkson Golden Knights",
+  "arena": "M&T Bank Arena",
+  "city": "Hamden, Connecticut",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120648",
+  "league": "NCAA DIV 1",
+  "team": "St. Thomas Tommies",
+  "opponent": "Omaha Mavericks",
+  "arena": "St. Thomas Ice Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120649",
+  "league": "NCAA DIV 1",
+  "team": "Stonehill Skyhawks",
+  "opponent": "Yale Bulldogs",
+  "arena": "Bridgewater Ice Arena",
+  "city": "Easton, Massachusetts",
+  "date": "2026-12-06T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120650",
+  "league": "NCAA DIV 1",
+  "team": "Air Force Falcons",
+  "opponent": "Niagara Purple Eagles",
+  "arena": "Cadet Ice Arena",
+  "city": "USAF Academy, Colorado",
+  "date": "2026-12-06T00:05:00Z"
+},
+
+{
+  "id": "ncaa1_2026120651",
+  "league": "NCAA DIV 1",
+  "team": "Augustana Vikings",
+  "opponent": "Bemidji State Beavers",
+  "arena": "Midco Arena",
+  "city": "Sioux Falls, South Dakota",
+  "date": "2026-12-06T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120652",
+  "league": "NCAA DIV 1",
+  "team": "Minnesota State Mavericks",
+  "opponent": "Bowling Green Falcons",
+  "arena": "Mayo Clinic Health System Event Center",
+  "city": "Mankato, Minnesota",
+  "date": "2026-12-06T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026120653",
+  "league": "NCAA DIV 1",
+  "team": "Denver Pioneers",
+  "opponent": "North Dakota Fighting Hawks",
+  "arena": "Magness Arena",
+  "city": "Denver, Colorado",
+  "date": "2026-12-06T01:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120654",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Anchorage Seawolves",
+  "opponent": "Alaska Nanooks",
+  "arena": "Avis Alaska Sports Complex",
+  "city": "Anchorage, Alaska",
+  "date": "2026-12-06T03:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120655",
+  "league": "NCAA DIV 1",
+  "team": "Brown Bears",
+  "opponent": "Stonehill Skyhawks",
+  "arena": "Meehan Auditorium",
+  "city": "Providence, Rhode Island",
+  "date": "2026-12-06T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026120956",
+  "league": "NCAA DIV 1",
+  "team": "Cornell Big Red",
+  "opponent": "Holy Cross Crusaders",
+  "arena": "Lynah Rink",
+  "city": "Ithaca, New York",
+  "date": "2026-12-09T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121057",
+  "league": "NCAA DIV 1",
+  "team": "Dartmouth Big Green",
+  "opponent": "Stonehill Skyhawks",
+  "arena": "Thompson Arena",
+  "city": "Hanover, New Hampshire",
+  "date": "2026-12-10T23:30:00Z"
+},
+
+{
+  "id": "ncaa1_2026121158",
+  "league": "NCAA DIV 1",
+  "team": "Army Black Knights",
+  "opponent": "Penn State Nittany Lions",
+  "arena": "Tate Rink",
+  "city": "West Point, New York",
+  "date": "2026-12-11T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121159",
+  "league": "NCAA DIV 1",
+  "team": "St. Lawrence Saints",
+  "opponent": "Vermont Catamounts",
+  "arena": "Appleton Arena",
+  "city": "Canton, New York",
+  "date": "2026-12-11T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121160",
   "league": "NCAA DIV 1",
   "team": "Wisconsin Badgers",
   "opponent": "Omaha Mavericks",
@@ -3049,12 +879,512 @@
 },
 
 {
-  "id": "ncaa1_20261212107",
+  "id": "ncaa1_2026121161",
+  "league": "NCAA DIV 1",
+  "team": "Ohio State Buckeyes",
+  "opponent": "UConn Huskies",
+  "arena": "Value City Arena",
+  "city": "Columbus, Ohio",
+  "date": "2026-12-11T23:30:00Z"
+},
+
+{
+  "id": "ncaa1_2026121262",
+  "league": "NCAA DIV 1",
+  "team": "Boston University Terriers",
+  "opponent": "Northeastern Huskies",
+  "arena": "Agganis Arena",
+  "city": "Boston, Massachusetts",
+  "date": "2026-12-12T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121263",
+  "league": "NCAA DIV 1",
+  "team": "UMass Lowell River Hawks",
+  "opponent": "Maine Black Bears",
+  "arena": "Tsongas Center",
+  "city": "Lowell, Massachusetts",
+  "date": "2026-12-12T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121264",
+  "league": "NCAA DIV 1",
+  "team": "Merrimack Warriors",
+  "opponent": "UMass Minutemen",
+  "arena": "Lawler Rink",
+  "city": "North Andover, Massachusetts",
+  "date": "2026-12-12T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121265",
+  "league": "NCAA DIV 1",
+  "team": "Michigan State Spartans",
+  "opponent": "Minnesota Golden Gophers",
+  "arena": "Munn Ice Arena",
+  "city": "East Lansing, Michigan",
+  "date": "2026-12-12T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121266",
+  "league": "NCAA DIV 1",
+  "team": "Providence Friars",
+  "opponent": "New Hampshire Wildcats",
+  "arena": "Schneider Arena",
+  "city": "Providence, Rhode Island",
+  "date": "2026-12-12T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121267",
+  "league": "NCAA DIV 1",
+  "team": "Bowling Green Falcons",
+  "opponent": "Ferris State Bulldogs",
+  "arena": "Slater Family Ice Arena",
+  "city": "Bowling Green, Ohio",
+  "date": "2026-12-12T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121268",
+  "league": "NCAA DIV 1",
+  "team": "Lake Superior State Lakers",
+  "opponent": "Minnesota State Mavericks",
+  "arena": "Taffy Abel Arena",
+  "city": "Sault Ste. Marie, Michigan",
+  "date": "2026-12-12T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121269",
+  "league": "NCAA DIV 1",
+  "team": "Northern Michigan Wildcats",
+  "opponent": "Augustana Vikings",
+  "arena": "Berry Events Center",
+  "city": "Marquette, Michigan",
+  "date": "2026-12-12T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121270",
+  "league": "NCAA DIV 1",
+  "team": "St. Cloud State Huskies",
+  "opponent": "Denver Pioneers",
+  "arena": "Herb Brooks National Hockey Center",
+  "city": "St. Cloud, Minnesota",
+  "date": "2026-12-12T01:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121271",
+  "league": "NCAA DIV 1",
+  "team": "Bemidji State Beavers",
+  "opponent": "Michigan Tech Huskies",
+  "arena": "Sanford Center",
+  "city": "Bemidji, Minnesota",
+  "date": "2026-12-12T01:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121272",
+  "league": "NCAA DIV 1",
+  "team": "North Dakota Fighting Hawks",
+  "opponent": "Minnesota Duluth Bulldogs",
+  "arena": "Ralph Engelstad Arena",
+  "city": "Grand Forks, North Dakota",
+  "date": "2026-12-12T01:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121273",
+  "league": "NCAA DIV 1",
+  "team": "Arizona State Sun Devils",
+  "opponent": "Western Michigan Broncos",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
+  "date": "2026-12-12T02:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121274",
+  "league": "NCAA DIV 1",
+  "team": "Colorado College Tigers",
+  "opponent": "St. Thomas Tommies",
+  "arena": "Ed Robson Arena",
+  "city": "Colorado Springs, Colorado",
+  "date": "2026-12-12T02:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121275",
   "league": "NCAA DIV 1",
   "team": "Wisconsin Badgers",
   "opponent": "Omaha Mavericks",
   "arena": "Kohl Center",
   "city": "Madison, Wisconsin",
   "date": "2026-12-12T02:00:00Z"
-}
+},
+
+{
+  "id": "ncaa1_2026121276",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Anchorage Seawolves",
+  "opponent": "LIU Sharks",
+  "arena": "Avis Alaska Sports Complex",
+  "city": "Anchorage, Alaska",
+  "date": "2026-12-12T04:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121277",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Nanooks",
+  "opponent": "Union Garnet Chargers",
+  "arena": "Carlson Center",
+  "city": "Fairbanks, Alaska",
+  "date": "2026-12-12T04:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121278",
+  "league": "NCAA DIV 1",
+  "team": "Ohio State Buckeyes",
+  "opponent": "UConn Huskies",
+  "arena": "Value City Arena",
+  "city": "Columbus, Ohio",
+  "date": "2026-12-12T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121279",
+  "league": "NCAA DIV 1",
+  "team": "Penn State Nittany Lions",
+  "opponent": "Army Black Knights",
+  "arena": "Pegula Ice Arena",
+  "city": "University Park, Pennsylvania",
+  "date": "2026-12-12T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121280",
+  "league": "NCAA DIV 1",
+  "team": "Vermont Catamounts",
+  "opponent": "St. Lawrence Saints",
+  "arena": "Gutterson Fieldhouse",
+  "city": "Burlington, Vermont",
+  "date": "2026-12-12T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121281",
+  "league": "NCAA DIV 1",
+  "team": "RIT Tigers",
+  "opponent": "Niagara Purple Eagles",
+  "arena": "Gene Polisseni Center",
+  "city": "Henrietta, New York",
+  "date": "2026-12-12T22:05:00Z"
+},
+
+{
+  "id": "ncaa1_2026121282",
+  "league": "NCAA DIV 1",
+  "team": "Boston University Terriers",
+  "opponent": "Northeastern Huskies",
+  "arena": "Agganis Arena",
+  "city": "Boston, Massachusetts",
+  "date": "2026-12-12T23:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121283",
+  "league": "NCAA DIV 1",
+  "team": "Bowling Green Falcons",
+  "opponent": "Ferris State Bulldogs",
+  "arena": "Slater Family Ice Arena",
+  "city": "Bowling Green, Ohio",
+  "date": "2026-12-12T23:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121284",
+  "league": "NCAA DIV 1",
+  "team": "Northern Michigan Wildcats",
+  "opponent": "Augustana Vikings",
+  "arena": "Berry Events Center",
+  "city": "Marquette, Michigan",
+  "date": "2026-12-12T23:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121385",
+  "league": "NCAA DIV 1",
+  "team": "Arizona State Sun Devils",
+  "opponent": "Western Michigan Broncos",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
+  "date": "2026-12-13T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121386",
+  "league": "NCAA DIV 1",
+  "team": "UMass Minutemen",
+  "opponent": "Merrimack Warriors",
+  "arena": "Mullins Center",
+  "city": "Amherst, Massachusetts",
+  "date": "2026-12-13T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121387",
+  "league": "NCAA DIV 1",
+  "team": "Michigan State Spartans",
+  "opponent": "Minnesota Golden Gophers",
+  "arena": "Munn Ice Arena",
+  "city": "East Lansing, Michigan",
+  "date": "2026-12-13T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121388",
+  "league": "NCAA DIV 1",
+  "team": "Quinnipiac Bobcats",
+  "opponent": "Stonehill Skyhawks",
+  "arena": "M&T Bank Arena",
+  "city": "Hamden, Connecticut",
+  "date": "2026-12-13T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121389",
+  "league": "NCAA DIV 1",
+  "team": "St. Cloud State Huskies",
+  "opponent": "Denver Pioneers",
+  "arena": "Herb Brooks National Hockey Center",
+  "city": "St. Cloud, Minnesota",
+  "date": "2026-12-13T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121390",
+  "league": "NCAA DIV 1",
+  "team": "Bemidji State Beavers",
+  "opponent": "Michigan Tech Huskies",
+  "arena": "Sanford Center",
+  "city": "Bemidji, Minnesota",
+  "date": "2026-12-13T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121391",
+  "league": "NCAA DIV 1",
+  "team": "Lake Superior State Lakers",
+  "opponent": "Minnesota State Mavericks",
+  "arena": "Taffy Abel Arena",
+  "city": "Sault Ste. Marie, Michigan",
+  "date": "2026-12-13T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121392",
+  "league": "NCAA DIV 1",
+  "team": "North Dakota Fighting Hawks",
+  "opponent": "Minnesota Duluth Bulldogs",
+  "arena": "Ralph Engelstad Arena",
+  "city": "Grand Forks, North Dakota",
+  "date": "2026-12-13T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121393",
+  "league": "NCAA DIV 1",
+  "team": "Colorado College Tigers",
+  "opponent": "St. Thomas Tommies",
+  "arena": "Ed Robson Arena",
+  "city": "Colorado Springs, Colorado",
+  "date": "2026-12-13T01:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121394",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Anchorage Seawolves",
+  "opponent": "LIU Sharks",
+  "arena": "Avis Alaska Sports Complex",
+  "city": "Anchorage, Alaska",
+  "date": "2026-12-13T02:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121395",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Nanooks",
+  "opponent": "Union Garnet Chargers",
+  "arena": "Carlson Center",
+  "city": "Fairbanks, Alaska",
+  "date": "2026-12-13T04:07:00Z"
+},
+
+{
+  "id": "ncaa1_2026121396",
+  "league": "NCAA DIV 1",
+  "team": "Dartmouth Big Green",
+  "opponent": "New Hampshire Wildcats",
+  "arena": "Thompson Arena",
+  "city": "Hanover, New Hampshire",
+  "date": "2026-12-13T20:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121597",
+  "league": "NCAA DIV 1",
+  "team": "Dartmouth Big Green",
+  "opponent": "Holy Cross Crusaders",
+  "arena": "Thompson Arena",
+  "city": "Hanover, New Hampshire",
+  "date": "2026-12-15T23:30:00Z"
+},
+
+{
+  "id": "ncaa1_2026121798",
+  "league": "NCAA DIV 1",
+  "team": "St. Cloud State Huskies",
+  "opponent": "Bemidji State Beavers",
+  "arena": "Herb Brooks National Hockey Center",
+  "city": "St. Cloud, Minnesota",
+  "date": "2026-12-17T01:00:00Z"
+},
+
+{
+  "id": "ncaa1_2026121999",
+  "league": "NCAA DIV 1",
+  "team": "Augustana Vikings",
+  "opponent": "Alaska Nanooks",
+  "arena": "Midco Arena",
+  "city": "Sioux Falls, South Dakota",
+  "date": "2026-12-19T01:07:00Z"
+},
+
+{
+  "id": "ncaa1_20261219100",
+  "league": "NCAA DIV 1",
+  "team": "Maine Black Bears",
+  "opponent": "Army Black Knights",
+  "arena": "Harold Alfond Sports Arena",
+  "city": "Orono, Maine",
+  "date": "2026-12-19T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261219101",
+  "league": "NCAA DIV 1",
+  "team": "Vermont Catamounts",
+  "opponent": "Dartmouth Big Green",
+  "arena": "Gutterson Fieldhouse",
+  "city": "Burlington, Vermont",
+  "date": "2026-12-19T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261220102",
+  "league": "NCAA DIV 1",
+  "team": "Augustana Vikings",
+  "opponent": "Alaska Nanooks",
+  "arena": "Midco Arena",
+  "city": "Sioux Falls, South Dakota",
+  "date": "2026-12-20T00:07:00Z"
+},
+
+{
+  "id": "ncaa1_20261228103",
+  "league": "NCAA DIV 1",
+  "team": "Ferris State Bulldogs",
+  "opponent": "St. Lawrence Saints",
+  "arena": "Ewigleben Ice Arena",
+  "city": "Big Rapids, Michigan",
+  "date": "2026-12-28T20:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261229104",
+  "league": "NCAA DIV 1",
+  "team": "Army Black Knights",
+  "opponent": "LIU Sharks",
+  "arena": "Tate Rink",
+  "city": "West Point, New York",
+  "date": "2026-12-29T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261229105",
+  "league": "NCAA DIV 1",
+  "team": "Michigan Tech Huskies",
+  "opponent": "Western Michigan Broncos",
+  "arena": "John MacInnes Student Ice Arena",
+  "city": "Houghton, Michigan",
+  "date": "2026-12-29T20:30:00Z"
+},
+
+{
+  "id": "ncaa1_20261229106",
+  "league": "NCAA DIV 1",
+  "team": "Sacred Heart Pioneers",
+  "opponent": "Yale Bulldogs",
+  "arena": "Martire Family Arena",
+  "city": "Fairfield, Connecticut",
+  "date": "2026-12-29T21:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261229107",
+  "league": "NCAA DIV 1",
+  "team": "Arizona State Sun Devils",
+  "opponent": "UMass Minutemen",
+  "arena": "Mullett Arena",
+  "city": "Tempe, Arizona",
+  "date": "2026-12-29T22:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261230108",
+  "league": "NCAA DIV 1",
+  "team": "Lindenwood Lions",
+  "opponent": "Michigan State Spartans",
+  "arena": "Centene Community Ice Center",
+  "city": "Maryland Heights, Missouri",
+  "date": "2026-12-30T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20261230109",
+  "league": "NCAA DIV 1",
+  "team": "Northern Michigan Wildcats",
+  "opponent": "Wisconsin Badgers",
+  "arena": "Berry Events Center",
+  "city": "Marquette, Michigan",
+  "date": "2026-12-30T01:30:00Z"
+},
+
+{
+  "id": "ncaa1_20270101110",
+  "league": "NCAA DIV 1",
+  "team": "Penn State Nittany Lions",
+  "opponent": "Niagara Purple Eagles",
+  "arena": "Pegula Ice Arena",
+  "city": "University Park, Pennsylvania",
+  "date": "2027-01-01T00:00:00Z"
+},
+
+{
+  "id": "ncaa1_20270101111",
+  "league": "NCAA DIV 1",
+  "team": "Alaska Anchorage Seawolves",
+  "opponent": "Colorado College Tigers",
+  "arena": "Avis Alaska Sports Complex",
+  "city": "Anchorage, Alaska",
+  "date": "2027-01-01T03:00:00Z"
+}  
 ]
