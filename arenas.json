@@ -8115,7 +8115,7 @@
     "arenaId": "pp_arena_hradec_krlov"
   },
   {
-    "teamName": "Energie Karlovy Vary",
+    "teamName": "BYD Energie Karlovy Vary",
     "teamCode": "EKV",
     "arena": "KV Arena",
     "city": "Karlovy Vary, Czechia",
@@ -8128,6 +8128,8 @@
     "league": "ELH",
     "timezone": "Europe/Prague",
     "arenaId": "kv_arena_karlovy_vary"
+    "startDate": "2026-09-01",
+    "endDate": null
   },
   {
     "teamName": "BK Mladá Boleslav",
