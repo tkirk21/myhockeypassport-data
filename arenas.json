@@ -8322,7 +8322,7 @@
     "longitude": 14.0930687662971,
     "capacity": 5200,
     "colorCode": "#002456",
-    "colorCode": "#FFFFFF",
+    "colorCode2": "#FFFFFF",
     "league": "ELH",
     "timezone": "Europe/Prague",
     "arenaId": "ez_stadion_kladno",
