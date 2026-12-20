@@ -1614,15 +1614,94 @@
       { "name": "Ilfishalle", "from": "1975-09-01", "to": "1985-06-30" }
     ]
   },
+
+
+
+
+
+  {
+    "currentArena": "Mattoni Arena",
+    "teamName": "HC Energie Karlovy Vary",
+    "league": "ELH",
+    "history": [
+      { "name": "KV Arena", "from": "2009-09-01", "to": "2025-08-30" },
+      { "name": "Mattoni Arena", "from": "2025-09-01", "to": "2026-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Winning Group Arena",
+    "teamName": "Kometa Brno",
+    "league": "ELH",
+    "history": [
+      { "name": "Hala Rondo", "from": "2009-09-01", "to": "2011-08-30" },
+      { "name": "Kajot Arena", "from": "2011-09-01", "to": "2014-08-30" },
+      { "name": "Hala Rondo", "from": "2014-09-01", "to": "2015-08-30" },
+      { "name": "DRFG Arena", "from": "2015-09-01", "to": "2021-08-30" },
+      { "name": "Winning Group Arena", "from": "2021-09-01", "to": "2027-01-09" }
+    ]
+  },
+  {
+    "currentArena": "ČPP Arena",
+    "teamName": "Mountfield HK",
+    "league": "ELH",
+    "history": [
+      { "name": "ČEZ Stadion Hradec Králové", "from": "2014-09-01", "to": "2015-08-30" },
+      { "name": "Fortuna aréna", "from": "2015-09-01", "to": "2017-08-30" },
+      { "name": "ČPP Arena", "from": "2017-09-01", "to": null }
+    ]
+  },
   {
     "currentArena": "Home Credit Arena",
     "teamName": "Bílí Tygři Liberec",
     "league": "ELH",
     "history": [
-      { "name": "Tipsport Arena", "from": "2005-09-01", "to": "2014-06-30" },
+      { "name": "Zimní stadion Liberec", "from": "2002-09-01", "to": "2005-08-30" },
+      { "name": "Tipsport Arena", "from": "2005-09-01", "to": "2014-08-30" },
       { "name": "Home Credit Arena", "from": "2014-09-01", "to": null }
     ]
-  }, 
+  },
+  {
+    "currentArena": "Zimní stadion Ivana Hlinky",
+    "teamName": "Chemopetrol",
+    "league": "ELH",
+    "history": [
+      { "name": "Zimní stadion Litvínov", "from": "1996-09-01", "to": "2014-08-30" },
+      { "name": "Zimní stadion Ivana Hlinky", "from": "2004-09-01", "to": "2007-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Enteria arena",
+    "teamName": "Dynamo Pardubice",
+    "league": "ELH",
+    "history": [
+{ "name": "Tipsport Arena", "from": "2015-09-01", "to": "2018-08-30" },
+      { "name": "ČSOB Pojišťovna Arena", "from": "2018-09-01", "to": "2019-08-30" },
+      { "name": "Enteria arena", "from": "2019-09-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Enteria arena",
+    "teamName": "Moeller Pardubice",
+    "league": "ELH",
+    "history": [
+      { "name": "Duhová Aréna", "from": "2003-09-01", "to": "2005-08-30" },
+      { "name": "ČEZ Arena", "from": "2005-09-01", "to": "2009-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Aréna Pardubice",
+    "teamName": "IPB Pardubice",
+    "league": "ELH",
+    "history": [
+      { "name": "Zimní stadion města Pardubic", "from": "1997-09-01", "to": "2001-08-30" },
+      { "name": "Aréna Pardubice", "from": "2001-09-01", "to": "2002-08-30" }
+    ]
+  },
+
+
+
+
+  
 
 
 
