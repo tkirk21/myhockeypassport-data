@@ -1697,6 +1697,73 @@
       { "name": "Aréna Pardubice", "from": "2001-09-01", "to": "2002-08-30" }
     ]
   },
+  {
+    "currentArena": "ČEZ Aréna",
+    "teamName": "Lasselsberger Plzeň",
+    "league": "ELH",
+    "history": [
+      { "name": "Zimní stadion města Plzně", "from": "2003-09-01", "to": "2005-08-30" },
+      { "name": "ČEZ Aréna", "from": "2005-09-01", "to": "2009-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Logspeed CZ Arena",
+    "teamName": "Škoda Plzeň",
+    "league": "ELH",
+    "history": [
+     { "name": "ČEZ Aréna", "from": "2012-09-01", "to": "2015-08-30" },
+      { "name": "Home Monitoring Aréna", "from": "2015-09-01", "to": "2019-08-30" },
+      { "name": "Logspeed CZ Arena", "from": "2019-09-01", "to": "2002-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Budvar aréna",
+    "teamName": "České Budějovice",
+    "league": "ELH",
+    "history": [
+      { "name": "Zimní stadion České Budějovice", "from": "1993-09-01", "to": "2002-08-30" },
+      { "name": "Budvar aréna", "from": "2002-09-01", "to": "2004-08-30" }
+    ]
+  },
+  {
+    "currentArena": "Tipsport Arena",
+    "teamName": "Sparta Praha",
+    "league": "ELH",
+    "history": [
+      { "name": "Sportovní hala ČSTV", "from": "1993-09-01", "to": "1999-08-30" },
+      { "name": "Paegas Arena", "from": "1999-09-01", "to": "2002-08-30" },
+      { "name": "T-Mobile Arena", "from": "2002-09-01", "to": "2008-08-30" },
+      { "name": "Tesla Arena", "from": "2008-09-01", "to": "2011-08-30" },
+      { "name": "Tipsport Arena", "from": "2011-09-01", "to": "2015-08-30" }
+    ]
+  },
+   {
+    "currentArena": "Mustang Aréna",
+    "teamName": "Vítkovice Ridera",
+    "league": "ELH",
+    "history": [
+      { "name": "Ostravar Aréna", "from": "2016-09-01", "to": "2026-08-30" },
+      { "name": "Mustang Aréna", "from": "2026-09-01", "to": null }
+    ]
+  },
+  {
+    "currentArena": "Ostravar Aréna",
+    "teamName": "Vítkovice Steel",
+    "league": "ELH",
+    "history": [
+      { "name": "ČEZ Aréna", "from": "2005-09-01", "to": "2026-08-30" },
+      { "name": "Ostravar Aréna", "from": "2015-09-01", "to": "2016-08-30" }
+    ]
+  },
+  {
+    "currentArena": "ČEZ Aréna",
+    "teamName": "Vítkovice",
+    "league": "ELH",
+    "history": [
+      { "name": "Palác kultury a sportu", "from": "1993-09-01", "to": "2003-08-30" },
+      { "name": "ČEZ Aréna", "from": "2003-09-01", "to": "2005-08-30" }
+    ]
+  },
 
 
 
