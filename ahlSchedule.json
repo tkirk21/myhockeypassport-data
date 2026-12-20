@@ -1,3025 +1,5 @@
 [
   {
-  "id": "ahl_2026110411",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Hartford Wolf Pack",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-05T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110412",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Texas Stars",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-05T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110413",
-  "league": "AHL",
-  "team": "Laval Rocket",
-  "opponent": "Lehigh Valley Phantoms",
-  "arena": "Place Bell",
-  "city": "Laval, Quebec",
-  "date": "2026-11-05T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110414",
-  "league": "AHL",
-  "team": "Hamilton Hammers",
-  "opponent": "Toronto Marlies",
-  "arena": "TD Coliseum",
-  "city": "Hamilton, Ontario",
-  "date": "2026-11-05T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110415",
-  "league": "AHL",
-  "team": "Rochester Americans",
-  "opponent": "Cleveland Monsters",
-  "arena": "Blue Cross Arena",
-  "city": "Rochester, New York",
-  "date": "2026-11-05T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026110416",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "San Jose Barracuda",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-05T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026110417",
-  "league": "AHL",
-  "team": "Coachella Valley Firebirds",
-  "opponent": "Colorado Eagles",
-  "arena": "Acrisure Arena",
-  "city": "Thousand Palms, California",
-  "date": "2026-11-05T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026110518",
-  "league": "AHL",
-  "team": "Iowa Wild",
-  "opponent": "Rockford IceHogs",
-  "arena": "Casey’s Center",
-  "city": "Des Moines, Iowa",
-  "date": "2026-11-05T16:30:00Z"
-},
-
-{
-  "id": "ahl_2026110619",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Wilkes-Barre/Scranton Penguins",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110620",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Milwaukee Admirals",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110621",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Syracuse Crunch",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110622",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Lehigh Valley Phantoms",
-  "arena": "CIBC Place",
-  "city": "Belleville, Ontario",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110623",
-  "league": "AHL",
-  "team": "Laval Rocket",
-  "opponent": "Cleveland Monsters",
-  "arena": "Place Bell",
-  "city": "Laval, Quebec",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110624",
-  "league": "AHL",
-  "team": "Hamilton Hammers",
-  "opponent": "Providence Bruins",
-  "arena": "TD Coliseum",
-  "city": "Hamilton, Ontario",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110625",
-  "league": "AHL",
-  "team": "Springfield Thunderbirds",
-  "opponent": "Hershey Bears",
-  "arena": "MassMutual Center",
-  "city": "Springfield, Massachusetts",
-  "date": "2026-11-07T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026110626",
-  "league": "AHL",
-  "team": "Rochester Americans",
-  "opponent": "Hartford Wolf Pack",
-  "arena": "Blue Cross Arena",
-  "city": "Rochester, New York",
-  "date": "2026-11-07T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026110627",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Toronto Marlies",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-07T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110628",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Chicago Wolves",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-07T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026110629",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-07T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026110630",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "Calgary Wranglers",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-07T02:05:00Z"
-},
-
-{
-  "id": "ahl_2026110631",
-  "league": "AHL",
-  "team": "San Jose Barracuda",
-  "opponent": "Bakersfield Condors",
-  "arena": "Tech CU Arena",
-  "city": "San Jose, California",
-  "date": "2026-11-07T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026110632",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "San Diego Gulls",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-07T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026110633",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Ontario Reign",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-07T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026110734",
-  "league": "AHL",
-  "team": "Laval Rocket",
-  "opponent": "Cleveland Monsters",
-  "arena": "Place Bell",
-  "city": "Laval, Quebec",
-  "date": "2026-11-07T20:00:00Z"
-},
-
-{
-  "id": "ahl_2026110735",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Hartford Wolf Pack",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-07T22:00:00Z"
-},
-
-{
-  "id": "ahl_2026110736",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Wilkes-Barre/Scranton Penguins",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-07T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026110737",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Rochester Americans",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-07T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026110738",
-  "league": "AHL",
-  "team": "Springfield Thunderbirds",
-  "opponent": "Hershey Bears",
-  "arena": "MassMutual Center",
-  "city": "Springfield, Massachusetts",
-  "date": "2026-11-07T23:05:00Z"
-},
-
-{
-  "id": "ahl_2026110739",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Toronto Marlies",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-07T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026110740",
-  "league": "AHL",
-  "team": "Milwaukee Admirals",
-  "opponent": "Iowa Wild",
-  "arena": "UW-Milwaukee Panther Arena",
-  "city": "Milwaukee, Wisconsin",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110741",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Providence Bruins",
-  "arena": "CIBC Place",
-  "city": "Belleville, Ontario",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110742",
-  "league": "AHL",
-  "team": "Hamilton Hammers",
-  "opponent": "Lehigh Valley Phantoms",
-  "arena": "TD Coliseum",
-  "city": "Hamilton, Ontario",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110743",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-08T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026110744",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Chicago Wolves",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-08T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026110745",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Ontario Reign",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-08T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026110746",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "Calgary Wranglers",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-08T01:05:00Z"
-},
-
-{
-  "id": "ahl_2026110747",
-  "league": "AHL",
-  "team": "San Jose Barracuda",
-  "opponent": "Bakersfield Condors",
-  "arena": "Tech CU Arena",
-  "city": "San Jose, California",
-  "date": "2026-11-08T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026110748",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-08T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026110749",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "San Diego Gulls",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-08T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026110850",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Iowa Wild",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-08T22:00:00Z"
-},
-
-{
-  "id": "ahl_2026111051",
-  "league": "AHL",
-  "team": "Springfield Thunderbirds",
-  "opponent": "Hartford Wolf Pack",
-  "arena": "MassMutual Center",
-  "city": "Springfield, Massachusetts",
-  "date": "2026-11-10T15:35:00Z"
-},
-
-{
-  "id": "ahl_2026111052",
-  "league": "AHL",
-  "team": "Milwaukee Admirals",
-  "opponent": "Iowa Wild",
-  "arena": "UW-Milwaukee Panther Arena",
-  "city": "Milwaukee, Wisconsin",
-  "date": "2026-11-10T16:30:00Z"
-},
-
-{
-  "id": "ahl_2026111053",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Utica Comets",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-10T23:35:00Z"
-},
-
-{
-  "id": "ahl_2026111054",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Providence Bruins",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-11T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111055",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Manitoba Moose",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-11T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111056",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Calgary Wranglers",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-11T02:40:00Z"
-},
-
-{
-  "id": "ahl_2026111057",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Colorado Eagles",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-11T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026111158",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Rockford IceHogs",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-11T16:00:00Z"
-},
-
-{
-  "id": "ahl_2026111159",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Belleville Senators",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-11T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026111160",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Hamilton Hammers",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-12T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111161",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Providence Bruins",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-12T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111162",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Laval Rocket",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-12T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111163",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Manitoba Moose",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-12T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111164",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Colorado Eagles",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-12T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111165",
-  "league": "AHL",
-  "team": "San Diego Gulls",
-  "opponent": "San Jose Barracuda",
-  "arena": "Pechanga Arena San Diego",
-  "city": "San Diego, California",
-  "date": "2026-11-12T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026111266",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "Calgary Wranglers",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-13T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026111267",
-  "league": "AHL",
-  "team": "Coachella Valley Firebirds",
-  "opponent": "San Jose Barracuda",
-  "arena": "Acrisure Arena",
-  "city": "Thousand Palms, California",
-  "date": "2026-11-13T03:00:00Z"
-},
-
-{
-  "id": "ahl_2026111368",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Wilkes-Barre/Scranton Penguins",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111369",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Toronto Marlies",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-14T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111370",
-  "league": "AHL",
-  "team": "Providence Bruins",
-  "opponent": "Springfield Thunderbirds",
-  "arena": "Amica Mutual Pavilion",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-14T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026111371",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Hamilton Hammers",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-14T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026111372",
-  "league": "AHL",
-  "team": "Rochester Americans",
-  "opponent": "Laval Rocket",
-  "arena": "Blue Cross Arena",
-  "city": "Rochester, New York",
-  "date": "2026-11-14T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026111373",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Milwaukee Admirals",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111374",
-  "league": "AHL",
-  "team": "Iowa Wild",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Casey’s Center",
-  "city": "Des Moines, Iowa",
-  "date": "2026-11-14T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111375",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "San Diego Gulls",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-14T03:10:00Z"
-},
-
-{
-  "id": "ahl_2026111476",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Cleveland Monsters",
-  "arena": "CIBC Place",
-  "city": "Belleville, Ontario",
-  "date": "2026-11-14T21:00:00Z"
-},
-
-{
-  "id": "ahl_2026111477",
-  "league": "AHL",
-  "team": "Rochester Americans",
-  "opponent": "Laval Rocket",
-  "arena": "Blue Cross Arena",
-  "city": "Rochester, New York",
-  "date": "2026-11-14T22:05:00Z"
-},
-
-{
-  "id": "ahl_2026111478",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Syracuse Crunch",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-14T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026111479",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Hamilton Hammers",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-14T23:05:00Z"
-},
-
-{
-  "id": "ahl_2026111480",
-  "league": "AHL",
-  "team": "Milwaukee Admirals",
-  "opponent": "Chicago Wolves",
-  "arena": "UW-Milwaukee Panther Arena",
-  "city": "Milwaukee, Wisconsin",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111481",
-  "league": "AHL",
-  "team": "Iowa Wild",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Casey’s Center",
-  "city": "Des Moines, Iowa",
-  "date": "2026-11-15T00:00:00Z"
-},
-
-{
-  "id": "ahl_2026111482",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Charlotte Checkers",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-15T00:05:00Z"
-},
-
-{
-  "id": "ahl_2026111483",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Springfield Thunderbirds",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-15T00:15:00Z"
-},
-
-{
-  "id": "ahl_2026111484",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Manitoba Moose",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-15T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111485",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-15T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026111486",
-  "league": "AHL",
-  "team": "San Jose Barracuda",
-  "opponent": "San Diego Gulls",
-  "arena": "Tech CU Arena",
-  "city": "San Jose, California",
-  "date": "2026-11-15T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026111487",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "Texas Stars",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-15T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026111488",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "Calgary Wranglers",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-15T02:00:00Z"
-},
-
-{
-  "id": "ahl_2026111489",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Colorado Eagles",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-15T03:10:00Z"
-},
-
-{
-  "id": "ahl_2026111590",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Cleveland Monsters",
-  "arena": "CIBC Place",
-  "city": "Belleville, Ontario",
-  "date": "2026-11-15T18:00:00Z"
-},
-
-{
-  "id": "ahl_2026111591",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Charlotte Checkers",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-15T20:00:00Z"
-},
-
-{
-  "id": "ahl_2026111592",
-  "league": "AHL",
-  "team": "Providence Bruins",
-  "opponent": "Toronto Marlies",
-  "arena": "Amica Mutual Pavilion",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-15T20:05:00Z"
-},
-
-{
-  "id": "ahl_2026111593",
-  "league": "AHL",
-  "team": "Chicago Wolves",
-  "opponent": "Manitoba Moose",
-  "arena": "Allstate Arena",
-  "city": "Rosemont, Illinois",
-  "date": "2026-11-15T21:00:00Z"
-},
-
-{
-  "id": "ahl_2026111594",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "Texas Stars",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-15T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026111595",
-  "league": "AHL",
-  "team": "Coachella Valley Firebirds",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Acrisure Arena",
-  "city": "Thousand Palms, California",
-  "date": "2026-11-15T23:00:00Z"
-},
-
-{
-  "id": "ahl_2026111596",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Lehigh Valley Phantoms",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-15T23:05:00Z"
-},
-
-{
-  "id": "ahl_2026111597",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "Colorado Eagles",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-16T01:00:00Z"
-},
-
-{
-  "id": "ahl_2026111798",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Charlotte Checkers",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-17T16:00:00Z"
-},
-
-{
-  "id": "ahl_2026111799",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Colorado Eagles",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-17T18:30:00Z"
-},
-
-{
-  "id": "ahl_20261117100",
-  "league": "AHL",
-  "team": "Cleveland Monsters",
-  "opponent": "Hamilton Hammers",
-  "arena": "Rocket Arena",
-  "city": "Cleveland, Ohio",
-  "date": "2026-11-18T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261117101",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Chicago Wolves",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-18T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261117102",
-  "league": "AHL",
-  "team": "Calgary Wranglers",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-18T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261118103",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Laval Rocket",
-  "arena": "Canadian Tire Centre",
-  "city": "Ottawa, Ontario",
-  "date": "2026-11-18T15:30:00Z"
-},
-
-{
-  "id": "ahl_20261118104",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Milwaukee Admirals",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-18T23:35:00Z"
-},
-
-{
-  "id": "ahl_20261118105",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Manitoba Moose",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-19T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261118106",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Rochester Americans",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-19T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261118107",
-  "league": "AHL",
-  "team": "Calgary Wranglers",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-19T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261118108",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-19T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261118109",
-  "league": "AHL",
-  "team": "San Diego Gulls",
-  "opponent": "Bakersfield Condors",
-  "arena": "Pechanga Arena San Diego",
-  "city": "San Diego, California",
-  "date": "2026-11-19T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261118110",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "San Jose Barracuda",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-19T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261120111",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Rochester Americans",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261120112",
-  "league": "AHL",
-  "team": "Hamilton Hammers",
-  "opponent": "Belleville Senators",
-  "arena": "TD Coliseum",
-  "city": "Hamilton, Ontario",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261120113",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Wilkes-Barre/Scranton Penguins",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-21T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261120114",
-  "league": "AHL",
-  "team": "Springfield Thunderbirds",
-  "opponent": "Charlotte Checkers",
-  "arena": "MassMutual Center",
-  "city": "Springfield, Massachusetts",
-  "date": "2026-11-21T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261120115",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Rockford IceHogs",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-21T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261120116",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "San Jose Barracuda",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-21T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261120117",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-21T02:05:00Z"
-},
-
-{
-  "id": "ahl_20261120118",
-  "league": "AHL",
-  "team": "San Diego Gulls",
-  "opponent": "Iowa Wild",
-  "arena": "Pechanga Arena San Diego",
-  "city": "San Diego, California",
-  "date": "2026-11-21T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261120119",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Tucson Roadrunners",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-21T02:00:00Z"
-},
-
-{
-  "id": "ahl_20261121120",
-  "league": "AHL",
-  "team": "Toronto Marlies",
-  "opponent": "Chicago Wolves",
-  "arena": "Scotiabank Arena",
-  "city": "Toronto, Ontario",
-  "date": "2026-11-21T18:30:00Z"
-},
-
-{
-  "id": "ahl_20261121121",
-  "league": "AHL",
-  "team": "Laval Rocket",
-  "opponent": "Calgary Wranglers",
-  "arena": "Place Bell",
-  "city": "Laval, Quebec",
-  "date": "2026-11-21T20:00:00Z"
-},
-
-{
-  "id": "ahl_20261121122",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Milwaukee Admirals",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-21T23:00:00Z"
-},
-
-{
-  "id": "ahl_20261121123",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Rochester Americans",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-21T23:05:00Z"
-},
-
-{
-  "id": "ahl_20261121124",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Belleville Senators",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261121125",
-  "league": "AHL",
-  "team": "Cleveland Monsters",
-  "opponent": "Utica Comets",
-  "arena": "Rocket Arena",
-  "city": "Cleveland, Ohio",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261121126",
-  "league": "AHL",
-  "team": "Providence Bruins",
-  "opponent": "Charlotte Checkers",
-  "arena": "Amica Mutual Pavilion",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-22T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261121127",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Hershey Bears",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-22T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261121128",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "San Jose Barracuda",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-22T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261121129",
-  "league": "AHL",
-  "team": "Abbotsford Canucks",
-  "opponent": "Tucson Roadrunners",
-  "arena": "Rogers Forum",
-  "city": "Abbotsford, British Columbia",
-  "date": "2026-11-22T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261121130",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-22T01:05:00Z"
-},
-
-{
-  "id": "ahl_20261121131",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-22T02:00:00Z"
-},
-
-{
-  "id": "ahl_20261121132",
-  "league": "AHL",
-  "team": "San Diego Gulls",
-  "opponent": "Iowa Wild",
-  "arena": "Pechanga Arena San Diego",
-  "city": "San Diego, California",
-  "date": "2026-11-22T02:00:00Z"
-},
-
-{
-  "id": "ahl_20261121133",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Henderson Silver Knights",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-22T03:10:00Z"
-},
-
-{
-  "id": "ahl_20261122134",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Springfield Thunderbirds",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-22T20:00:00Z"
-},
-
-{
-  "id": "ahl_20261122135",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Rockford IceHogs",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-22T19:00:00Z"
-},
-
-{
-  "id": "ahl_20261122136",
-  "league": "AHL",
-  "team": "Cleveland Monsters",
-  "opponent": "Utica Comets",
-  "arena": "Rocket Arena",
-  "city": "Cleveland, Ohio",
-  "date": "2026-11-22T20:00:00Z"
-},
-
-{
-  "id": "ahl_20261122137",
-  "league": "AHL",
-  "team": "Providence Bruins",
-  "opponent": "Milwaukee Admirals",
-  "arena": "Amica Mutual Pavilion",
-  "city": "Providence, Rhode Island",
-  "date": "2026-11-22T20:05:00Z"
-},
-
-{
-  "id": "ahl_20261122138",
-  "league": "AHL",
-  "team": "Toronto Marlies",
-  "opponent": "Chicago Wolves",
-  "arena": "Coca-Cola Coliseum",
-  "city": "Toronto, Ontario",
-  "date": "2026-11-22T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261122139",
-  "league": "AHL",
-  "team": "Ontario Reign",
-  "opponent": "Henderson Silver Knights",
-  "arena": "Toyota Arena",
-  "city": "Ontario, California",
-  "date": "2026-11-22T23:00:00Z"
-},
-
-{
-  "id": "ahl_20261122140",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-23T01:10:00Z"
-},
-
-{
-  "id": "ahl_20261124141",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-24T15:30:00Z"
-},
-
-{
-  "id": "ahl_20261124142",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Tucson Roadrunners",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-25T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261124143",
-  "league": "AHL",
-  "team": "San Diego Gulls",
-  "opponent": "Ontario Reign",
-  "arena": "Pechanga Arena San Diego",
-  "city": "San Diego, California",
-  "date": "2026-11-25T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261125144",
-  "league": "AHL",
-  "team": "Belleville Senators",
-  "opponent": "Toronto Marlies",
-  "arena": "CIBC Place",
-  "city": "Belleville, Ontario",
-  "date": "2026-11-25T15:30:00Z"
-},
-
-{
-  "id": "ahl_20261125145",
-  "league": "AHL",
-  "team": "Hamilton Hammers",
-  "opponent": "Syracuse Crunch",
-  "arena": "TD Coliseum",
-  "city": "Hamilton, Ontario",
-  "date": "2026-11-25T16:00:00Z"
-},
-
-{
-  "id": "ahl_20261125146",
-  "league": "AHL",
-  "team": "Hershey Bears",
-  "opponent": "Wilkes-Barre/Scranton Penguins",
-  "arena": "Giant Center",
-  "city": "Hershey, Pennsylvania",
-  "date": "2026-11-26T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261125147",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Hartford Wolf Pack",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-26T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261125148",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Providence Bruins",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-26T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261125149",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Grand Rapids Griffins",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-26T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261125150",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Milwaukee Admirals",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-26T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261125151",
-  "league": "AHL",
-  "team": "Texas Stars",
-  "opponent": "Tucson Roadrunners",
-  "arena": "H-E-B Center at Cedar Park",
-  "city": "Cedar Park, Texas",
-  "date": "2026-11-26T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261125152",
-  "league": "AHL",
-  "team": "San Jose Barracuda",
-  "opponent": "Coachella Valley Firebirds",
-  "arena": "Tech CU Arena",
-  "city": "San Jose, California",
-  "date": "2026-11-26T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261125153",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-26T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261127154",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Hershey Bears",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-27T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261127155",
-  "league": "AHL",
-  "team": "Henderson Silver Knights",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Lee’s Family Forum",
-  "city": "Henderson, Nevada",
-  "date": "2026-11-27T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261127156",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Springfield Thunderbirds",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-27T22:00:00Z"
-},
-
-{
-  "id": "ahl_20261127157",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Iowa Wild",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261127158",
-  "league": "AHL",
-  "team": "Cleveland Monsters",
-  "opponent": "Hamilton Hammers",
-  "arena": "Rocket Arena",
-  "city": "Cleveland, Ohio",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261127159",
-  "league": "AHL",
-  "team": "Utica Comets",
-  "opponent": "Laval Rocket",
-  "arena": "NBT Bank Arena",
-  "city": "Utica, New York",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261127160",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Providence Bruins",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-28T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261127161",
-  "league": "AHL",
-  "team": "Rochester Americans",
-  "opponent": "Syracuse Crunch",
-  "arena": "Blue Cross Arena",
-  "city": "Rochester, New York",
-  "date": "2026-11-28T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261127162",
-  "league": "AHL",
-  "team": "Chicago Wolves",
-  "opponent": "Milwaukee Admirals",
-  "arena": "Allstate Arena",
-  "city": "Rosemont, Illinois",
-  "date": "2026-11-28T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261127163",
-  "league": "AHL",
-  "team": "Rockford IceHogs",
-  "opponent": "Texas Stars",
-  "arena": "BMO Center",
-  "city": "Rockford, Illinois",
-  "date": "2026-11-28T01:00:00Z"
-},
-
-{
-  "id": "ahl_20261127164",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "San Diego Gulls",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-28T01:05:00Z"
-},
-
-{
-  "id": "ahl_20261127165",
-  "league": "AHL",
-  "team": "Coachella Valley Firebirds",
-  "opponent": "Bakersfield Condors",
-  "arena": "Acrisure Arena",
-  "city": "Thousand Palms, California",
-  "date": "2026-11-28T03:00:00Z"
-},
-
-{
-  "id": "ahl_20261128166",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Belleville Senators",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-28T19:00:00Z"
-},
-
-{
-  "id": "ahl_20261128167",
-  "league": "AHL",
-  "team": "Charlotte Checkers",
-  "opponent": "Hershey Bears",
-  "arena": "Bojangles Coliseum",
-  "city": "Charlotte, North Carolina",
-  "date": "2026-11-28T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261128168",
-  "league": "AHL",
-  "team": "Toronto Marlies",
-  "opponent": "Rochester Americans",
-  "arena": "Coca-Cola Coliseum",
-  "city": "Toronto, Ontario",
-  "date": "2026-11-28T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261128169",
-  "league": "AHL",
-  "team": "Colorado Eagles",
-  "opponent": "San Diego Gulls",
-  "arena": "Blue Federal Credit Union Arena",
-  "city": "Loveland, Colorado",
-  "date": "2026-11-28T22:05:00Z"
-},
-
-{
-  "id": "ahl_20261128170",
-  "league": "AHL",
-  "team": "Springfield Thunderbirds",
-  "opponent": "Utica Comets",
-  "arena": "MassMutual Center",
-  "city": "Springfield, Massachusetts",
-  "date": "2026-11-28T23:05:00Z"
-},
-
-{
-  "id": "ahl_20261128171",
-  "league": "AHL",
-  "team": "Milwaukee Admirals",
-  "opponent": "Rockford IceHogs",
-  "arena": "UW-Milwaukee Panther Arena",
-  "city": "Milwaukee, Wisconsin",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261128172",
-  "league": "AHL",
-  "team": "Syracuse Crunch",
-  "opponent": "Laval Rocket",
-  "arena": "Upstate Medical University Arena",
-  "city": "Syracuse, New York",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261128173",
-  "league": "AHL",
-  "team": "Cleveland Monsters",
-  "opponent": "Hamilton Hammers",
-  "arena": "Rocket Arena",
-  "city": "Cleveland, Ohio",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261128174",
-  "league": "AHL",
-  "team": "Lehigh Valley Phantoms",
-  "opponent": "Providence Bruins",
-  "arena": "PPL Center",
-  "city": "Allentown, Pennsylvania",
-  "date": "2026-11-29T00:05:00Z"
-},
-
-{
-  "id": "ahl_20261128175",
-  "league": "AHL",
-  "team": "Calgary Wranglers",
-  "opponent": "Ontario Reign",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-29T00:00:00Z"
-},
-
-{
-  "id": "ahl_20261128176",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "San Jose Barracuda",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-29T02:00:00Z"
-},
-
-{
-  "id": "ahl_20261128177",
-  "league": "AHL",
-  "team": "Coachella Valley Firebirds",
-  "opponent": "Henderson Silver Knights",
-  "arena": "Acrisure Arena",
-  "city": "Thousand Palms, California",
-  "date": "2026-11-29T02:00:00Z"
-},
-
-{
-  "id": "ahl_20261128178",
-  "league": "AHL",
-  "team": "Bakersfield Condors",
-  "opponent": "Abbotsford Canucks",
-  "arena": "Dignity Health Arena",
-  "city": "Bakersfield, California",
-  "date": "2026-11-29T03:10:00Z"
-},
-
-{
-  "id": "ahl_20261129179",
-  "league": "AHL",
-  "team": "Hartford Wolf Pack",
-  "opponent": "Springfield Thunderbirds",
-  "arena": "PeoplesBank Arena",
-  "city": "Hartford, Connecticut",
-  "date": "2026-11-29T20:00:00Z"
-},
-
-{
-  "id": "ahl_20261129180",
-  "league": "AHL",
-  "team": "Manitoba Moose",
-  "opponent": "Belleville Senators",
-  "arena": "Canada Life Centre",
-  "city": "Winnipeg, Manitoba",
-  "date": "2026-11-29T19:00:00Z"
-},
-
-{
-  "id": "ahl_20261129181",
-  "league": "AHL",
-  "team": "Wilkes-Barre/Scranton Penguins",
-  "opponent": "Lehigh Valley Phantoms",
-  "arena": "Mohegan Arena at Casey Plaza",
-  "city": "Wilkes-Barre Township, Pennsylvania",
-  "date": "2026-11-29T20:05:00Z"
-},
-
-{
-  "id": "ahl_20261129182",
-  "league": "AHL",
-  "team": "Grand Rapids Griffins",
-  "opponent": "Iowa Wild",
-  "arena": "Van Andel Arena",
-  "city": "Grand Rapids, Michigan",
-  "date": "2026-11-29T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261129183",
-  "league": "AHL",
-  "team": "Chicago Wolves",
-  "opponent": "Texas Stars",
-  "arena": "Allstate Arena",
-  "city": "Rosemont, Illinois",
-  "date": "2026-11-29T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261129184",
-  "league": "AHL",
-  "team": "Toronto Marlies",
-  "opponent": "Rochester Americans",
-  "arena": "Coca-Cola Coliseum",
-  "city": "Toronto, Ontario",
-  "date": "2026-11-29T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261129185",
-  "league": "AHL",
-  "team": "Calgary Wranglers",
-  "opponent": "Ontario Reign",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-29T21:00:00Z"
-},
-
-{
-  "id": "ahl_20261129186",
-  "league": "AHL",
-  "team": "Tucson Roadrunners",
-  "opponent": "San Jose Barracuda",
-  "arena": "Tucson Convention Center Arena",
-  "city": "Tucson, Arizona",
-  "date": "2026-11-29T23:00:00Z"
-},
-
-  {
-    "id": "ahl_2026120101",
-    "league": "AHL",
-    "team": "Milwaukee Admirals",
-    "opponent": "Texas Stars",
-    "arena": "UW-Milwaukee Panther Arena",
-    "city": "Milwaukee, Wisconsin",
-    "date": "2026-12-02T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120102",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Chicago Wolves",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-02T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120103",
-    "league": "AHL",
-    "team": "San Jose Barracuda",
-    "opponent": "Bakersfield Condors",
-    "arena": "Tech CU Arena",
-    "city": "San Jose, California",
-    "date": "2026-12-02T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120104",
-    "league": "AHL",
-    "team": "Henderson Silver Knights",
-    "opponent": "San Diego Gulls",
-    "arena": "Lee’s Family Forum",
-    "city": "Henderson, Nevada",
-    "date": "2026-12-02T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120205",
-    "league": "AHL",
-    "team": "Grand Rapids Griffins",
-    "opponent": "Manitoba Moose",
-    "arena": "Van Andel Arena",
-    "city": "Grand Rapids, Michigan",
-    "date": "2026-12-03T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120206",
-    "league": "AHL",
-    "team": "Cleveland Monsters",
-    "opponent": "Rochester Americans",
-    "arena": "Rocket Arena",
-    "city": "Cleveland, Ohio",
-    "date": "2026-12-03T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120207",
-    "league": "AHL",
-    "team": "Utica Comets",
-    "opponent": "Hamilton Hammers",
-    "arena": "NBT Bank Arena",
-    "city": "Utica, New York",
-    "date": "2026-12-03T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120208",
-    "league": "AHL",
-    "team": "Belleville Senators",
-    "opponent": "Wilkes-Barre/Scranton Penguins",
-    "arena": "CIBC Place",
-    "city": "Belleville, Ontario",
-    "date": "2026-12-03T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120209",
-    "league": "AHL",
-    "team": "Laval Rocket",
-    "opponent": "Toronto Marlies",
-    "arena": "Place Bell",
-    "city": "Laval, Quebec",
-    "date": "2026-12-03T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120210",
-    "league": "AHL",
-    "team": "Lehigh Valley Phantoms",
-    "opponent": "Hershey Bears",
-    "arena": "PPL Center",
-    "city": "Allentown, Pennsylvania",
-    "date": "2026-12-03T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120211",
-    "league": "AHL",
-    "team": "Ontario Reign",
-    "opponent": "Calgary Wranglers",
-    "arena": "Toyota Arena",
-    "city": "Ontario, California",
-    "date": "2026-12-03T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120212",
-    "league": "AHL",
-    "team": "Coachella Valley Firebirds",
-    "opponent": "Tucson Roadrunners",
-    "arena": "Acrisure Arena",
-    "city": "Thousand Palms, California",
-    "date": "2026-12-03T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120413",
-    "league": "AHL",
-    "team": "Charlotte Checkers",
-    "opponent": "Colorado Eagles",
-    "arena": "Bojangles Coliseum",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-12-05T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120414",
-    "league": "AHL",
-    "team": "Syracuse Crunch",
-    "opponent": "Toronto Marlies",
-    "arena": "Upstate Medical University Arena",
-    "city": "Syracuse, New York",
-    "date": "2026-12-05T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120415",
-    "league": "AHL",
-    "team": "Utica Comets",
-    "opponent": "Hamilton Hammers",
-    "arena": "NBT Bank Arena",
-    "city": "Utica, New York",
-    "date": "2026-12-05T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120416",
-    "league": "AHL",
-    "team": "Laval Rocket",
-    "opponent": "Wilkes-Barre/Scranton Penguins",
-    "arena": "Place Bell",
-    "city": "Laval, Quebec",
-    "date": "2026-12-05T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120417",
-    "league": "AHL",
-    "team": "Springfield Thunderbirds",
-    "opponent": "Providence Bruins",
-    "arena": "MassMutual Center",
-    "city": "Springfield, Massachusetts",
-    "date": "2026-12-05T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120418",
-    "league": "AHL",
-    "team": "Rockford IceHogs",
-    "opponent": "Manitoba Moose",
-    "arena": "BMO Center",
-    "city": "Rockford, Illinois",
-    "date": "2026-12-05T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120419",
-    "league": "AHL",
-    "team": "San Diego Gulls",
-    "opponent": "Tucson Roadrunners",
-    "arena": "Pechanga Arena San Diego",
-    "city": "San Diego, California",
-    "date": "2026-12-05T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120420",
-    "league": "AHL",
-    "team": "San Jose Barracuda",
-    "opponent": "Texas Stars",
-    "arena": "Tech CU Arena",
-    "city": "San Jose, California",
-    "date": "2026-12-05T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120421",
-    "league": "AHL",
-    "team": "Coachella Valley Firebirds",
-    "opponent": "Calgary Wranglers",
-    "arena": "Acrisure Arena",
-    "city": "Thousand Palms, California",
-    "date": "2026-12-05T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120522",
-    "league": "AHL",
-    "team": "Rochester Americans",
-    "opponent": "Belleville Senators",
-    "arena": "Blue Cross Arena",
-    "city": "Rochester, New York",
-    "date": "2026-12-05T22:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120523",
-    "league": "AHL",
-    "team": "Charlotte Checkers",
-    "opponent": "Colorado Eagles",
-    "arena": "Bojangles Coliseum",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-12-05T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120524",
-    "league": "AHL",
-    "team": "Springfield Thunderbirds",
-    "opponent": "Utica Comets",
-    "arena": "MassMutual Center",
-    "city": "Springfield, Massachusetts",
-    "date": "2026-12-05T23:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120525",
-    "league": "AHL",
-    "team": "Hershey Bears",
-    "opponent": "Lehigh Valley Phantoms",
-    "arena": "Giant Center",
-    "city": "Hershey, Pennsylvania",
-    "date": "2026-12-06T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120526",
-    "league": "AHL",
-    "team": "Milwaukee Admirals",
-    "opponent": "Manitoba Moose",
-    "arena": "UW-Milwaukee Panther Arena",
-    "city": "Milwaukee, Wisconsin",
-    "date": "2026-12-05T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120527",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Grand Rapids Griffins",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-05T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120528",
-    "league": "AHL",
-    "team": "Syracuse Crunch",
-    "opponent": "Hamilton Hammers",
-    "arena": "Upstate Medical University Arena",
-    "city": "Syracuse, New York",
-    "date": "2026-12-06T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120529",
-    "league": "AHL",
-    "team": "Providence Bruins",
-    "opponent": "Hartford Wolf Pack",
-    "arena": "Amica Mutual Pavilion",
-    "city": "Providence, Rhode Island",
-    "date": "2026-12-06T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120530",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Cleveland Monsters",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-06T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120531",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Henderson Silver Knights",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-06T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120532",
-    "league": "AHL",
-    "team": "San Diego Gulls",
-    "opponent": "Tucson Roadrunners",
-    "arena": "Pechanga Arena San Diego",
-    "city": "San Diego, California",
-    "date": "2026-12-06T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120533",
-    "league": "AHL",
-    "team": "San Jose Barracuda",
-    "opponent": "Texas Stars",
-    "arena": "Tech CU Arena",
-    "city": "San Jose, California",
-    "date": "2026-12-06T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120534",
-    "league": "AHL",
-    "team": "Bakersfield Condors",
-    "opponent": "Ontario Reign",
-    "arena": "Dignity Health Arena",
-    "city": "Bakersfield, California",
-    "date": "2026-12-06T03:10:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120635",
-    "league": "AHL",
-    "team": "Hartford Wolf Pack",
-    "opponent": "Providence Bruins",
-    "arena": "PeoplesBank Arena",
-    "city": "Hartford, Connecticut",
-    "date": "2026-12-06T20:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120636",
-    "league": "AHL",
-    "team": "Lehigh Valley Phantoms",
-    "opponent": "Hershey Bears",
-    "arena": "PPL Center",
-    "city": "Allentown, Pennsylvania",
-    "date": "2026-12-06T20:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120637",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Cleveland Monsters",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-06T20:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120638",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Grand Rapids Griffins",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-06T20:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120639",
-    "league": "AHL",
-    "team": "Rockford IceHogs",
-    "opponent": "Milwaukee Admirals",
-    "arena": "BMO Center",
-    "city": "Rockford, Illinois",
-    "date": "2026-12-06T21:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120640",
-    "league": "AHL",
-    "team": "Ontario Reign",
-    "opponent": "Calgary Wranglers",
-    "arena": "Toyota Arena",
-    "city": "Ontario, California",
-    "date": "2026-12-06T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120641",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Henderson Silver Knights",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-06T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120642",
-    "league": "AHL",
-    "team": "Coachella Valley Firebirds",
-    "opponent": "Bakersfield Condors",
-    "arena": "Acrisure Arena",
-    "city": "Thousand Palms, California",
-    "date": "2026-12-07T01:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120843",
-    "league": "AHL",
-    "team": "Charlotte Checkers",
-    "opponent": "Wilkes-Barre/Scranton Penguins",
-    "arena": "Bojangles Coliseum",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-12-08T15:30:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120844",
-    "league": "AHL",
-    "team": "Rockford IceHogs",
-    "opponent": "Manitoba Moose",
-    "arena": "BMO Center",
-    "city": "Rockford, Illinois",
-    "date": "2026-12-09T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120845",
-    "league": "AHL",
-    "team": "Coachella Valley Firebirds",
-    "opponent": "Calgary Wranglers",
-    "arena": "Acrisure Arena",
-    "city": "Thousand Palms, California",
-    "date": "2026-12-09T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120946",
-    "league": "AHL",
-    "team": "Hartford Wolf Pack",
-    "opponent": "Springfield Thunderbirds",
-    "arena": "PeoplesBank Arena",
-    "city": "Hartford, Connecticut",
-    "date": "2026-12-09T23:30:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120947",
-    "league": "AHL",
-    "team": "Charlotte Checkers",
-    "opponent": "Wilkes-Barre/Scranton Penguins",
-    "arena": "Bojangles Coliseum",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-12-10T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120948",
-    "league": "AHL",
-    "team": "Toronto Marlies",
-    "opponent": "Cleveland Monsters",
-    "arena": "Coca-Cola Coliseum",
-    "city": "Toronto, Ontario",
-    "date": "2026-12-10T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120949",
-    "league": "AHL",
-    "team": "Laval Rocket",
-    "opponent": "Utica Comets",
-    "arena": "Place Bell",
-    "city": "Laval, Quebec",
-    "date": "2026-12-10T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120950",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Manitoba Moose",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-10T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120951",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Milwaukee Admirals",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-10T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120952",
-    "league": "AHL",
-    "team": "Ontario Reign",
-    "opponent": "San Jose Barracuda",
-    "arena": "Toyota Arena",
-    "city": "Ontario, California",
-    "date": "2026-12-10T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120953",
-    "league": "AHL",
-    "team": "San Diego Gulls",
-    "opponent": "Calgary Wranglers",
-    "arena": "Pechanga Arena San Diego",
-    "city": "San Diego, California",
-    "date": "2026-12-10T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026120954",
-    "league": "AHL",
-    "team": "Henderson Silver Knights",
-    "opponent": "Bakersfield Condors",
-    "arena": "Lee’s Family Forum",
-    "city": "Henderson, Nevada",
-    "date": "2026-12-10T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121155",
-    "league": "AHL",
-    "team": "Hartford Wolf Pack",
-    "opponent": "Rochester Americans",
-    "arena": "PeoplesBank Arena",
-    "city": "Hartford, Connecticut",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121156",
-    "league": "AHL",
-    "team": "Syracuse Crunch",
-    "opponent": "Utica Comets",
-    "arena": "Upstate Medical University Arena",
-    "city": "Syracuse, New York",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121157",
-    "league": "AHL",
-    "team": "Cleveland Monsters",
-    "opponent": "Laval Rocket",
-    "arena": "Rocket Arena",
-    "city": "Cleveland, Ohio",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121158",
-    "league": "AHL",
-    "team": "Hamilton Hammers",
-    "opponent": "Belleville Senators",
-    "arena": "TD Coliseum",
-    "city": "Hamilton, Ontario",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121159",
-    "league": "AHL",
-    "team": "Providence Bruins",
-    "opponent": "Springfield Thunderbirds",
-    "arena": "Amica Mutual Pavilion",
-    "city": "Providence, Rhode Island",
-    "date": "2026-12-12T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121160",
-    "league": "AHL",
-    "team": "Lehigh Valley Phantoms",
-    "opponent": "Hershey Bears",
-    "arena": "PPL Center",
-    "city": "Allentown, Pennsylvania",
-    "date": "2026-12-12T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121161",
-    "league": "AHL",
-    "team": "Milwaukee Admirals",
-    "opponent": "Rockford IceHogs",
-    "arena": "UW-Milwaukee Panther Arena",
-    "city": "Milwaukee, Wisconsin",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121162",
-    "league": "AHL",
-    "team": "Texas Stars",
-    "opponent": "Grand Rapids Griffins",
-    "arena": "H-E-B Center at Cedar Park",
-    "city": "Cedar Park, Texas",
-    "date": "2026-12-12T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121163",
-    "league": "AHL",
-    "team": "Tucson Roadrunners",
-    "opponent": "Henderson Silver Knights",
-    "arena": "Tucson Convention Center Arena",
-    "city": "Tucson, Arizona",
-    "date": "2026-12-12T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121164",
-    "league": "AHL",
-    "team": "Colorado Eagles",
-    "opponent": "San Jose Barracuda",
-    "arena": "Blue Federal Credit Union Arena",
-    "city": "Loveland, Colorado",
-    "date": "2026-12-12T02:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121165",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Bakersfield Condors",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-12T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121266",
-    "league": "AHL",
-    "team": "Cleveland Monsters",
-    "opponent": "Laval Rocket",
-    "arena": "Rocket Arena",
-    "city": "Cleveland, Ohio",
-    "date": "2026-12-12T18:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121267",
-    "league": "AHL",
-    "team": "Manitoba Moose",
-    "opponent": "Iowa Wild",
-    "arena": "Canada Life Centre",
-    "city": "Winnipeg, Manitoba",
-    "date": "2026-12-12T19:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121268",
-    "league": "AHL",
-    "team": "Wilkes-Barre/Scranton Penguins",
-    "opponent": "Hershey Bears",
-    "arena": "Mohegan Arena at Casey Plaza",
-    "city": "Wilkes-Barre Township, Pennsylvania",
-    "date": "2026-12-12T20:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121269",
-    "league": "AHL",
-    "team": "Hamilton Hammers",
-    "opponent": "Toronto Marlies",
-    "arena": "TD Coliseum",
-    "city": "Hamilton, Ontario",
-    "date": "2026-12-12T22:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121270",
-    "league": "AHL",
-    "team": "Utica Comets",
-    "opponent": "Hartford Wolf Pack",
-    "arena": "NBT Bank Arena",
-    "city": "Utica, New York",
-    "date": "2026-12-12T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121271",
-    "league": "AHL",
-    "team": "Springfield Thunderbirds",
-    "opponent": "Rochester Americans",
-    "arena": "MassMutual Center",
-    "city": "Springfield, Massachusetts",
-    "date": "2026-12-12T23:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121272",
-    "league": "AHL",
-    "team": "Belleville Senators",
-    "opponent": "Syracuse Crunch",
-    "arena": "CIBC Place",
-    "city": "Belleville, Ontario",
-    "date": "2026-12-13T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121273",
-    "league": "AHL",
-    "team": "Lehigh Valley Phantoms",
-    "opponent": "Charlotte Checkers",
-    "arena": "PPL Center",
-    "city": "Allentown, Pennsylvania",
-    "date": "2026-12-13T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121274",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Rockford IceHogs",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-13T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121275",
-    "league": "AHL",
-    "team": "Texas Stars",
-    "opponent": "Grand Rapids Griffins",
-    "arena": "H-E-B Center at Cedar Park",
-    "city": "Cedar Park, Texas",
-    "date": "2026-12-13T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121276",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Bakersfield Condors",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-13T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121277",
-    "league": "AHL",
-    "team": "Calgary Wranglers",
-    "opponent": "Coachella Valley Firebirds",
-    "arena": "Scotiabank Saddledome",
-    "city": "Calgary, Alberta",
-    "date": "2026-12-13T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121278",
-    "league": "AHL",
-    "team": "Colorado Eagles",
-    "opponent": "San Jose Barracuda",
-    "arena": "Blue Federal Credit Union Arena",
-    "city": "Loveland, Colorado",
-    "date": "2026-12-13T01:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121279",
-    "league": "AHL",
-    "team": "Ontario Reign",
-    "opponent": "San Diego Gulls",
-    "arena": "Toyota Arena",
-    "city": "Ontario, California",
-    "date": "2026-12-13T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121280",
-    "league": "AHL",
-    "team": "Tucson Roadrunners",
-    "opponent": "Henderson Silver Knights",
-    "arena": "Tucson Convention Center Arena",
-    "city": "Tucson, Arizona",
-    "date": "2026-12-13T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121381",
-    "league": "AHL",
-    "team": "Manitoba Moose",
-    "opponent": "Iowa Wild",
-    "arena": "Canada Life Centre",
-    "city": "Winnipeg, Manitoba",
-    "date": "2026-12-13T19:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121382",
-    "league": "AHL",
-    "team": "Providence Bruins",
-    "opponent": "Rochester Americans",
-    "arena": "Amica Mutual Pavilion",
-    "city": "Providence, Rhode Island",
-    "date": "2026-12-13T20:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121383",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Milwaukee Admirals",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-13T20:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121384",
-    "league": "AHL",
-    "team": "Toronto Marlies",
-    "opponent": "Syracuse Crunch",
-    "arena": "Coca-Cola Coliseum",
-    "city": "Toronto, Ontario",
-    "date": "2026-12-13T21:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121385",
-    "league": "AHL",
-    "team": "Hershey Bears",
-    "opponent": "Charlotte Checkers",
-    "arena": "Giant Center",
-    "city": "Hershey, Pennsylvania",
-    "date": "2026-12-13T22:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121386",
-    "league": "AHL",
-    "team": "Calgary Wranglers",
-    "opponent": "Coachella Valley Firebirds",
-    "arena": "Scotiabank Saddledome",
-    "city": "Calgary, Alberta",
-    "date": "2026-12-13T21:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121387",
-    "league": "AHL",
-    "team": "Wilkes-Barre/Scranton Penguins",
-    "opponent": "Lehigh Valley Phantoms",
-    "arena": "Mohegan Arena at Casey Plaza",
-    "city": "Wilkes-Barre Township, Pennsylvania",
-    "date": "2026-12-13T22:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121588",
-    "league": "AHL",
-    "team": "Wilkes-Barre/Scranton Penguins",
-    "opponent": "Charlotte Checkers",
-    "arena": "Mohegan Arena at Casey Plaza",
-    "city": "Wilkes-Barre Township, Pennsylvania",
-    "date": "2026-12-15T23:35:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121589",
-    "league": "AHL",
-    "team": "Toronto Marlies",
-    "opponent": "Laval Rocket",
-    "arena": "Coca-Cola Coliseum",
-    "city": "Toronto, Ontario",
-    "date": "2026-12-16T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121590",
-    "league": "AHL",
-    "team": "Tucson Roadrunners",
-    "opponent": "Ontario Reign",
-    "arena": "Tucson Convention Center Arena",
-    "city": "Tucson, Arizona",
-    "date": "2026-12-16T01:30:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121591",
-    "league": "AHL",
-    "team": "Colorado Eagles",
-    "opponent": "San Diego Gulls",
-    "arena": "Blue Federal Credit Union Arena",
-    "city": "Loveland, Colorado",
-    "date": "2026-12-16T02:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121592",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Hamilton Hammers",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-16T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121693",
-    "league": "AHL",
-    "team": "Manitoba Moose",
-    "opponent": "Rockford IceHogs",
-    "arena": "Canada Life Centre",
-    "city": "Winnipeg, Manitoba",
-    "date": "2026-12-16T15:30:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121694",
-    "league": "AHL",
-    "team": "Chicago Wolves",
-    "opponent": "Milwaukee Admirals",
-    "arena": "Allstate Arena",
-    "city": "Rosemont, Illinois",
-    "date": "2026-12-16T16:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121695",
-    "league": "AHL",
-    "team": "Belleville Senators",
-    "opponent": "Laval Rocket",
-    "arena": "CIBC Place",
-    "city": "Belleville, Ontario",
-    "date": "2026-12-17T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121696",
-    "league": "AHL",
-    "team": "Springfield Thunderbirds",
-    "opponent": "Providence Bruins",
-    "arena": "MassMutual Center",
-    "city": "Springfield, Massachusetts",
-    "date": "2026-12-17T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121697",
-    "league": "AHL",
-    "team": "Rochester Americans",
-    "opponent": "Syracuse Crunch",
-    "arena": "Blue Cross Arena",
-    "city": "Rochester, New York",
-    "date": "2026-12-17T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121698",
-    "league": "AHL",
-    "team": "Tucson Roadrunners",
-    "opponent": "Ontario Reign",
-    "arena": "Tucson Convention Center Arena",
-    "city": "Tucson, Arizona",
-    "date": "2026-12-17T01:30:00Z"
-  },
-  
-  {
-    "id": "ahl_2026121699",
-    "league": "AHL",
-    "team": "Colorado Eagles",
-    "opponent": "San Diego Gulls",
-    "arena": "Blue Federal Credit Union Arena",
-    "city": "Loveland, Colorado",
-    "date": "2026-12-17T02:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261216100",
-    "league": "AHL",
-    "team": "Bakersfield Condors",
-    "opponent": "Henderson Silver Knights",
-    "arena": "Dignity Health Arena",
-    "city": "Bakersfield, California",
-    "date": "2026-12-17T02:40:00Z"
-  },
-  
-  {
-    "id": "ahl_20261216101",
-    "league": "AHL",
-    "team": "Abbotsford Canucks",
-    "opponent": "Hamilton Hammers",
-    "arena": "Rogers Forum",
-    "city": "Abbotsford, British Columbia",
-    "date": "2026-12-17T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261216102",
-    "league": "AHL",
-    "team": "Coachella Valley Firebirds",
-    "opponent": "San Jose Barracuda",
-    "arena": "Acrisure Arena",
-    "city": "Thousand Palms, California",
-    "date": "2026-12-17T03:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218103",
-    "league": "AHL",
-    "team": "Grand Rapids Griffins",
-    "opponent": "Milwaukee Admirals",
-    "arena": "Van Andel Arena",
-    "city": "Grand Rapids, Michigan",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218104",
-    "league": "AHL",
-    "team": "Cleveland Monsters",
-    "opponent": "Syracuse Crunch",
-    "arena": "Rocket Arena",
-    "city": "Cleveland, Ohio",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218105",
-    "league": "AHL",
-    "team": "Belleville Senators",
-    "opponent": "Utica Comets",
-    "arena": "CIBC Place",
-    "city": "Belleville, Ontario",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218106",
-    "league": "AHL",
-    "team": "Wilkes-Barre/Scranton Penguins",
-    "opponent": "Hershey Bears",
-    "arena": "Mohegan Arena at Casey Plaza",
-    "city": "Wilkes-Barre Township, Pennsylvania",
-    "date": "2026-12-19T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218107",
-    "league": "AHL",
-    "team": "Rochester Americans",
-    "opponent": "Toronto Marlies",
-    "arena": "Blue Cross Arena",
-    "city": "Rochester, New York",
-    "date": "2026-12-19T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218108",
-    "league": "AHL",
-    "team": "Manitoba Moose",
-    "opponent": "Rockford IceHogs",
-    "arena": "Canada Life Centre",
-    "city": "Winnipeg, Manitoba",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218109",
-    "league": "AHL",
-    "team": "Texas Stars",
-    "opponent": "Chicago Wolves",
-    "arena": "H-E-B Center at Cedar Park",
-    "city": "Cedar Park, Texas",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218110",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Lehigh Valley Phantoms",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-19T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218111",
-    "league": "AHL",
-    "team": "Calgary Wranglers",
-    "opponent": "Abbotsford Canucks",
-    "arena": "Scotiabank Saddledome",
-    "city": "Calgary, Alberta",
-    "date": "2026-12-19T01:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261218112",
-    "league": "AHL",
-    "team": "Bakersfield Condors",
-    "opponent": "San Jose Barracuda",
-    "arena": "Dignity Health Arena",
-    "city": "Bakersfield, California",
-    "date": "2026-12-19T03:10:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219113",
-    "league": "AHL",
-    "team": "Rochester Americans",
-    "opponent": "Hamilton Hammers",
-    "arena": "Blue Cross Arena",
-    "city": "Rochester, New York",
-    "date": "2026-12-19T20:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219114",
-    "league": "AHL",
-    "team": "Charlotte Checkers",
-    "opponent": "Springfield Thunderbirds",
-    "arena": "Bojangles Coliseum",
-    "city": "Charlotte, North Carolina",
-    "date": "2026-12-19T21:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219115",
-    "league": "AHL",
-    "team": "Toronto Marlies",
-    "opponent": "Laval Rocket",
-    "arena": "Coca-Cola Coliseum",
-    "city": "Toronto, Ontario",
-    "date": "2026-12-19T21:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219116",
-    "league": "AHL",
-    "team": "Hershey Bears",
-    "opponent": "Wilkes-Barre/Scranton Penguins",
-    "arena": "Giant Center",
-    "city": "Hershey, Pennsylvania",
-    "date": "2026-12-20T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219117",
-    "league": "AHL",
-    "team": "Grand Rapids Griffins",
-    "opponent": "Milwaukee Admirals",
-    "arena": "Van Andel Arena",
-    "city": "Grand Rapids, Michigan",
-    "date": "2026-12-20T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219118",
-    "league": "AHL",
-    "team": "Iowa Wild",
-    "opponent": "Lehigh Valley Phantoms",
-    "arena": "Casey’s Center",
-    "city": "Des Moines, Iowa",
-    "date": "2026-12-19T23:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219119",
-    "league": "AHL",
-    "team": "Cleveland Monsters",
-    "opponent": "Syracuse Crunch",
-    "arena": "Rocket Arena",
-    "city": "Cleveland, Ohio",
-    "date": "2026-12-20T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219120",
-    "league": "AHL",
-    "team": "Belleville Senators",
-    "opponent": "Utica Comets",
-    "arena": "CIBC Place",
-    "city": "Belleville, Ontario",
-    "date": "2026-12-20T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219121",
-    "league": "AHL",
-    "team": "Providence Bruins",
-    "opponent": "Hartford Wolf Pack",
-    "arena": "Amica Mutual Pavilion",
-    "city": "Providence, Rhode Island",
-    "date": "2026-12-20T00:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219122",
-    "league": "AHL",
-    "team": "Texas Stars",
-    "opponent": "Chicago Wolves",
-    "arena": "H-E-B Center at Cedar Park",
-    "city": "Cedar Park, Texas",
-    "date": "2026-12-20T00:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219123",
-    "league": "AHL",
-    "team": "Colorado Eagles",
-    "opponent": "Tucson Roadrunners",
-    "arena": "Blue Federal Credit Union Arena",
-    "city": "Loveland, Colorado",
-    "date": "2026-12-20T01:05:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219124",
-    "league": "AHL",
-    "team": "San Diego Gulls",
-    "opponent": "Coachella Valley Firebirds",
-    "arena": "Pechanga Arena San Diego",
-    "city": "San Diego, California",
-    "date": "2026-12-20T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219125",
-    "league": "AHL",
-    "team": "Henderson Silver Knights",
-    "opponent": "Ontario Reign",
-    "arena": "Lee’s Family Forum",
-    "city": "Henderson, Nevada",
-    "date": "2026-12-20T02:00:00Z"
-  },
-  
-  {
-    "id": "ahl_20261219126",
-    "league": "AHL",
-    "team": "Bakersfield Condors",
-    "opponent": "San Jose Barracuda",
-    "arena": "Dignity Health Arena",
-    "city": "Bakersfield, California",
-    "date": "2026-12-20T03:10:00Z"
-  },
-  
-  {
     "id": "ahl_20261220127",
     "league": "AHL",
     "team": "Charlotte Checkers",
@@ -3467,5 +447,3643 @@
     "arena": "Acrisure Arena",
     "city": "Thousand Palms, California",
     "date": "2027-01-01T01:00:00Z"
-  }
+  },
+  {
+  "id": "ahl_2027010101",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Charlotte Checkers",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-01T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027010102",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-01-02T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027010103",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Calgary Wranglers",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-02T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010204",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-02T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027010205",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Charlotte Checkers",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-02T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027010206",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Colorado Eagles",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-02T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027010207",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-02T22:00:00Z"
+},
+
+{
+  "id": "ahl_2027010208",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Utica Comets",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-02T22:05:00Z"
+},
+
+{
+  "id": "ahl_2027010209",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Cleveland Monsters",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-02T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027010210",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Providence Bruins",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-02T23:05:00Z"
+},
+
+{
+  "id": "ahl_2027010211",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010212",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Belleville Senators",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010213",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Iowa Wild",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-03T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010214",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Rockford IceHogs",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-03T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010215",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-03T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027010216",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-03T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027010217",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Ontario Reign",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-03T03:10:00Z"
+},
+
+{
+  "id": "ahl_2027010318",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Cleveland Monsters",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027010319",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Calgary Wranglers",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-03T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027010320",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Syracuse Crunch",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027010321",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027010322",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-03T20:05:00Z"
+},
+
+{
+  "id": "ahl_2027010323",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Rockford IceHogs",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-03T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027010324",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-03T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027010325",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-03T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027010326",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Colorado Eagles",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-04T01:10:00Z"
+},
+
+{
+  "id": "ahl_2027010427",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Chicago Wolves",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-05T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010528",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "San Diego Gulls",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-06T01:30:00Z"
+},
+
+{
+  "id": "ahl_2027010529",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Colorado Eagles",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-06T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027010630",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Hershey Bears",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-06T23:30:00Z"
+},
+
+{
+  "id": "ahl_2027010631",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Utica Comets",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-07T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010632",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Syracuse Crunch",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-07T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010633",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Laval Rocket",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-07T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010634",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Rockford IceHogs",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-07T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010635",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Ontario Reign",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-01-07T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027010736",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Syracuse Crunch",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010837",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010838",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Utica Comets",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010839",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Hamilton Hammers",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010840",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Hershey Bears",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-09T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027010841",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Laval Rocket",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-09T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027010842",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Texas Stars",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010843",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Bakersfield Condors",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-09T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010844",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-09T02:05:00Z"
+},
+
+{
+  "id": "ahl_2027010845",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027010846",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027010847",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "San Jose Barracuda",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-09T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027010848",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027010949",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Belleville Senators",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-09T22:05:00Z"
+},
+
+{
+  "id": "ahl_2027010950",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-09T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027010951",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Providence Bruins",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-09T23:30:00Z"
+},
+
+{
+  "id": "ahl_2027010952",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Iowa Wild",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010953",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Laval Rocket",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010954",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Utica Comets",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010955",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Rockford IceHogs",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-10T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027010956",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "San Jose Barracuda",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027010957",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-10T01:05:00Z"
+},
+
+{
+  "id": "ahl_2027010958",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-10T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027010959",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-10T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027010960",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-01-10T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027011061",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-10T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027011062",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Texas Stars",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-10T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027011063",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Bakersfield Condors",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-10T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027011064",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-10T20:05:00Z"
+},
+
+{
+  "id": "ahl_2027011065",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Rockford IceHogs",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-10T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027011066",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Iowa Wild",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-10T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027011067",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Toronto Marlies",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-10T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027011268",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011269",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-13T02:05:00Z"
+},
+
+{
+  "id": "ahl_2027011270",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "San Diego Gulls",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-13T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027011371",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Utica Comets",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011372",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Belleville Senators",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011373",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Cleveland Monsters",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011374",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Providence Bruins",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-14T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027011375",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Chicago Wolves",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-14T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027011376",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-14T02:05:00Z"
+},
+
+{
+  "id": "ahl_2027011377",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Manitoba Moose",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-14T02:40:00Z"
+},
+
+{
+  "id": "ahl_2027011378",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "San Jose Barracuda",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-14T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027011379",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "San Diego Gulls",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-14T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027011380",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Calgary Wranglers",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-01-14T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027011581",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Belleville Senators",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011582",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011583",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Hamilton Hammers",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011584",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011585",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011586",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Rochester Americans",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011587",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Rockford IceHogs",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-16T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027011588",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-16T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027011589",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Calgary Wranglers",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-16T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027011590",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Manitoba Moose",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-16T03:10:00Z"
+},
+
+{
+  "id": "ahl_2027011691",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Rochester Americans",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-16T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027011692",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Cleveland Monsters",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-16T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027011693",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Syracuse Crunch",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-01-16T23:05:00Z"
+},
+
+{
+  "id": "ahl_2027011694",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-16T23:05:00Z"
+},
+
+{
+  "id": "ahl_2027011695",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Toronto Marlies",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011696",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Hamilton Hammers",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011697",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Rockford IceHogs",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027011698",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Belleville Senators",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-17T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027011699",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Utica Comets",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-01-17T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270116100",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "San Jose Barracuda",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-17T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270116101",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Milwaukee Admirals",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-17T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270116102",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-17T01:05:00Z"
+},
+
+{
+  "id": "ahl_20270116103",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-17T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270116104",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-17T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270117105",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-17T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270117106",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Hershey Bears",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-01-17T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270117107",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Cleveland Monsters",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-17T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270117108",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "San Jose Barracuda",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-17T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270117109",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-01-17T22:05:00Z"
+},
+
+{
+  "id": "ahl_20270117110",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Milwaukee Admirals",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-17T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270117111",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Bakersfield Condors",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-17T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270117112",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Toronto Marlies",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-01-17T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270117113",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "San Diego Gulls",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-01-18T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270118114",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Rochester Americans",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-18T18:00:00Z"
+},
+
+{
+  "id": "ahl_20270118115",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Belleville Senators",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-18T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270118116",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Manitoba Moose",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-19T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270119117",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Toronto Marlies",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-20T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270119118",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Iowa Wild",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-20T01:30:00Z"
+},
+
+{
+  "id": "ahl_20270119119",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Manitoba Moose",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-20T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270120120",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Chicago Wolves",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-20T23:30:00Z"
+},
+
+{
+  "id": "ahl_20270120121",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Cleveland Monsters",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-21T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270120122",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Charlotte Checkers",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-21T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270120123",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Texas Stars",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-01-21T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270120124",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Iowa Wild",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-21T01:30:00Z"
+},
+
+{
+  "id": "ahl_20270120125",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-21T02:40:00Z"
+},
+
+{
+  "id": "ahl_20270120126",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-21T03:00:00Z"
+},
+
+{
+  "id": "ahl_20270122127",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270122128",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Hershey Bears",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270122129",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Toronto Marlies",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270122130",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Hamilton Hammers",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270122131",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Chicago Wolves",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270122132",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270122133",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Charlotte Checkers",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270122134",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Milwaukee Admirals",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-01-23T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270122135",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Colorado Eagles",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-23T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270122136",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Manitoba Moose",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-23T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270122137",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-23T03:10:00Z"
+},
+
+{
+  "id": "ahl_20270123138",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Cleveland Monsters",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-23T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270123139",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Hershey Bears",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-23T22:05:00Z"
+},
+
+{
+  "id": "ahl_20270123140",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Charlotte Checkers",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-23T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270123141",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-23T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270123142",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-23T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270123143",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Texas Stars",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270123144",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Toronto Marlies",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270123145",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Laval Rocket",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-01-24T00:15:00Z"
+},
+
+{
+  "id": "ahl_20270123146",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Manitoba Moose",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270123147",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "San Diego Gulls",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-01-24T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270123148",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Iowa Wild",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-01-24T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270123149",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Bakersfield Condors",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-01-24T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270124150",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Hershey Bears",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-01-24T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270124151",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Colorado Eagles",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-24T19:00:00Z"
+},
+
+{
+  "id": "ahl_20270124152",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Chicago Wolves",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-01-24T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270124153",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Laval Rocket",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-24T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270124154",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-24T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270124155",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Texas Stars",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-01-24T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270124156",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Belleville Senators",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-24T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270124157",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-24T22:05:00Z"
+},
+
+{
+  "id": "ahl_20270124158",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-24T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270124159",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Iowa Wild",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-01-25T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270126160",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Texas Stars",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-01-27T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270126161",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Bakersfield Condors",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-27T03:00:00Z"
+},
+
+{
+  "id": "ahl_20270127162",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Providence Bruins",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-28T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270127163",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-01-28T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270127164",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Syracuse Crunch",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-01-28T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270127165",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "San Jose Barracuda",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-01-28T03:00:00Z"
+},
+
+{
+  "id": "ahl_20270129166",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Chicago Wolves",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129167",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129168",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Hershey Bears",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129169",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Toronto Marlies",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129170",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Providence Bruins",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129171",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270129172",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270129173",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-30T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270129174",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-30T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270129175",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-30T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270129176",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Colorado Eagles",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-30T03:00:00Z"
+},
+
+{
+  "id": "ahl_20270129177",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Ontario Reign",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-30T03:00:00Z"
+},
+
+{
+  "id": "ahl_20270129178",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Calgary Wranglers",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-30T03:10:00Z"
+},
+
+{
+  "id": "ahl_20270130179",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Utica Comets",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-30T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270130180",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Rochester Americans",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-30T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270130181",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Belleville Senators",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-30T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270130182",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-01-30T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270130183",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270130184",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Syracuse Crunch",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270130185",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-31T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270130186",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-01-31T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270130187",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-01-31T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270130188",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Colorado Eagles",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-01-31T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270130189",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Ontario Reign",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-01-31T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270130190",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-01-31T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270130191",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Calgary Wranglers",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-01-31T03:10:00Z"
+},
+
+{
+  "id": "ahl_20270131192",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Utica Comets",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-01-31T18:00:00Z"
+},
+
+{
+  "id": "ahl_20270131193",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-31T19:00:00Z"
+},
+
+{
+  "id": "ahl_20270131194",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Hershey Bears",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-01-31T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270131195",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Rochester Americans",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-01-31T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270131196",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-01-31T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270131197",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Rockford IceHogs",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-01-31T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270131198",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-01-31T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270131199",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Belleville Senators",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-31T21:00:00Z"
+},
+  {
+  "id": "ahl_2027020201",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-03T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020302",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-02-03T23:35:00Z"
+},
+
+{
+  "id": "ahl_2027020303",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-04T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020304",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Toronto Marlies",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-02-04T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020305",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Rochester Americans",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-04T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020306",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Cleveland Monsters",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-02-04T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020307",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Belleville Senators",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-04T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020308",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Iowa Wild",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-04T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020309",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-02-04T02:40:00Z"
+},
+
+{
+  "id": "ahl_2027020310",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-02-04T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027020411",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Abbotsford Canucks",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-05T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020412",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "San Diego Gulls",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-05T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020513",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020514",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Providence Bruins",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020515",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Cleveland Monsters",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020516",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Rochester Americans",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020517",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Utica Comets",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020518",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-06T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027020519",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Iowa Wild",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-06T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020520",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Toronto Marlies",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-06T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020521",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Manitoba Moose",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-06T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020522",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-02-06T02:05:00Z"
+},
+
+{
+  "id": "ahl_2027020523",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Chicago Wolves",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-06T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027020524",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-02-06T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027020525",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Ontario Reign",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-02-06T03:10:00Z"
+},
+
+{
+  "id": "ahl_2027020626",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "San Diego Gulls",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-06T18:00:00Z"
+},
+
+{
+  "id": "ahl_2027020627",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Rochester Americans",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-06T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027020628",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Utica Comets",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-06T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027020629",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Abbotsford Canucks",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-06T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027020630",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Cleveland Monsters",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-06T22:00:00Z"
+},
+
+{
+  "id": "ahl_2027020631",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Providence Bruins",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-06T23:00:00Z"
+},
+
+{
+  "id": "ahl_2027020632",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-07T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020633",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Iowa Wild",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-02-07T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027020634",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-07T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027020635",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Toronto Marlies",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-07T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020636",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Manitoba Moose",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-07T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027020637",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-02-07T01:05:00Z"
+},
+
+{
+  "id": "ahl_2027020638",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Bakersfield Condors",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-02-07T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027020639",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Chicago Wolves",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-07T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027020640",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-02-07T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021241",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021242",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Texas Stars",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021243",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Providence Bruins",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021244",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Cleveland Monsters",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021245",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Hamilton Hammers",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021246",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Charlotte Checkers",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-13T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021247",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-02-13T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021248",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Ontario Reign",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-13T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021249",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Bakersfield Condors",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-13T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021250",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-02-13T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021251",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-13T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021252",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Calgary Wranglers",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-02-13T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021353",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Laval Rocket",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-02-13T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027021354",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Charlotte Checkers",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-02-13T20:05:00Z"
+},
+
+{
+  "id": "ahl_2027021355",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Belleville Senators",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-13T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027021356",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-13T22:00:00Z"
+},
+
+{
+  "id": "ahl_2027021357",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Providence Bruins",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-02-13T22:05:00Z"
+},
+
+{
+  "id": "ahl_2027021358",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021359",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Ontario Reign",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021360",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "Tucson Roadrunners",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021361",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Cleveland Monsters",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021362",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Texas Stars",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-02-14T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021363",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Bakersfield Condors",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-14T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021364",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Calgary Wranglers",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-02-14T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021365",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-14T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021366",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Colorado Eagles",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-14T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021567",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-15T18:00:00Z"
+},
+
+{
+  "id": "ahl_2027021568",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Utica Comets",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-15T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027021569",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Laval Rocket",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-02-15T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027021570",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-02-15T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027021571",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Providence Bruins",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-15T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027021572",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Colorado Eagles",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-15T20:00:00Z"
+},
+
+{
+  "id": "ahl_2027021673",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Iowa Wild",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-17T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021674",
+  "league": "AHL",
+  "team": "San Diego Gulls",
+  "opponent": "Calgary Wranglers",
+  "arena": "Pechanga Arena San Diego",
+  "city": "San Diego, California",
+  "date": "2027-02-17T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021675",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-17T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021776",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-17T16:00:00Z"
+},
+
+{
+  "id": "ahl_2027021777",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Iowa Wild",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-18T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021778",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Providence Bruins",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-02-18T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021779",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-18T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021780",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "Hartford Wolf Pack",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-02-18T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021781",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Cleveland Monsters",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-02-18T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021782",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Colorado Eagles",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-02-18T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021783",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "Bakersfield Condors",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-02-18T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021884",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Rockford IceHogs",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-02-18T17:00:00Z"
+},
+
+{
+  "id": "ahl_2027021885",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-02-19T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021986",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Hershey Bears",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021987",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Syracuse Crunch",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021988",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "ahl_2027021989",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Cleveland Monsters",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-02-20T00:05:00Z"
+},
+
+{
+  "id": "ahl_2027021990",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Henderson Silver Knights",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-20T01:00:00Z"
+},
+
+{
+  "id": "ahl_2027021991",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "San Jose Barracuda",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-20T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021992",
+  "league": "AHL",
+  "team": "Ontario Reign",
+  "opponent": "Bakersfield Condors",
+  "arena": "Toyota Arena",
+  "city": "Ontario, California",
+  "date": "2027-02-20T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027021993",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Calgary Wranglers",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-20T02:00:00Z"
+},
+
+{
+  "id": "ahl_2027021994",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Colorado Eagles",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-02-20T03:00:00Z"
+},
+
+{
+  "id": "ahl_2027022095",
+  "league": "AHL",
+  "team": "Manitoba Moose",
+  "opponent": "Milwaukee Admirals",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-02-20T19:00:00Z"
+},
+
+{
+  "id": "ahl_2027022096",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Toronto Marlies",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-20T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027022097",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Syracuse Crunch",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-20T21:00:00Z"
+},
+
+{
+  "id": "ahl_2027022098",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-20T22:00:00Z"
+},
+
+{
+  "id": "ahl_2027022099",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Hershey Bears",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-20T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270220100",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Rochester Americans",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-02-20T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270220101",
+  "league": "AHL",
+  "team": "Wilkes-Barre/Scranton Penguins",
+  "opponent": "Cleveland Monsters",
+  "arena": "Mohegan Arena at Casey Plaza",
+  "city": "Wilkes-Barre Township, Pennsylvania",
+  "date": "2027-02-20T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270220102",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "San Diego Gulls",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-02-20T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270220103",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Laval Rocket",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-02-21T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270220104",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Iowa Wild",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-21T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270220105",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Rockford IceHogs",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-02-21T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270220106",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Henderson Silver Knights",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-21T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270220107",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Calgary Wranglers",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-21T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270220108",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "San Jose Barracuda",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-21T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270220109",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Colorado Eagles",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-02-21T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270220110",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Ontario Reign",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-02-21T03:10:00Z"
+},
+
+{
+  "id": "ahl_20270221111",
+  "league": "AHL",
+  "team": "Charlotte Checkers",
+  "opponent": "Toronto Marlies",
+  "arena": "Bojangles Coliseum",
+  "city": "Charlotte, North Carolina",
+  "date": "2027-02-21T18:00:00Z"
+},
+
+{
+  "id": "ahl_20270221112",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Laval Rocket",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-02-21T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270221113",
+  "league": "AHL",
+  "team": "Lehigh Valley Phantoms",
+  "opponent": "Iowa Wild",
+  "arena": "PPL Center",
+  "city": "Allentown, Pennsylvania",
+  "date": "2027-02-21T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270221114",
+  "league": "AHL",
+  "team": "Springfield Thunderbirds",
+  "opponent": "San Diego Gulls",
+  "arena": "MassMutual Center",
+  "city": "Springfield, Massachusetts",
+  "date": "2027-02-21T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270221115",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Utica Comets",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-02-21T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270221116",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Chicago Wolves",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-21T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270223117",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-24T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270223118",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Ontario Reign",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-24T01:30:00Z"
+},
+
+{
+  "id": "ahl_20270223119",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-24T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270223120",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-02-24T02:05:00Z"
+},
+
+{
+  "id": "ahl_20270223121",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Bakersfield Condors",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-24T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270224122",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-02-24T23:05:00Z"
+},
+
+{
+  "id": "ahl_20270224123",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-24T23:30:00Z"
+},
+
+{
+  "id": "ahl_20270224124",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Syracuse Crunch",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270224125",
+  "league": "AHL",
+  "team": "Toronto Marlies",
+  "opponent": "Hamilton Hammers",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270224126",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Rochester Americans",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270224127",
+  "league": "AHL",
+  "team": "Belleville Senators",
+  "opponent": "Laval Rocket",
+  "arena": "CIBC Place",
+  "city": "Belleville, Ontario",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270224128",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-25T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270224129",
+  "league": "AHL",
+  "team": "Texas Stars",
+  "opponent": "Grand Rapids Griffins",
+  "arena": "H-E-B Center at Cedar Park",
+  "city": "Cedar Park, Texas",
+  "date": "2027-02-25T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270224130",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "San Diego Gulls",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-02-25T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270224131",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Ontario Reign",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-25T01:30:00Z"
+},
+
+{
+  "id": "ahl_20270224132",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Henderson Silver Knights",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-25T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270224133",
+  "league": "AHL",
+  "team": "Colorado Eagles",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Blue Federal Credit Union Arena",
+  "city": "Loveland, Colorado",
+  "date": "2027-02-25T02:05:00Z"
+},
+
+{
+  "id": "ahl_20270224134",
+  "league": "AHL",
+  "team": "Abbotsford Canucks",
+  "opponent": "Bakersfield Condors",
+  "arena": "Rogers Forum",
+  "city": "Abbotsford, British Columbia",
+  "date": "2027-02-25T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270226135",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Charlotte Checkers",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270226136",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Belleville Senators",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270226137",
+  "league": "AHL",
+  "team": "Utica Comets",
+  "opponent": "Syracuse Crunch",
+  "arena": "NBT Bank Arena",
+  "city": "Utica, New York",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270226138",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Toronto Marlies",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270226139",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-02-27T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270226140",
+  "league": "AHL",
+  "team": "Rochester Americans",
+  "opponent": "Hamilton Hammers",
+  "arena": "Blue Cross Arena",
+  "city": "Rochester, New York",
+  "date": "2027-02-27T00:05:00Z"
+},
+
+{
+  "id": "ahl_20270226141",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Manitoba Moose",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-27T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270226142",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-27T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270226143",
+  "league": "AHL",
+  "team": "Iowa Wild",
+  "opponent": "San Diego Gulls",
+  "arena": "Casey’s Center",
+  "city": "Des Moines, Iowa",
+  "date": "2027-02-27T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270227144",
+  "league": "AHL",
+  "team": "Laval Rocket",
+  "opponent": "Toronto Marlies",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-27T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270227145",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Ontario Reign",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-27T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270227146",
+  "league": "AHL",
+  "team": "Hamilton Hammers",
+  "opponent": "Rochester Americans",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-27T22:00:00Z"
+},
+
+{
+  "id": "ahl_20270227147",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-27T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270227148",
+  "league": "AHL",
+  "team": "Hartford Wolf Pack",
+  "opponent": "Charlotte Checkers",
+  "arena": "PeoplesBank Arena",
+  "city": "Hartford, Connecticut",
+  "date": "2027-02-27T23:30:00Z"
+},
+
+{
+  "id": "ahl_20270227149",
+  "league": "AHL",
+  "team": "Milwaukee Admirals",
+  "opponent": "Manitoba Moose",
+  "arena": "UW-Milwaukee Panther Arena",
+  "city": "Milwaukee, Wisconsin",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270227150",
+  "league": "AHL",
+  "team": "Grand Rapids Griffins",
+  "opponent": "Texas Stars",
+  "arena": "Van Andel Arena",
+  "city": "Grand Rapids, Michigan",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270227151",
+  "league": "AHL",
+  "team": "Syracuse Crunch",
+  "opponent": "Utica Comets",
+  "arena": "Upstate Medical University Arena",
+  "city": "Syracuse, New York",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270227152",
+  "league": "AHL",
+  "team": "Cleveland Monsters",
+  "opponent": "Belleville Senators",
+  "arena": "Rocket Arena",
+  "city": "Cleveland, Ohio",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "ahl_20270227153",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Wilkes-Barre/Scranton Penguins",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-02-28T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270227154",
+  "league": "AHL",
+  "team": "Rockford IceHogs",
+  "opponent": "Iowa Wild",
+  "arena": "BMO Center",
+  "city": "Rockford, Illinois",
+  "date": "2027-02-28T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270227155",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Colorado Eagles",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-02-28T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270227156",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-28T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270227157",
+  "league": "AHL",
+  "team": "Coachella Valley Firebirds",
+  "opponent": "Bakersfield Condors",
+  "arena": "Acrisure Arena",
+  "city": "Thousand Palms, California",
+  "date": "2027-02-28T02:00:00Z"
+},
+
+{
+  "id": "ahl_20270228158",
+  "league": "AHL",
+  "team": "Calgary Wranglers",
+  "opponent": "Ontario Reign",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-28T18:00:00Z"
+},
+
+{
+  "id": "ahl_20270228159",
+  "league": "AHL",
+  "team": "Hershey Bears",
+  "opponent": "Springfield Thunderbirds",
+  "arena": "Giant Center",
+  "city": "Hershey, Pennsylvania",
+  "date": "2027-02-28T20:00:00Z"
+},
+
+{
+  "id": "ahl_20270228160",
+  "league": "AHL",
+  "team": "Providence Bruins",
+  "opponent": "Lehigh Valley Phantoms",
+  "arena": "Amica Mutual Pavilion",
+  "city": "Providence, Rhode Island",
+  "date": "2027-02-28T20:05:00Z"
+},
+
+{
+  "id": "ahl_20270228161",
+  "league": "AHL",
+  "team": "Chicago Wolves",
+  "opponent": "Texas Stars",
+  "arena": "Allstate Arena",
+  "city": "Rosemont, Illinois",
+  "date": "2027-02-28T21:00:00Z"
+},
+
+{
+  "id": "ahl_20270228162",
+  "league": "AHL",
+  "team": "Tucson Roadrunners",
+  "opponent": "Abbotsford Canucks",
+  "arena": "Tucson Convention Center Arena",
+  "city": "Tucson, Arizona",
+  "date": "2027-02-28T23:00:00Z"
+},
+
+{
+  "id": "ahl_20270228163",
+  "league": "AHL",
+  "team": "San Jose Barracuda",
+  "opponent": "Colorado Eagles",
+  "arena": "Tech CU Arena",
+  "city": "San Jose, California",
+  "date": "2027-03-01T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270228164",
+  "league": "AHL",
+  "team": "Henderson Silver Knights",
+  "opponent": "San Diego Gulls",
+  "arena": "Lee’s Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-03-01T01:00:00Z"
+},
+
+{
+  "id": "ahl_20270228165",
+  "league": "AHL",
+  "team": "Bakersfield Condors",
+  "opponent": "Coachella Valley Firebirds",
+  "arena": "Dignity Health Arena",
+  "city": "Bakersfield, California",
+  "date": "2027-03-01T01:10:00Z"
+}  
 ]
