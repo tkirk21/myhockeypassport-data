@@ -2837,6 +2837,5543 @@
   "arena": "Hamilton Community Ice Arena",
   "city": "Columbus, Indiana",
   "date": "2026-12-31T17:00:00Z"
+},
+{
+  "id": "fphl_2027010801",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010902",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012203",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012304",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027013005",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010106",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-01T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010207",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011508",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011609",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012910",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027013011",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010212",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010213",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011514",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Columbus River Dragons",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011615",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Columbus River Dragons",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012216",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012317",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010818",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010919",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012320",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012921",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010222",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Fresno Falcons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-02T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010823",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-08T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010924",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-09T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010225",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Indiana Sentinels",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010326",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Indiana Sentinels",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010827",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Indiana Sentinels",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-08T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010928",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Indiana Sentinels",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011529",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011630",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012231",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Indiana Sentinels",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010132",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-01T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011533",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011634",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012935",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-29T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027013036",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-30T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010137",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-01T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010238",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010839",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-08T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010940",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-09T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027012941",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-29T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027013042",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-30T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010143",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-01T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010844",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-08T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010945",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012246",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012347",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012848",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012949",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010850",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Motor City Rockers",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010951",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Motor City Rockers",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012252",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Motor City Rockers",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012353",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Motor City Rockers",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012854",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012955",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Motor City Rockers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027013056",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Motor City Rockers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010557",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010658",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027011259",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Oceanside Shock",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011360",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Oceanside Shock",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012061",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010262",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011563",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011664",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012365",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011566",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-15T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027011667",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-16T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027012268",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-22T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027012369",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-23T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027011570",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027011671",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012972",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-29T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027013073",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-30T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010874",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010975",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011576",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027011677",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012278",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027012379",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010280",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012281",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Watertown Wolves",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027012982",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Watertown Wolves",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027013083",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Watertown Wolves",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010184",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-01T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010185",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-01T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010186",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-01T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010187",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-01T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010288",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Fresno Falcons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-02T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010289",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010290",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010291",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010292",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Indiana Sentinels",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010293",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010294",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027010295",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010396",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Indiana Sentinels",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027010597",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010698",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027010899",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270108100",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270108101",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-08T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270108102",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Indiana Sentinels",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-08T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270108103",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Motor City Rockers",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270108104",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-08T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270108105",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-08T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270108106",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270109107",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270109108",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270109109",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-09T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270109110",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Indiana Sentinels",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270109111",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Motor City Rockers",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270109112",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-01-09T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270109113",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270109114",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270112115",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Oceanside Shock",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270113116",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Oceanside Shock",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270115117",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-15T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270115118",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270115119",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Columbus River Dragons",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270115120",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270115121",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270115122",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270115123",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-15T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270115124",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270116125",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-16T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270116126",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270116127",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Columbus River Dragons",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270116128",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270116129",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270116130",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270116131",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-16T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270116132",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270120133",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Oceanside Shock",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270122134",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Indiana Sentinels",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270122135",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270122136",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270122137",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Watertown Wolves",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270122138",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Motor City Rockers",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270122139",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270122140",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-22T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270122141",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-22T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270123142",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270123143",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270123144",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270123145",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-01-23T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270123146",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Motor City Rockers",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270123147",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270123148",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-23T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270123149",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-23T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270128150",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270128151",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270129152",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-29T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270129153",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270129154",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270129155",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Motor City Rockers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270129156",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-29T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270129157",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-29T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270129158",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Watertown Wolves",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270129159",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270130160",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-01-30T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270130161",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270130162",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270130163",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Motor City Rockers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270130164",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-01-30T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270130165",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-01-30T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270130166",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Watertown Wolves",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-01-30T17:00:00Z"
+},
+  {
+  "id": "fphl_2027021901",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022002",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022603",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022704",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-27T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021205",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021306",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022007",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022608",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022709",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022810",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020511",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020612",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021213",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021314",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021915",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022016",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021217",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021318",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021919",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022020",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020521",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020622",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021223",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-12T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027021324",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-13T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027022825",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-28T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027021226",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Indiana Sentinels",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021327",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Indiana Sentinels",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021928",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Indiana Sentinels",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-19T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027022029",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Indiana Sentinels",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027022630",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022731",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020732",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-07T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021933",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021234",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021335",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022636",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022737",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020538",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021239",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021340",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020541",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020642",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022643",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022744",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020945",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Oceanside Shock",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021046",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Oceanside Shock",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-10T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021947",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022048",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022149",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-21T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021250",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021351",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020552",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-02-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027020653",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-02-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027021754",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-17T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027020555",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020656",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021957",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-19T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027022058",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027020559",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020660",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027022661",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022762",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-27T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020563",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020664",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021965",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027022066",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020567",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-02-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027020568",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020569",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020570",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020571",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020572",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020573",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020574",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020675",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-02-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027020776",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-07T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020677",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020678",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020679",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027020680",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020681",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020682",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027020983",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Oceanside Shock",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-09T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021084",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Oceanside Shock",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-02-10T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021285",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-12T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027021286",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021287",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021288",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021289",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Indiana Sentinels",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021290",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021291",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021292",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021393",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-13T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027021394",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021395",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021396",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Columbus River Dragons",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021397",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Indiana Sentinels",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027021398",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Monroe Moccasins",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027021399",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270213100",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270217101",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-17T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270219102",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270219103",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-19T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270219104",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270219105",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270219106",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Indiana Sentinels",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-19T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270219107",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270219108",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270219109",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270220110",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270220111",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270220112",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270220113",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270220114",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Indiana Sentinels",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-02-20T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270220115",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270220116",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270220117",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270221118",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Oceanside Shock",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-02-21T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270226119",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270226120",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270226121",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270226122",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270226123",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270226124",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270227125",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270227126",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-02-27T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270227127",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Indiana Sentinels",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270227128",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270227129",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-02-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270227130",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-02-27T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270228131",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-02-28T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270228132",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-02-28T20:00:00Z"
+},
+{
+  "id": "fphl_2027032601",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-26T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032702",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-27T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027031203",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031304",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031905",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032006",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032107",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-21T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032608",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032709",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030510",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030611",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031212",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031313",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031914",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032015",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032116",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-21T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032717",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027033118",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-31T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027030519",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Columbus River Dragons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027030620",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Columbus River Dragons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027031221",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031322",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031723",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Columbus River Dragons",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027030524",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030625",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031326",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032627",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-26T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027032728",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-27T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027030429",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Fresno Falcons",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-04T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031130",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Fresno Falcons",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-11T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031731",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Fresno Falcons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-17T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027031932",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032033",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031234",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Indiana Sentinels",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031335",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Indiana Sentinels",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027032636",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Indiana Sentinels",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032737",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Indiana Sentinels",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030338",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-03T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030439",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-04T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031740",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-03-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032641",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-03-26T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027032742",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-03-27T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027030543",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030644",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031245",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Motor City Rockers",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-12T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027031346",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Motor City Rockers",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-13T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027031947",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032048",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027031349",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Oceanside Shock",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031450",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Oceanside Shock",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-14T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030551",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030652",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031953",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032054",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032655",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-26T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032756",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-27T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027030657",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030758",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-07T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031059",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-10T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027032060",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-20T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027032161",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-21T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027032462",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-24T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027032063",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032164",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-21T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030565",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030666",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031267",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031368",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031269",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031770",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027031971",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032072",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027032673",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027032774",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030475",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Fresno Falcons",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-04T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030576",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030577",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-05T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030578",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Columbus River Dragons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-05T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027030579",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030380",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-03T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030581",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030582",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030683",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030684",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030685",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Columbus River Dragons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-06T20:00:00Z"
+},
+
+{
+  "id": "fphl_2027030686",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030487",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-04T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030688",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030689",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-03-06T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027030690",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-06T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027030791",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-07T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031092",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Stockton Thunder",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-10T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031193",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Fresno Falcons",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-11T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031294",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031295",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027031296",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031297",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031298",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Indiana Sentinels",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-12T18:00:00Z"
+},
+
+{
+  "id": "fphl_2027031299",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Motor City Rockers",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-12T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270312100",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-12T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270313101",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270313102",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270313103",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270313104",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Columbus River Dragons",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270313105",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Indiana Sentinels",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270313106",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Motor City Rockers",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-13T20:00:00Z"
+},
+
+{
+  "id": "fphl_20270313107",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-13T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270313108",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Oceanside Shock",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-13T18:00:00Z"
+},
+
+{
+  "id": "fphl_20270314109",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Oceanside Shock",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-14T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270317110",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270317111",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Fresno Falcons",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-17T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270317112",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Columbus River Dragons",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319113",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319114",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319115",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319116",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319117",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-19T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270319118",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-19T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270320119",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270320120",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270320121",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Motor City Rockers",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270320122",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270320123",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Watertown Wolves",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-03-20T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270320124",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Fresno Falcons",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-03-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270320125",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-20T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270320126",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-20T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270321127",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-03-21T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270321128",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-21T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270321129",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-21T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270321130",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-21T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270324131",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-03-24T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270317132",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-03-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270326133",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270326134",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-26T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270326135",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-26T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270326136",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Indiana Sentinels",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270326137",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-03-26T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270326138",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-26T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270326139",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-03-26T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270327140",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270327141",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270327142",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-03-27T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270327143",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-03-27T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270327144",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Indiana Sentinels",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270327145",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-03-27T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270327146",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-27T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270327147",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Watertown Wolves",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-03-27T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270331148",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-03-31T16:00:00Z"
+},  
+
+  {
+  "id": "fphl_2027040201",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040302",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041603",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041704",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041605",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041706",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040207",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040308",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040409",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040910",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041011",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-10T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041112",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-11T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040913",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041014",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040215",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040316",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040417",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041018",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040119",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-04-01T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027040920",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Indiana Sentinels",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040921",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-09T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041122",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041623",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041724",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-04-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040225",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-04-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040326",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-04-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041527",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-15T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041628",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040229",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040330",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040931",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-04-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041032",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-04-10T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040933",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041034",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041735",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040236",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Oceanside Shock",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040337",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Oceanside Shock",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041038",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041139",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-11T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041640",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040241",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Stockton Thunder",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040342",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Stockton Thunder",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041643",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-16T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041744",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-17T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027040245",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040346",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040447",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041648",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041749",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-04-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040950",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-09T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041051",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-10T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041652",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041753",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040954",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040155",
+  "league": "FPHL",
+  "team": "Stockton Thunder",
+  "opponent": "Fresno Falcons",
+  "arena": "Adventist Health Arena",
+  "city": "Stockton, California",
+  "date": "2027-04-01T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027040256",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040257",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040258",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040259",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040260",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-04-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040261",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Oceanside Shock",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040262",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Stockton Thunder",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-02T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040263",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-02T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040364",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040365",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040366",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040367",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Monroe Moccasins",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040368",
+  "league": "FPHL",
+  "team": "Mid-South Monarchs",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Landers Center",
+  "city": "Southaven, Mississippi",
+  "date": "2027-04-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040369",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Oceanside Shock",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040370",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Stockton Thunder",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-03T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040371",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-03T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040472",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040473",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040474",
+  "league": "FPHL",
+  "team": "Twin City Thunderbirds",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Winston-Salem Fairgrounds Arena",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-04-04T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040975",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040976",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Indiana Sentinels",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040977",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040978",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Watertown Wolves",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040979",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-09T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027040980",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-09T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027040981",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-04-09T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027040982",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-09T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041083",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-10T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041084",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041085",
+  "league": "FPHL",
+  "team": "Binghamton Black Bears",
+  "opponent": "Motor City Rockers",
+  "arena": "Visions Veterans Memorial Arena",
+  "city": "Binghamton, New York",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041086",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041087",
+  "league": "FPHL",
+  "team": "Blue Ridge Bobcats",
+  "opponent": "Columbus River Dragons",
+  "arena": "Hitachi Energy Arena",
+  "city": "Wytheville, Virginia",
+  "date": "2027-04-10T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041188",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041089",
+  "league": "FPHL",
+  "team": "Topeka Scarecrows",
+  "opponent": "Monroe Moccasins",
+  "arena": "Landon Arena",
+  "city": "Topeka, Kansas",
+  "date": "2027-04-10T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041090",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-10T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041191",
+  "league": "FPHL",
+  "team": "Minnesota Northern Lights",
+  "opponent": "Baton Rouge Kingfish",
+  "arena": "Ralph Engelstad Arena (TRF)",
+  "city": "Thief River Falls, Minnesota",
+  "date": "2027-04-11T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041192",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-11T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041593",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-15T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041694",
+  "league": "FPHL",
+  "team": "Motor City Rockers",
+  "opponent": "Port Huron Prowlers",
+  "arena": "Yack Arena",
+  "city": "Wyandotte, Michigan",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041695",
+  "league": "FPHL",
+  "team": "Oceanside Shock",
+  "opponent": "Stockton Thunder",
+  "arena": "Frontwave Arena",
+  "city": "Oceanside, California",
+  "date": "2027-04-16T19:00:00Z"
+},
+
+{
+  "id": "fphl_2027041696",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_2027041697",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041698",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-04-16T17:00:00Z"
+},
+
+{
+  "id": "fphl_2027041699",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270416100",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270416101",
+  "league": "FPHL",
+  "team": "Indiana Sentinels",
+  "opponent": "Minnesota Northern Lights",
+  "arena": "Hamilton Community Ice Arena",
+  "city": "Columbus, Indiana",
+  "date": "2027-04-16T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270417102",
+  "league": "FPHL",
+  "team": "Port Huron Prowlers",
+  "opponent": "Motor City Rockers",
+  "arena": "McMorran Arena",
+  "city": "Port Huron, Michigan",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270417103",
+  "league": "FPHL",
+  "team": "Fresno Falcons",
+  "opponent": "Stockton Thunder",
+  "arena": "Selland Arena",
+  "city": "Fresno, California",
+  "date": "2027-04-17T19:00:00Z"
+},
+
+{
+  "id": "fphl_20270417104",
+  "league": "FPHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Blue Ridge Bobcats",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270417105",
+  "league": "FPHL",
+  "team": "Monroe Moccasins",
+  "opponent": "Mid-South Monarchs",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-04-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270417106",
+  "league": "FPHL",
+  "team": "Baton Rouge Kingfish",
+  "opponent": "Topeka Scarecrows",
+  "arena": "Raising Cane's River Center",
+  "city": "Baton Rouge, Louisiana",
+  "date": "2027-04-17T17:00:00Z"
+},
+
+{
+  "id": "fphl_20270417107",
+  "league": "FPHL",
+  "team": "Columbus River Dragons",
+  "opponent": "Twin City Thunderbirds",
+  "arena": "Columbus Civic Center",
+  "city": "Columbus, Georgia",
+  "date": "2027-04-17T16:00:00Z"
+},
+
+{
+  "id": "fphl_20270417108",
+  "league": "FPHL",
+  "team": "Watertown Wolves",
+  "opponent": "Binghamton Black Bears",
+  "arena": "Watertown Arena",
+  "city": "Watertown, New York",
+  "date": "2027-04-17T16:00:00Z"
 }
 
 ]
