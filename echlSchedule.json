@@ -5567,6 +5567,15 @@
   "arena": "Memorial Coliseum",
   "city": "Fort Wayne, Indiana",
   "date": "2027-01-31T22:05:00Z"
+},
+{
+  "id": "echl_2026013196",
+  "league": "ECHL",
+  "team": "Kalamazoo Wings",
+  "opponent": "Toledo Walleye",
+  "arena": "Waldo Stadium",
+  "city": "Kalamazoo, Michigan",
+  "date": "2026-01-31T20:00:00Z"
 }  
 ]  
   
