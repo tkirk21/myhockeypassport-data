@@ -1,1253 +1,4 @@
 [
-  {
-  "id": "liiga_2026110101",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "HPK",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-01T13:00:00Z"
-},
-
-{
-  "id": "liiga_2026110902",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "KalPa",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-11-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111103",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "Porin Ässät",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111104",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "Lahti Pelicans",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111105",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Oulun Kärpät",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111106",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "Vaasan Sport",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111107",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "KalPa",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111108",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "Jokerit",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111309",
-  "league": "LIIGA",
-  "team": "HPK",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Pohjantähti Areena",
-  "city": "Hämeenlinna, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111310",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111311",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "JYP",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111312",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "Tampereen Ilves",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111313",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Jokerit",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111314",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "HIFK",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111315",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "Porin Ässät",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-11-13T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026111416",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "KooKoo",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-11-14T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026111417",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Lahti Pelicans",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-11-14T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026111418",
-  "league": "LIIGA",
-  "team": "Oulun Kärpät",
-  "opponent": "Tappara",
-  "arena": "Oulun Energia Areena",
-  "city": "Oulu, Finland",
-  "date": "2026-11-14T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026111419",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "HPK",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-11-14T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026111420",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "Jokerit",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-11-14T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026111521",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "SaiPa",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-15T13:00:00Z"
-},
-
-{
-  "id": "liiga_2026111822",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Vaasan Sport",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111823",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "Jokerit",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111824",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "Rauman Lukko",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111825",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "Tampereen Ilves",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111826",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Oulun Kärpät",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111827",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "Lahti Pelicans",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026111928",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "Vaasan Sport",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-19T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112029",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "Oulun Kärpät",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-11-20T16:00:00Z"
-},
-
-{
-  "id": "liiga_2026112030",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "Rauman Lukko",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112031",
-  "league": "LIIGA",
-  "team": "HPK",
-  "opponent": "Jokerit",
-  "arena": "Pohjantähti Areena",
-  "city": "Hämeenlinna, Finland",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112032",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "HIFK",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112033",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "TPS",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112034",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "Tappara",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-20T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026112135",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "Porin Ässät",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-11-21T12:00:00Z"
-},
-
-{
-  "id": "liiga_2026112136",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "Lahti Pelicans",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-11-21T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112137",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "TPS",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-11-21T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112138",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "HIFK",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-11-21T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112139",
-  "league": "LIIGA",
-  "team": "Oulun Kärpät",
-  "opponent": "Jokerit",
-  "arena": "Oulun Energia Areena",
-  "city": "Oulu, Finland",
-  "date": "2026-11-21T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112140",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "HPK",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-11-21T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112441",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "Porin Ässät",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112442",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "Rauman Lukko",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112443",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112544",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "TPS",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-11-25T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112545",
-  "league": "LIIGA",
-  "team": "Jokerit",
-  "opponent": "KooKoo",
-  "arena": "Veikkaus Arena",
-  "city": "Helsinki, Finland",
-  "date": "2026-11-25T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112546",
-  "league": "LIIGA",
-  "team": "Oulun Kärpät",
-  "opponent": "Lahti Pelicans",
-  "arena": "Oulun Energia Areena",
-  "city": "Oulu, Finland",
-  "date": "2026-11-25T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112547",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-25T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112648",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "Tampereen Ilves",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-11-26T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112749",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-11-27T15:30:00Z"
-},
-
-{
-  "id": "liiga_2026112750",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "JYP",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112751",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "HPK",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112752",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026112753",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "SaiPa",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-11-27T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026112854",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "HIFK",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112855",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "KalPa",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112856",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "KooKoo",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112857",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "Jokerit",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112858",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112859",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "Oulun Kärpät",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112860",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "Rauman Lukko",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-11-28T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026112961",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Vaasan Sport",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-11-29T15:00:00Z"
-},
-
-  {
-  "id": "liiga_2026120101",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "HPK",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-12-01T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120202",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "JYP",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120203",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "Oulun Kärpät",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120204",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "HPK",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120205",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "SaiPa",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120206",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "Rauman Lukko",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120207",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "TPS",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120208",
-  "league": "LIIGA",
-  "team": "Jokerit",
-  "opponent": "Vaasan Sport",
-  "arena": "Veikkaus Arena",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120309",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "JYP",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-03T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120410",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "SaiPa",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120411",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "KalPa",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120412",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Porin Ässät",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120413",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "Oulun Kärpät",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-12-04T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026120414",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "KooKoo",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-04T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026120515",
-  "league": "LIIGA",
-  "team": "HPK",
-  "opponent": "Tappara",
-  "arena": "Pohjantähti Areena",
-  "city": "Hämeenlinna, Finland",
-  "date": "2026-12-05T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026120516",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Tampereen Ilves",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-12-05T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026120517",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-12-05T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026120518",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "Oulun Kärpät",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-12-05T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026120519",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-12-05T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026120520",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "Jokerit",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-12-05T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120521",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "KalPa",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-12-05T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120822",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "TPS",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-12-08T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120823",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-12-08T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120824",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "Vaasan Sport",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-08T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120825",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "Lahti Pelicans",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-08T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120926",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "Tampereen Ilves",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120927",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "HIFK",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120928",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "TPS",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120929",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "HPK",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120930",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "KooKoo",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026120931",
-  "league": "LIIGA",
-  "team": "Jokerit",
-  "opponent": "Oulun Kärpät",
-  "arena": "Veikkaus Arena",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-09T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121132",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Jokerit",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121133",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "HPK",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121134",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "KalPa",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121135",
-  "league": "LIIGA",
-  "team": "TPS",
-  "opponent": "Tappara",
-  "arena": "Gatorade Center",
-  "city": "Turku, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121136",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "Porin Ässät",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121137",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-12-11T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121238",
-  "league": "LIIGA",
-  "team": "HPK",
-  "opponent": "JYP",
-  "arena": "Pohjantähti Areena",
-  "city": "Hämeenlinna, Finland",
-  "date": "2026-12-12T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121239",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "Jokerit",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-12-12T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121240",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "Rauman Lukko",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-12-12T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121241",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "Tampereen Ilves",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-12-12T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121242",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "Tappara",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-12-12T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121243",
-  "league": "LIIGA",
-  "team": "Oulun Kärpät",
-  "opponent": "HIFK",
-  "arena": "Oulun Energia Areena",
-  "city": "Oulu, Finland",
-  "date": "2026-12-12T16:00:00Z"
-},
-
-{
-  "id": "liiga_2026121444",
-  "league": "LIIGA",
-  "team": "Kiekko-Espoo",
-  "opponent": "Mikkelin Jukurit",
-  "arena": "Espoo Metro Areena",
-  "city": "Espoo, Finland",
-  "date": "2026-12-14T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121545",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "HPK",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121546",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "KalPa",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121647",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "JYP",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-12-16T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121648",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "Lahti Pelicans",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-16T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121649",
-  "league": "LIIGA",
-  "team": "Jokerit",
-  "opponent": "Rauman Lukko",
-  "arena": "Veikkaus Arena",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-16T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121750",
-  "league": "LIIGA",
-  "team": "Tampereen Ilves",
-  "opponent": "KooKoo",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-17T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121751",
-  "league": "LIIGA",
-  "team": "Oulun Kärpät",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Oulun Energia Areena",
-  "city": "Oulu, Finland",
-  "date": "2026-12-17T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121852",
-  "league": "LIIGA",
-  "team": "Mikkelin Jukurit",
-  "opponent": "Jokerit",
-  "arena": "Let's Go Areena",
-  "city": "Mikkeli, Finland",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121853",
-  "league": "LIIGA",
-  "team": "JYP",
-  "opponent": "Porin Ässät",
-  "arena": "LähiTapiola Areena",
-  "city": "Jyväskylä, Finland",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121854",
-  "league": "LIIGA",
-  "team": "Lahti Pelicans",
-  "opponent": "TPS",
-  "arena": "Wemasto Areena",
-  "city": "Lahti, Finland",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121855",
-  "league": "LIIGA",
-  "team": "SaiPa",
-  "opponent": "HPK",
-  "arena": "Lappeenrannan kisapuiston jäähalli",
-  "city": "Lappeenranta, Finland",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121856",
-  "league": "LIIGA",
-  "team": "HIFK",
-  "opponent": "Rauman Lukko",
-  "arena": "Helsinki Ice Hall",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "liiga_2026121857",
-  "league": "LIIGA",
-  "team": "Tappara",
-  "opponent": "KalPa",
-  "arena": "Nokia Arena",
-  "city": "Tampere, Finland",
-  "date": "2026-12-18T17:30:00Z"
-},
-
-{
-  "id": "liiga_2026121958",
-  "league": "LIIGA",
-  "team": "HPK",
-  "opponent": "HIFK",
-  "arena": "Pohjantähti Areena",
-  "city": "Hämeenlinna, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121959",
-  "league": "LIIGA",
-  "team": "KalPa",
-  "opponent": "Tappara",
-  "arena": "Olvi Arena",
-  "city": "Kuopio, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121960",
-  "league": "LIIGA",
-  "team": "KooKoo",
-  "opponent": "Lahti Pelicans",
-  "arena": "Kouvolan Jäähalli",
-  "city": "Kouvola, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121961",
-  "league": "LIIGA",
-  "team": "Rauman Lukko",
-  "opponent": "Tampereen Ilves",
-  "arena": "Kivikylän Areena",
-  "city": "Rauma, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121962",
-  "league": "LIIGA",
-  "team": "Vaasan Sport",
-  "opponent": "Oulun Kärpät",
-  "arena": "Vaasan Sähkö Areena",
-  "city": "Vaasa, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026121963",
-  "league": "LIIGA",
-  "team": "Porin Ässät",
-  "opponent": "Kiekko-Espoo",
-  "arena": "Enersense Areena",
-  "city": "Pori, Finland",
-  "date": "2026-12-19T15:00:00Z"
-},
-
-{
-  "id": "liiga_2026122064",
-  "league": "LIIGA",
-  "team": "Jokerit",
-  "opponent": "SaiPa",
-  "arena": "Veikkaus Arena",
-  "city": "Helsinki, Finland",
-  "date": "2026-12-20T13:00:00Z"
-},
 
 {
   "id": "liiga_2026122165",
@@ -1487,6 +238,2355 @@
   "arena": "Gatorade Center",
   "city": "Turku, Finland",
   "date": "2026-12-30T16:30:00Z"
+},
+
+  {
+  "id": "liiga_2027010201",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Tappara",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-02T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027010202",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "TPS",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010203",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "JYP",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010204",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "HPK",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010205",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "KooKoo",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010206",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010207",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Vaasan Sport",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010208",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "KalPa",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-02T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010509",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010510",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Rauman Lukko",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010511",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "KalPa",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010512",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Vaasan Sport",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010513",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "KooKoo",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010614",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Porin Ässät",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010615",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "JYP",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-06T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010616",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Vaasan Sport",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-01-06T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010617",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Lahti Pelicans",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-06T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010718",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "KalPa",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-07T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010819",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010820",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Tampereen Ilves",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010821",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "HPK",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010822",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Porin Ässät",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010823",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "SaiPa",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027010824",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Jokerit",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-01-08T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027010925",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Tappara",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-09T13:00:00Z"
+},
+
+{
+  "id": "liiga_2027010926",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "SaiPa",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-01-09T13:00:00Z"
+},
+
+{
+  "id": "liiga_2027010927",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Lahti Pelicans",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010928",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "HIFK",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010929",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "KooKoo",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010930",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "JYP",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010931",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "Rauman Lukko",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027010932",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Oulun Kärpät",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011233",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "JYP",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011334",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "HPK",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011335",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "TPS",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011336",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "Jokerit",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011337",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011338",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "KalPa",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011439",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Tampereen Ilves",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-01-14T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011440",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Lahti Pelicans",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-01-14T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011441",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-14T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011542",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Vaasan Sport",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011543",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "HIFK",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011544",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Rauman Lukko",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011545",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Jokerit",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011546",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "TPS",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-01-15T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027011647",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "TPS",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011648",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Jokerit",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011649",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Oulun Kärpät",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011650",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "Lahti Pelicans",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011651",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Tappara",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-16T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027011752",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "SaiPa",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-17T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027011953",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "KalPa",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011954",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Porin Ässät",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011955",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "SaiPa",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011956",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027011957",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Vaasan Sport",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-01-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012058",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Lahti Pelicans",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-20T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012059",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "KalPa",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-20T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012060",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "TPS",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-20T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012261",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Vaasan Sport",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012262",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "KooKoo",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012263",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "JYP",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012264",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Oulun Kärpät",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012265",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "SaiPa",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012266",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "HIFK",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-22T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027012367",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Jokerit",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012368",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Vaasan Sport",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012369",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "KooKoo",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012370",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Oulun Kärpät",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012371",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Tappara",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012372",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "SaiPa",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012373",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Lahti Pelicans",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-23T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027012674",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012675",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "JYP",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-01-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012676",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Vaasan Sport",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-01-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012677",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "SaiPa",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012778",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Porin Ässät",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-01-27T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012779",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "HIFK",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-01-27T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012780",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "HPK",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-27T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012881",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "KooKoo",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-01-28T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012982",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Jokerit",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012983",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Lahti Pelicans",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012984",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "KalPa",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012985",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "HPK",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012986",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Rauman Lukko",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012987",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Tappara",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027012988",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "HIFK",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-01-29T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027013089",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-30T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027013090",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "JYP",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-01-30T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027013091",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Porin Ässät",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-01-30T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027013092",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "SaiPa",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027013093",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "KooKoo",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027013094",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "TPS",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-01-30T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027013095",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Tampereen Ilves",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-01-30T15:00:00Z"
+},  
+{
+  "id": "liiga_2027020101",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "SaiPa",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-01T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020202",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020203",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Porin Ässät",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020204",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Oulun Kärpät",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020205",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020306",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Kiekko-Espoo",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-02-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020307",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Rauman Lukko",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-02-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020308",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "Tappara",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-02-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020309",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "TPS",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-02-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020410",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Oulun Kärpät",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-04T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020511",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020512",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020513",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "KooKoo",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020514",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Vaasan Sport",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027020515",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "TPS",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-05T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027020616",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "JYP",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020617",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Tampereen Ilves",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020618",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "HPK",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020619",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Porin Ässät",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020620",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Vaasan Sport",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020621",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Lahti Pelicans",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020622",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "HIFK",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027020723",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "KalPa",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "liiga_2027021624",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Rauman Lukko",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021625",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Tampereen Ilves",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021626",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "TPS",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021627",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "KalPa",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021628",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "JYP",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021629",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Lahti Pelicans",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021730",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "SaiPa",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-02-17T15:30:00Z"
+},
+
+{
+  "id": "liiga_2027021731",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Tappara",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-17T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021832",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Vaasan Sport",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-02-18T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021833",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-02-18T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021934",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Rauman Lukko",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021935",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "KooKoo",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021936",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021937",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "JYP",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027021938",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Oulun Kärpät",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-02-19T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027021939",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-19T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027022040",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Tappara",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022041",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Oulun Kärpät",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022042",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Porin Ässät",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022043",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "SaiPa",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022044",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "HIFK",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022045",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Tampereen Ilves",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022046",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "HPK",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022247",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "HPK",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022248",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Rauman Lukko",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-02-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022249",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Porin Ässät",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-02-22T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022450",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Oulun Kärpät",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-02-24T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022451",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "TPS",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-02-24T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022452",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "HIFK",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-02-24T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022453",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Lahti Pelicans",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-24T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022454",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "KalPa",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-24T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022555",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "SaiPa",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-02-25T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022656",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "KalPa",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022657",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022658",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Tampereen Ilves",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022659",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022660",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "KooKoo",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022661",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Vaasan Sport",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022662",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "Jokerit",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-02-26T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027022763",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "JYP",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-02-27T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027022764",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Vaasan Sport",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022765",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Lahti Pelicans",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022766",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Tappara",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022767",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027022768",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-02-27T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027022869",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Oulun Kärpät",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-02-28T14:00:00Z"
+},  
+{
+  "id": "liiga_2027030201",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Lahti Pelicans",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030202",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "SaiPa",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030203",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "JYP",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030204",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Porin Ässät",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030305",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Vaasan Sport",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-03-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030306",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "KalPa",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030307",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "HIFK",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-03-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030308",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-03T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030409",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "SaiPa",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-03-04T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030510",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "KooKoo",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030511",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030512",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Tampereen Ilves",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030513",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Rauman Lukko",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030514",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "Porin Ässät",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030515",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Jokerit",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-05T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030616",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Tappara",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-06T14:00:00Z"
+},
+
+{
+  "id": "liiga_2027030617",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "SaiPa",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027030618",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-03-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027030619",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Rauman Lukko",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027030620",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Jokerit",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-03-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027030621",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "KalPa",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-03-06T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027030922",
+  "league": "LIIGA",
+  "team": "Tampereen Ilves",
+  "opponent": "Vaasan Sport",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-09T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030923",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Kiekko-Espoo",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-03-09T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030924",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-03-09T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027030925",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Lahti Pelicans",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-03-09T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031026",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "KooKoo",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-03-10T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031027",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "HPK",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-10T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031028",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Kiekko-Espoo",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-10T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031129",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "Oulun Kärpät",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-03-11T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031130",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-11T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031231",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Tampereen Ilves",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031232",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "TPS",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031233",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "HIFK",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031234",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Porin Ässät",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031235",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "Vaasan Sport",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031236",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "SaiPa",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-03-12T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031337",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Tappara",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031338",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "KooKoo",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031339",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "HIFK",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031340",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "TPS",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031341",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "Tampereen Ilves",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031342",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Vaasan Sport",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-13T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027031643",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "KalPa",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031644",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Rauman Lukko",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031645",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "SaiPa",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031646",
+  "league": "LIIGA",
+  "team": "Lahti Pelicans",
+  "opponent": "HIFK",
+  "arena": "Wemasto Areena",
+  "city": "Lahti, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031647",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "KooKoo",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031648",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "JYP",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031649",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "HPK",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031650",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Tampereen Ilves",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-16T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031851",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "TPS",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-18T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031852",
+  "league": "LIIGA",
+  "team": "Rauman Lukko",
+  "opponent": "HPK",
+  "arena": "Kivikylän Areena",
+  "city": "Rauma, Finland",
+  "date": "2027-03-18T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031953",
+  "league": "LIIGA",
+  "team": "Mikkelin Jukurit",
+  "opponent": "Tappara",
+  "arena": "Let's Go Areena",
+  "city": "Mikkeli, Finland",
+  "date": "2027-03-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031954",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "Lahti Pelicans",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-03-19T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027031955",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Jokerit",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-19T17:30:00Z"
+},
+
+{
+  "id": "liiga_2027032056",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Tampereen Ilves",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-03-20T12:00:00Z"
+},
+
+{
+  "id": "liiga_2027032057",
+  "league": "LIIGA",
+  "team": "HPK",
+  "opponent": "Oulun Kärpät",
+  "arena": "Pohjantähti Areena",
+  "city": "Hämeenlinna, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032058",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Lahti Pelicans",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032059",
+  "league": "LIIGA",
+  "team": "KooKoo",
+  "opponent": "Tappara",
+  "arena": "Kouvolan Jäähalli",
+  "city": "Kouvola, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032060",
+  "league": "LIIGA",
+  "team": "SaiPa",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Lappeenrannan kisapuiston jäähalli",
+  "city": "Lappeenranta, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032061",
+  "league": "LIIGA",
+  "team": "Vaasan Sport",
+  "opponent": "TPS",
+  "arena": "Vaasan Sähkö Areena",
+  "city": "Vaasa, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032062",
+  "league": "LIIGA",
+  "team": "Porin Ässät",
+  "opponent": "JYP",
+  "arena": "Enersense Areena",
+  "city": "Pori, Finland",
+  "date": "2027-03-20T15:00:00Z"
+},
+
+{
+  "id": "liiga_2027032163",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "Rauman Lukko",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-21T13:00:00Z"
+},
+
+{
+  "id": "liiga_2027032364",
+  "league": "LIIGA",
+  "team": "JYP",
+  "opponent": "SaiPa",
+  "arena": "LähiTapiola Areena",
+  "city": "Jyväskylä, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032365",
+  "league": "LIIGA",
+  "team": "KalPa",
+  "opponent": "Porin Ässät",
+  "arena": "Olvi Arena",
+  "city": "Kuopio, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032366",
+  "league": "LIIGA",
+  "team": "Kiekko-Espoo",
+  "opponent": "Vaasan Sport",
+  "arena": "Espoo Metro Areena",
+  "city": "Espoo, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032367",
+  "league": "LIIGA",
+  "team": "Oulun Kärpät",
+  "opponent": "Mikkelin Jukurit",
+  "arena": "Oulun Energia Areena",
+  "city": "Oulu, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032368",
+  "league": "LIIGA",
+  "team": "TPS",
+  "opponent": "HPK",
+  "arena": "Gatorade Center",
+  "city": "Turku, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032369",
+  "league": "LIIGA",
+  "team": "HIFK",
+  "opponent": "Tampereen Ilves",
+  "arena": "Helsinki Ice Hall",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032370",
+  "league": "LIIGA",
+  "team": "Tappara",
+  "opponent": "Rauman Lukko",
+  "arena": "Nokia Arena",
+  "city": "Tampere, Finland",
+  "date": "2027-03-23T16:30:00Z"
+},
+
+{
+  "id": "liiga_2027032371",
+  "league": "LIIGA",
+  "team": "Jokerit",
+  "opponent": "KooKoo",
+  "arena": "Veikkaus Arena",
+  "city": "Helsinki, Finland",
+  "date": "2027-03-23T16:30:00Z"
 }
+  
   
 ]
