@@ -4179,7 +4179,2319 @@
   "arena": "American Airlines Center",
   "city": "Dallas, Texas",
   "date": "2027-01-01T02:00:00Z"
+},
+
+  {
+  "id": "nhl_2027010101",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Florida Panthers",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-01T19:00:00Z"
+},
+
+{
+  "id": "nhl_2027010102",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Boston Bruins",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-01T20:00:00Z"
+},
+
+{
+  "id": "nhl_2027010103",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "New Jersey Devils",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-01T21:00:00Z"
+},
+
+{
+  "id": "nhl_2027010104",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Philadelphia Flyers",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-01T21:00:00Z"
+},
+
+{
+  "id": "nhl_2027010105",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Minnesota Wild",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-01T23:00:00Z"
+},
+
+{
+  "id": "nhl_2027010206",
+  "league": "NHL",
+  "team": "Florida Panthers",
+  "opponent": "Montreal Canadiens",
+  "arena": "Amerant Bank Arena",
+  "city": "Sunrise, Florida",
+  "date": "2027-01-02T18:00:00Z"
+},
+
+{
+  "id": "nhl_2027010207",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Edmonton Oilers",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-02T20:30:00Z"
+},
+
+{
+  "id": "nhl_2027010208",
+  "league": "NHL",
+  "team": "Tampa Bay Lightning",
+  "opponent": "Buffalo Sabres",
+  "arena": "Benchmark International Arena",
+  "city": "Tampa, Florida",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010209",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Ottawa Senators",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010210",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Nashville Predators",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010211",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Boston Bruins",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010212",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "St. Louis Blues",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010213",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Calgary Flames",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010214",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010215",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Chicago Blackhawks",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-03T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010216",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "New Jersey Devils",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-03T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010217",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Vancouver Canucks",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-03T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010218",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Colorado Avalanche",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-03T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010219",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "New York Islanders",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-03T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010320",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Edmonton Oilers",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "nhl_2027010321",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-03T23:00:00Z"
+},
+
+{
+  "id": "nhl_2027010322",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Calgary Flames",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-04T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010323",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-04T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010324",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "Vancouver Canucks",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-04T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010425",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Winnipeg Jets",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-05T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010426",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-05T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010427",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-05T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010428",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Detroit Red Wings",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-05T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010429",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-05T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010430",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-05T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010431",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "New Jersey Devils",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-05T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010532",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "St. Louis Blues",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-06T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010533",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "New York Rangers",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-06T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010534",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Buffalo Sabres",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-06T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010535",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Edmonton Oilers",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-06T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010536",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "Florida Panthers",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-06T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010537",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Ottawa Senators",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-06T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010538",
+  "league": "NHL",
+  "team": "Vancouver Canucks",
+  "opponent": "New York Islanders",
+  "arena": "Rogers Arena",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-01-06T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010539",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-06T02:40:00Z"
+},
+
+{
+  "id": "nhl_2027010540",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Minnesota Wild",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-06T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010641",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "Boston Bruins",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-07T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027010642",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Ottawa Senators",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-07T02:30:00Z"
+},
+
+{
+  "id": "nhl_2027010643",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "Washington Capitals",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-07T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010644",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Dallas Stars",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-07T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010745",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Utah Mammoth",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010746",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010747",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010748",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010749",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Pittsburgh Penguins",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010750",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Nashville Predators",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010751",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "New York Islanders",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-08T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010752",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "Florida Panthers",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-08T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010753",
+  "league": "NHL",
+  "team": "Vancouver Canucks",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Rogers Arena",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-01-08T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010754",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Minnesota Wild",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-08T02:30:00Z"
+},
+
+{
+  "id": "nhl_2027010855",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Buffalo Sabres",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010856",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Ottawa Senators",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-09T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010857",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Seattle Kraken",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-09T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010858",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Dallas Stars",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010859",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Washington Capitals",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010960",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-09T17:00:00Z"
+},
+
+{
+  "id": "nhl_2027010961",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-09T20:30:00Z"
+},
+
+{
+  "id": "nhl_2027010962",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "New York Islanders",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-09T20:30:00Z"
+},
+
+{
+  "id": "nhl_2027010963",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Carolina Hurricanes",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010964",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010965",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "Pittsburgh Penguins",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010966",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Boston Bruins",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010967",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Utah Mammoth",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027010968",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Nashville Predators",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-10T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027010969",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "Dallas Stars",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-10T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027010970",
+  "league": "NHL",
+  "team": "Vancouver Canucks",
+  "opponent": "Florida Panthers",
+  "arena": "Rogers Arena",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-01-10T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010971",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Seattle Kraken",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-10T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027010972",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "New York Rangers",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-10T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027011073",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Washington Capitals",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-10T20:30:00Z"
+},
+
+{
+  "id": "nhl_2027011074",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-11T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027011075",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Nashville Predators",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-11T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027011176",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "Winnipeg Jets",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-12T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027011177",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-12T01:30:00Z"
+},
+
+{
+  "id": "nhl_2027011178",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "New York Rangers",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-12T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027011279",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Carolina Hurricanes",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011280",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "New Jersey Devils",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011281",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Colorado Avalanche",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011282",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011283",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Utah Mammoth",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-13T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027011284",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-13T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027011285",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Ottawa Senators",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-13T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027011286",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-13T01:00:00Z"
+},
+
+{
+  "id": "nhl_2027011287",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "Florida Panthers",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-13T02:40:00Z"
+},
+
+{
+  "id": "nhl_2027011288",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "New York Rangers",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-13T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027011389",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "New Jersey Devils",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-14T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011390",
+  "league": "NHL",
+  "team": "New York Islanders",
+  "opponent": "Pittsburgh Penguins",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-01-14T00:30:00Z"
+},
+
+{
+  "id": "nhl_2027011391",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Detroit Red Wings",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-14T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027011392",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "San Jose Sharks",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-14T02:00:00Z"
+},
+
+{
+  "id": "nhl_2027011393",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "St. Louis Blues",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-14T03:00:00Z"
+},
+
+{
+  "id": "nhl_2027011494",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Dallas Stars",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011495",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011496",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "Winnipeg Jets",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011497",
+  "league": "NHL",
+  "team": "Tampa Bay Lightning",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Benchmark International Arena",
+  "city": "Tampa, Florida",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011498",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Carolina Hurricanes",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "nhl_2027011499",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Colorado Avalanche",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-15T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270114100",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Montreal Canadiens",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-15T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270114101",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "San Jose Sharks",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-15T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270114102",
+  "league": "NHL",
+  "team": "Vancouver Canucks",
+  "opponent": "Seattle Kraken",
+  "arena": "Rogers Arena",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-01-15T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270114103",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Florida Panthers",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-15T02:30:00Z"
+},
+
+{
+  "id": "nhl_20270114104",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "St. Louis Blues",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-15T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270115105",
+  "league": "NHL",
+  "team": "New York Islanders",
+  "opponent": "Dallas Stars",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270115106",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270115107",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-16T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270115108",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Los Angeles Kings",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-16T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270116109",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Boston Bruins",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-16T17:00:00Z"
+},
+
+{
+  "id": "nhl_20270116110",
+  "league": "NHL",
+  "team": "Tampa Bay Lightning",
+  "opponent": "Ottawa Senators",
+  "arena": "Benchmark International Arena",
+  "city": "Tampa, Florida",
+  "date": "2027-01-16T20:30:00Z"
+},
+
+{
+  "id": "nhl_20270116111",
+  "league": "NHL",
+  "team": "Florida Panthers",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Amerant Bank Arena",
+  "city": "Sunrise, Florida",
+  "date": "2027-01-16T23:00:00Z"
+},
+
+{
+  "id": "nhl_20270116112",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Nashville Predators",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116113",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "Pittsburgh Penguins",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116114",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "New York Islanders",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116115",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Montreal Canadiens",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116116",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Colorado Avalanche",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116117",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Detroit Red Wings",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116118",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Minnesota Wild",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116119",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Anaheim Ducks",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270116120",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "Los Angeles Kings",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-17T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270116121",
+  "league": "NHL",
+  "team": "Vancouver Canucks",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Rogers Arena",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-01-17T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270116122",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "San Jose Sharks",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-17T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270117123",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Minnesota Wild",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-17T22:00:00Z"
+},
+
+{
+  "id": "nhl_20270117124",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Dallas Stars",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-17T23:00:00Z"
+},
+
+{
+  "id": "nhl_20270117125",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-17T23:00:00Z"
+},
+
+{
+  "id": "nhl_20270117126",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "Winnipeg Jets",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-18T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270118127",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-18T18:30:00Z"
+},
+
+{
+  "id": "nhl_20270118128",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Montreal Canadiens",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-18T19:00:00Z"
+},
+
+{
+  "id": "nhl_20270118129",
+  "league": "NHL",
+  "team": "New York Islanders",
+  "opponent": "Nashville Predators",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-01-18T20:00:00Z"
+},
+
+{
+  "id": "nhl_20270118130",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Vancouver Canucks",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-18T20:00:00Z"
+},
+
+{
+  "id": "nhl_20270118131",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Washington Capitals",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-18T21:00:00Z"
+},
+
+{
+  "id": "nhl_20270118132",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Utah Mammoth",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-18T21:00:00Z"
+},
+
+{
+  "id": "nhl_20270118133",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-18T21:00:00Z"
+},
+
+{
+  "id": "nhl_20270118134",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "St. Louis Blues",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-19T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270118135",
+  "league": "NHL",
+  "team": "Florida Panthers",
+  "opponent": "Ottawa Senators",
+  "arena": "Amerant Bank Arena",
+  "city": "Sunrise, Florida",
+  "date": "2027-01-19T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270118136",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Calgary Flames",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-19T01:30:00Z"
+},
+
+{
+  "id": "nhl_20270119137",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Anaheim Ducks",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-20T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270119138",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Dallas Stars",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-20T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270119139",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Philadelphia Flyers",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-20T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270119140",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "Montreal Canadiens",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-20T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270119141",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Minnesota Wild",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-20T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270119142",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "Seattle Kraken",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-20T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270120143",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Vancouver Canucks",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-20T19:00:00Z"
+},
+
+{
+  "id": "nhl_20270120144",
+  "league": "NHL",
+  "team": "New York Islanders",
+  "opponent": "Buffalo Sabres",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-01-21T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270120145",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-21T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270120146",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Dallas Stars",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-21T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270120147",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Boston Bruins",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-21T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270120148",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Edmonton Oilers",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-21T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270121149",
+  "league": "NHL",
+  "team": "Buffalo Sabres",
+  "opponent": "Seattle Kraken",
+  "arena": "KeyBank Center",
+  "city": "Buffalo, New York",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121150",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "St. Louis Blues",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121151",
+  "league": "NHL",
+  "team": "Florida Panthers",
+  "opponent": "Carolina Hurricanes",
+  "arena": "Amerant Bank Arena",
+  "city": "Sunrise, Florida",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121152",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121153",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Nashville Predators",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121154",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Anaheim Ducks",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121155",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Calgary Flames",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121156",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "New York Rangers",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270121157",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Detroit Red Wings",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-22T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270121158",
+  "league": "NHL",
+  "team": "Los Angeles Kings",
+  "opponent": "Edmonton Oilers",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-01-22T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270122159",
+  "league": "NHL",
+  "team": "Washington Capitals",
+  "opponent": "New York Islanders",
+  "arena": "Capital One Arena",
+  "city": "Washington, D.C",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270122160",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Vancouver Canucks",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-23T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270122161",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Colorado Avalanche",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-23T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270122162",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Boston Bruins",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-23T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270123163",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Tampa Bay Lightning",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-23T17:30:00Z"
+},
+
+{
+  "id": "nhl_20270123164",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-23T20:30:00Z"
+},
+
+{
+  "id": "nhl_20270123165",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Los Angeles Kings",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-23T22:00:00Z"
+},
+
+{
+  "id": "nhl_20270123166",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "Calgary Flames",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270123167",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Vancouver Canucks",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270123168",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Anaheim Ducks",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270123169",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270123170",
+  "league": "NHL",
+  "team": "New York Islanders",
+  "opponent": "Seattle Kraken",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-01-24T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270123171",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "New Jersey Devils",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-24T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270123172",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "New York Rangers",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-24T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270123173",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Boston Bruins",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-24T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270123174",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Edmonton Oilers",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-24T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270124175",
+  "league": "NHL",
+  "team": "Winnipeg Jets",
+  "opponent": "Buffalo Sabres",
+  "arena": "Canada Life Centre",
+  "city": "Winnipeg, Manitoba",
+  "date": "2027-01-24T20:00:00Z"
+},
+
+{
+  "id": "nhl_20270124176",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Anaheim Ducks",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-24T22:00:00Z"
+},
+
+{
+  "id": "nhl_20270124177",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Dallas Stars",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-24T22:00:00Z"
+},
+
+{
+  "id": "nhl_20270124178",
+  "league": "NHL",
+  "team": "Florida Panthers",
+  "opponent": "Los Angeles Kings",
+  "arena": "Amerant Bank Arena",
+  "city": "Sunrise, Florida",
+  "date": "2027-01-24T23:00:00Z"
+},
+
+{
+  "id": "nhl_20270124179",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Washington Capitals",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-25T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270124180",
+  "league": "NHL",
+  "team": "Chicago Blackhawks",
+  "opponent": "Vegas Golden Knights",
+  "arena": "United Center",
+  "city": "Chicago, Illinois",
+  "date": "2027-01-25T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270125181",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Pittsburgh Penguins",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-26T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270125182",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Seattle Kraken",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-26T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270125183",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "Carolina Hurricanes",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-26T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270125184",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Minnesota Wild",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-26T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270126185",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Columbus Blue Jackets",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126186",
+  "league": "NHL",
+  "team": "Toronto Maple Leafs",
+  "opponent": "Calgary Flames",
+  "arena": "Scotiabank Arena",
+  "city": "Toronto, Ontario",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126187",
+  "league": "NHL",
+  "team": "Montreal Canadiens",
+  "opponent": "Carolina Hurricanes",
+  "arena": "Centre Bell",
+  "city": "Montreal, Quebec",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126188",
+  "league": "NHL",
+  "team": "Tampa Bay Lightning",
+  "opponent": "Los Angeles Kings",
+  "arena": "Benchmark International Arena",
+  "city": "Tampa, Florida",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126189",
+  "league": "NHL",
+  "team": "New Jersey Devils",
+  "opponent": "Seattle Kraken",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126190",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Florida Panthers",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126191",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "New York Islanders",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-27T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270126192",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-27T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270126193",
+  "league": "NHL",
+  "team": "Nashville Predators",
+  "opponent": "Vegas Golden Knights",
+  "arena": "Bridgestone Arena",
+  "city": "Nashville, Tennessee",
+  "date": "2027-01-27T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270126194",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Anaheim Ducks",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-27T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270126195",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Vancouver Canucks",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-27T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270126196",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Edmonton Oilers",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-27T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270127197",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-28T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270127198",
+  "league": "NHL",
+  "team": "New York Rangers",
+  "opponent": "Florida Panthers",
+  "arena": "Madison Square Garden",
+  "city": "New York, New York",
+  "date": "2027-01-28T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270127199",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Buffalo Sabres",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-28T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270128200",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "New York Islanders",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-28T23:30:00Z"
+},
+
+{
+  "id": "nhl_20270128201",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "Boston Bruins",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-29T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270128202",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Winnipeg Jets",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-29T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270128203",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Los Angeles Kings",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-29T00:30:00Z"
+},
+
+{
+  "id": "nhl_20270128204",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Colorado Avalanche",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-29T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270128205",
+  "league": "NHL",
+  "team": "Dallas Stars",
+  "opponent": "Vancouver Canucks",
+  "arena": "American Airlines Center",
+  "city": "Dallas, Texas",
+  "date": "2027-01-29T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270128206",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "Montreal Canadiens",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-29T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270128207",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Seattle Kraken",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-29T01:00:00Z"
+},
+
+{
+  "id": "nhl_20270128208",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "New Jersey Devils",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-29T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270128209",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Buffalo Sabres",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-29T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270128210",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Chicago Blackhawks",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-29T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270128211",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Nashville Predators",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-29T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270129212",
+  "league": "NHL",
+  "team": "Detroit Red Wings",
+  "opponent": "Florida Panthers",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270129213",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "New York Rangers",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270129214",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Washington Capitals",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-01-30T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270130215",
+  "league": "NHL",
+  "team": "Philadelphia Flyers",
+  "opponent": "Winnipeg Jets",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-01-30T18:00:00Z"
+},
+
+{
+  "id": "nhl_20270130216",
+  "league": "NHL",
+  "team": "St. Louis Blues",
+  "opponent": "Vancouver Canucks",
+  "arena": "Enterprise Center",
+  "city": "St. Louis, Missouri",
+  "date": "2027-01-30T20:30:00Z"
+},
+
+{
+  "id": "nhl_20270130217",
+  "league": "NHL",
+  "team": "Calgary Flames",
+  "opponent": "New Jersey Devils",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-30T20:30:00Z"
+},
+
+{
+  "id": "nhl_20270130218",
+  "league": "NHL",
+  "team": "San Jose Sharks",
+  "opponent": "Chicago Blackhawks",
+  "arena": "SAP Center at San Jose",
+  "city": "San Jose, California",
+  "date": "2027-01-30T21:00:00Z"
+},
+
+{
+  "id": "nhl_20270130219",
+  "league": "NHL",
+  "team": "Colorado Avalanche",
+  "opponent": "Buffalo Sabres",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-01-30T22:00:00Z"
+},
+
+{
+  "id": "nhl_20270130220",
+  "league": "NHL",
+  "team": "Boston Bruins",
+  "opponent": "Toronto Maple Leafs",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130221",
+  "league": "NHL",
+  "team": "Ottawa Senators",
+  "opponent": "New York Rangers",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130222",
+  "league": "NHL",
+  "team": "Tampa Bay Lightning",
+  "opponent": "New York Islanders",
+  "arena": "Benchmark International Arena",
+  "city": "Tampa, Florida",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130223",
+  "league": "NHL",
+  "team": "Carolina Hurricanes",
+  "opponent": "Los Angeles Kings",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130224",
+  "league": "NHL",
+  "team": "Columbus Blue Jackets",
+  "opponent": "Detroit Red Wings",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130225",
+  "league": "NHL",
+  "team": "Edmonton Oilers",
+  "opponent": "Montreal Canadiens",
+  "arena": "Rogers Place",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "nhl_20270130226",
+  "league": "NHL",
+  "team": "Minnesota Wild",
+  "opponent": "Dallas Stars",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-01-31T02:00:00Z"
+},
+
+{
+  "id": "nhl_20270130227",
+  "league": "NHL",
+  "team": "Vegas Golden Knights",
+  "opponent": "Washington Capitals",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-01-31T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270130228",
+  "league": "NHL",
+  "team": "Anaheim Ducks",
+  "opponent": "Nashville Predators",
+  "arena": "Honda Center",
+  "city": "Anaheim, California",
+  "date": "2027-01-31T03:00:00Z"
+},
+
+{
+  "id": "nhl_20270131229",
+  "league": "NHL",
+  "team": "Pittsburgh Penguins",
+  "opponent": "Philadelphia Flyers",
+  "arena": "PPG Paints Arena",
+  "city": "Pittsburgh, Pennsylvania",
+  "date": "2027-01-31T17:00:00Z"
+},
+
+{
+  "id": "nhl_20270131230",
+  "league": "NHL",
+  "team": "Seattle Kraken",
+  "opponent": "New Jersey Devils",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-01-31T21:00:00Z"
+},
+
+{
+  "id": "nhl_20270131231",
+  "league": "NHL",
+  "team": "Utah Mammoth",
+  "opponent": "Nashville Predators",
+  "arena": "Delta Center",
+  "city": "Salt Lake City, Utah",
+  "date": "2027-02-01T01:00:00Z"
 }
+
+  
 
   
 ]
