@@ -1,1724 +1,4 @@
 [
-  {
-  "id": "khl_2026110101",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-11-01T07:00:00Z"
-},
-
-{
-  "id": "khl_2026110102",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-01T10:30:00Z"
-},
-
-{
-  "id": "khl_2026110103",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "CSKA Moscow",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-01T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110104",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Avangard Omsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-01T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110105",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Salavat Yulaev Ufa",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-01T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110106",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Spartak Moscow",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-01T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110107",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "Dynamo Moscow",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-11-01T14:10:00Z"
-},
-
-{
-  "id": "khl_2026110208",
-  "league": "KHL",
-  "team": "Lokomotiv Yaroslavl",
-  "opponent": "Lada Togliatti",
-  "arena": "Arena 2000",
-  "city": "Yaroslavl, Yaroslavl Oblast",
-  "date": "2026-11-02T16:00:00Z"
-},
-
-{
-  "id": "khl_2026110209",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-11-02T16:00:00Z"
-},
-
-{
-  "id": "khl_2026110310",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "CSKA Moscow",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-11-03T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110311",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-03T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110312",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Severstal Cherepovets",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-03T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110413",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-11-04T07:00:00Z"
-},
-
-{
-  "id": "khl_2026110414",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Ak Bars Kazan",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-04T10:30:00Z"
-},
-
-{
-  "id": "khl_2026110415",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Barys Astana",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-04T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110416",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Lada Togliatti",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-04T11:30:00Z"
-},
-
-{
-  "id": "khl_2026110417",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-04T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110518",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "CSKA Moscow",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-11-05T13:30:00Z"
-},
-
-{
-  "id": "khl_2026110519",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-11-05T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110520",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Dynamo Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-05T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110521",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-05T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110622",
-  "league": "KHL",
-  "team": "Amur Khabarovsk",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Platinum Arena",
-  "city": "Khabarovsk, Khabarovsk Krai",
-  "date": "2026-11-06T09:00:00Z"
-},
-
-{
-  "id": "khl_2026110623",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "Barys Astana",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-11-06T09:30:00Z"
-},
-
-{
-  "id": "khl_2026110624",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-06T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110625",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Ak Bars Kazan",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-06T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110626",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-11-06T15:00:00Z"
-},
-
-{
-  "id": "khl_2026110627",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "Dinamo Minsk",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-06T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110728",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Sibir Novosibirsk",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-11-07T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110729",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Dynamo Moscow",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-07T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110830",
-  "league": "KHL",
-  "team": "Amur Khabarovsk",
-  "opponent": "Barys Astana",
-  "arena": "Platinum Arena",
-  "city": "Khabarovsk, Khabarovsk Krai",
-  "date": "2026-11-08T07:00:00Z"
-},
-
-{
-  "id": "khl_2026110831",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-08T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110832",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-08T11:00:00Z"
-},
-
-{
-  "id": "khl_2026110833",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Dinamo Minsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-08T14:00:00Z"
-},
-
-{
-  "id": "khl_2026110934",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "Lada Togliatti",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-09T16:00:00Z"
-},
-
-{
-  "id": "khl_2026110935",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Torpedo Nizhny Novgorod",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-11-09T16:00:00Z"
-},
-
-{
-  "id": "khl_2026110936",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Spartak Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-09T16:30:00Z"
-},
-
-{
-  "id": "khl_2026110937",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Sibir Novosibirsk",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-09T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111038",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Shanghai Dragons",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-10T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111039",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "Avangard Omsk",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-11-10T16:10:00Z"
-},
-
-{
-  "id": "khl_2026111040",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Salavat Yulaev Ufa",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-10T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111141",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Dynamo Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111142",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Torpedo Nizhny Novgorod",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111143",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Lada Togliatti",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111244",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Ak Bars Kazan",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-12T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111245",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Shanghai Dragons",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-11-12T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111246",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Avangard Omsk",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-11-12T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111247",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-11-12T14:30:00Z"
-},
-
-{
-  "id": "khl_2026111248",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-12T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111349",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Lada Togliatti",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-13T16:00:00Z"
-},
-
-{
-  "id": "khl_2026111350",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-13T16:00:00Z"
-},
-
-{
-  "id": "khl_2026111351",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Dinamo Minsk",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111452",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Avangard Omsk",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "khl_2026111453",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Ak Bars Kazan",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-11-14T11:30:00Z"
-},
-
-{
-  "id": "khl_2026111454",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-14T13:30:00Z"
-},
-
-{
-  "id": "khl_2026111455",
-  "league": "KHL",
-  "team": "Lokomotiv Yaroslavl",
-  "opponent": "Shanghai Dragons",
-  "arena": "Arena 2000",
-  "city": "Yaroslavl, Yaroslavl Oblast",
-  "date": "2026-11-14T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111456",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-14T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111557",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Dynamo Moscow",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-15T10:30:00Z"
-},
-
-{
-  "id": "khl_2026111558",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-11-15T12:00:00Z"
-},
-
-{
-  "id": "khl_2026111559",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-15T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111560",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Dinamo Minsk",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-15T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111661",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-16T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111662",
-  "league": "KHL",
-  "team": "Lokomotiv Yaroslavl",
-  "opponent": "HC Sochi",
-  "arena": "Arena 2000",
-  "city": "Yaroslavl, Yaroslavl Oblast",
-  "date": "2026-11-16T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111663",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Amur Khabarovsk",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-16T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111764",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-17T12:30:00Z"
-},
-
-{
-  "id": "khl_2026111765",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Spartak Moscow",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-11-17T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111766",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-11-17T15:00:00Z"
-},
-
-{
-  "id": "khl_2026111767",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Dinamo Minsk",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-17T16:00:00Z"
-},
-
-{
-  "id": "khl_2026111768",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Dynamo Moscow",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-11-17T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111869",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Admiral Vladivostok",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-11-18T13:30:00Z"
-},
-
-{
-  "id": "khl_2026111870",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Barys Astana",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-18T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111871",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "HC Sochi",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-18T16:00:00Z"
-},
-
-{
-  "id": "khl_2026111872",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111873",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Amur Khabarovsk",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-18T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111974",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-11-19T14:00:00Z"
-},
-
-{
-  "id": "khl_2026111975",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-19T16:30:00Z"
-},
-
-{
-  "id": "khl_2026111976",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Spartak Moscow",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-11-19T16:30:00Z"
-},
-
-{
-  "id": "khl_2026112077",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-20T12:30:00Z"
-},
-
-{
-  "id": "khl_2026112078",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Barys Astana",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-11-20T13:30:00Z"
-},
-
-{
-  "id": "khl_2026112079",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-20T16:00:00Z"
-},
-
-{
-  "id": "khl_2026112080",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-20T16:00:00Z"
-},
-
-{
-  "id": "khl_2026112081",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "CSKA Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "khl_2026112182",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Spartak Moscow",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "khl_2026112183",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-21T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112284",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Ak Bars Kazan",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-11-22T11:00:00Z"
-},
-
-{
-  "id": "khl_2026112285",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Dinamo Minsk",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-11-22T11:30:00Z"
-},
-
-{
-  "id": "khl_2026112286",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Lada Togliatti",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-22T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112287",
-  "league": "KHL",
-  "team": "Dynamo Moscow",
-  "opponent": "CSKA Moscow",
-  "arena": "VTB Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-22T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112288",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-22T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112389",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-23T12:30:00Z"
-},
-
-{
-  "id": "khl_2026112490",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "Ak Bars Kazan",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-11-24T09:30:00Z"
-},
-
-{
-  "id": "khl_2026112491",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Dinamo Minsk",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-11-24T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112492",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-24T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112493",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Lada Togliatti",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-24T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112494",
-  "league": "KHL",
-  "team": "Dynamo Moscow",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "VTB Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "khl_2026112595",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-11-25T14:00:00Z"
-},
-
-{
-  "id": "khl_2026112596",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Sibir Novosibirsk",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-11-25T16:00:00Z"
-},
-
-{
-  "id": "khl_2026112597",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-25T16:30:00Z"
-},
-
-{
-  "id": "khl_2026112698",
-  "league": "KHL",
-  "team": "Amur Khabarovsk",
-  "opponent": "Ak Bars Kazan",
-  "arena": "Platinum Arena",
-  "city": "Khabarovsk, Khabarovsk Krai",
-  "date": "2026-11-26T09:00:00Z"
-},
-
-{
-  "id": "khl_2026112699",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "Avangard Omsk",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-11-26T09:30:00Z"
-},
-
-{
-  "id": "khl_20261126100",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Dinamo Minsk",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-11-26T14:00:00Z"
-},
-
-{
-  "id": "khl_20261126101",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-26T14:00:00Z"
-},
-
-{
-  "id": "khl_20261126102",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "CSKA Moscow",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-26T16:30:00Z"
-},
-
-{
-  "id": "khl_20261126103",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-26T16:30:00Z"
-},
-
-{
-  "id": "khl_20261127104",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-11-27T15:00:00Z"
-},
-
-{
-  "id": "khl_20261127105",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "Sibir Novosibirsk",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-27T16:00:00Z"
-},
-
-{
-  "id": "khl_20261127106",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Barys Astana",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "khl_20261128107",
-  "league": "KHL",
-  "team": "Amur Khabarovsk",
-  "opponent": "Avangard Omsk",
-  "arena": "Platinum Arena",
-  "city": "Khabarovsk, Khabarovsk Krai",
-  "date": "2026-11-28T07:00:00Z"
-},
-
-{
-  "id": "khl_20261128108",
-  "league": "KHL",
-  "team": "Traktor Chelyabinsk",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "Traktor Ice Arena",
-  "city": "Chelyabinsk, Chelyabinsk Oblast",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "khl_20261128109",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Shanghai Dragons",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-28T14:00:00Z"
-},
-
-{
-  "id": "khl_20261128110",
-  "league": "KHL",
-  "team": "Spartak Moscow",
-  "opponent": "Torpedo Nizhny Novgorod",
-  "arena": "Megasport Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-28T14:00:00Z"
-},
-
-{
-  "id": "khl_20261129111",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Barys Astana",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-11-29T11:00:00Z"
-},
-
-{
-  "id": "khl_20261129112",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-11-29T14:00:00Z"
-},
-
-{
-  "id": "khl_20261129113",
-  "league": "KHL",
-  "team": "SKA Saint Petersburg",
-  "opponent": "Salavat Yulaev Ufa",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-11-29T14:00:00Z"
-},
-
-{
-  "id": "khl_20261130114",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-11-30T12:30:00Z"
-},
-
-{
-  "id": "khl_20261130115",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Shanghai Dragons",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-30T16:30:00Z"
-},
-
-{
-  "id": "khl_20261130116",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-11-30T16:30:00Z"
-},
-
-{
-  "id": "khl_20261130117",
-  "league": "KHL",
-  "team": "Dynamo Moscow",
-  "opponent": "Torpedo Nizhny Novgorod",
-  "arena": "VTB Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-11-30T16:30:00Z"
-},
-
-  {
-  "id": "khl_2026120101",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Barys Astana",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-12-01T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120102",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-12-01T15:00:00Z"
-},
-
-{
-  "id": "khl_2026120103",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Salavat Yulaev Ufa",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-12-01T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120204",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Spartak Moscow",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-12-02T13:30:00Z"
-},
-
-{
-  "id": "khl_2026120205",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-12-02T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120206",
-  "league": "KHL",
-  "team": "Lokomotiv Yaroslavl",
-  "opponent": "Dynamo Moscow",
-  "arena": "Arena 2000",
-  "city": "Yaroslavl, Yaroslavl Oblast",
-  "date": "2026-12-02T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120207",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "HC Sochi",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-12-02T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120208",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-12-02T16:10:00Z"
-},
-
-{
-  "id": "khl_2026120209",
-  "league": "KHL",
-  "team": "CSKA Moscow",
-  "opponent": "Severstal Cherepovets",
-  "arena": "CSKA Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-12-02T16:30:00Z"
-},
-
-{
-  "id": "khl_2026120310",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-12-03T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120311",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-12-03T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120412",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Spartak Moscow",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-12-04T12:30:00Z"
-},
-
-{
-  "id": "khl_2026120413",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-12-04T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120414",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "HC Sochi",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-12-04T15:00:00Z"
-},
-
-{
-  "id": "khl_2026120415",
-  "league": "KHL",
-  "team": "Lokomotiv Yaroslavl",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Arena 2000",
-  "city": "Yaroslavl, Yaroslavl Oblast",
-  "date": "2026-12-04T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120416",
-  "league": "KHL",
-  "team": "Neftekhimik Nizhnekamsk",
-  "opponent": "CSKA Moscow",
-  "arena": "Neftekhim Arena",
-  "city": "Nizhnekamsk, Tatarstan",
-  "date": "2026-12-04T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120417",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-12-04T16:00:00Z"
-},
-
-{
-  "id": "khl_2026120418",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "Dynamo Moscow",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-12-04T16:10:00Z"
-},
-
-{
-  "id": "khl_2026120519",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-12-05T11:30:00Z"
-},
-
-{
-  "id": "khl_2026120520",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-12-05T12:00:00Z"
-},
-
-{
-  "id": "khl_2026120621",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Amur Khabarovsk",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-12-06T11:00:00Z"
-},
-
-{
-  "id": "khl_2026120622",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-12-06T11:30:00Z"
-},
-
-{
-  "id": "khl_2026120623",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Spartak Moscow",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-12-06T12:00:00Z"
-},
-
-{
-  "id": "khl_2026120624",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "CSKA Moscow",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-12-06T13:00:00Z"
-},
-
-{
-  "id": "khl_2026120625",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Admiral Vladivostok",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-12-06T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120626",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Dynamo Moscow",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-12-06T14:00:00Z"
-},
-
-{
-  "id": "khl_2026120627",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "HC Sochi",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-12-06T14:10:00Z"
-},
-
-{
-  "id": "khl_2026121528",
-  "league": "KHL",
-  "team": "Admiral Vladivostok",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Fetisov Arena",
-  "city": "Vladivostok, Primorsky Krai",
-  "date": "2026-12-15T09:30:00Z"
-},
-
-{
-  "id": "khl_2026121529",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-12-15T12:30:00Z"
-},
-
-{
-  "id": "khl_2026121530",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Barys Astana",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-12-15T13:30:00Z"
-},
-
-{
-  "id": "khl_2026121531",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Lada Togliatti",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-12-15T16:00:00Z"
-},
-
-{
-  "id": "khl_2026121532",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121533",
-  "league": "KHL",
-  "team": "Dynamo Moscow",
-  "opponent": "Spartak Moscow",
-  "arena": "VTB Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121534",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121635",
-  "league": "KHL",
-  "team": "Avtomobilist Yekaterinburg",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "UMMC Arena",
-  "city": "Yekaterinburg, Sverdlovsk Oblast",
-  "date": "2026-12-16T14:00:00Z"
-},
-
-{
-  "id": "khl_2026121636",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Salavat Yulaev Ufa",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-12-16T16:00:00Z"
-},
-
-{
-  "id": "khl_2026121637",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-12-16T16:10:00Z"
-},
-
-{
-  "id": "khl_2026121738",
-  "league": "KHL",
-  "team": "Sibir Novosibirsk",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Sibir-Arena",
-  "city": "Novosibirsk, Novosibirsk Oblast",
-  "date": "2026-12-17T12:30:00Z"
-},
-
-{
-  "id": "khl_2026121739",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-12-17T13:30:00Z"
-},
-
-{
-  "id": "khl_2026121740",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-12-17T14:30:00Z"
-},
-
-{
-  "id": "khl_2026121741",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "CSKA Moscow",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-12-17T16:00:00Z"
-},
-
-{
-  "id": "khl_2026121742",
-  "league": "KHL",
-  "team": "HC Sochi",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Bolshoy Ice Dome",
-  "city": "Sochi, Krasnodar Krai",
-  "date": "2026-12-17T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121743",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Spartak Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-12-17T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121744",
-  "league": "KHL",
-  "team": "Dynamo Moscow",
-  "opponent": "Metallurg Magnitogorsk",
-  "arena": "VTB Arena",
-  "city": "Moscow, Russia",
-  "date": "2026-12-17T16:30:00Z"
-},
-
-{
-  "id": "khl_2026121845",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Severstal Cherepovets",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-12-18T15:00:00Z"
-},
-
-{
-  "id": "khl_2026121846",
-  "league": "KHL",
-  "team": "Ak Bars Kazan",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Tatneft Arena",
-  "city": "Kazan, Russia",
-  "date": "2026-12-18T16:00:00Z"
-},
-
-{
-  "id": "khl_2026121947",
-  "league": "KHL",
-  "team": "Avangard Omsk",
-  "opponent": "Traktor Chelyabinsk",
-  "arena": "G-Drive Arena",
-  "city": "Omsk, Omsk Oblast",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "khl_2026121948",
-  "league": "KHL",
-  "team": "Salavat Yulaev Ufa",
-  "opponent": "Admiral Vladivostok",
-  "arena": "Ufa Arena",
-  "city": "Ufa, Bashkortostan",
-  "date": "2026-12-19T11:30:00Z"
-},
-
-{
-  "id": "khl_2026121949",
-  "league": "KHL",
-  "team": "Barys Astana",
-  "opponent": "Amur Khabarovsk",
-  "arena": "Barys Arena",
-  "city": "Astana, Kazakhstan",
-  "date": "2026-12-19T12:00:00Z"
-},
-
-{
-  "id": "khl_2026121950",
-  "league": "KHL",
-  "team": "Shanghai Dragons",
-  "opponent": "Spartak Moscow",
-  "arena": "SKA Arena",
-  "city": "Saint Petersburg, Russia",
-  "date": "2026-12-19T14:00:00Z"
-},
-
-{
-  "id": "khl_2026121951",
-  "league": "KHL",
-  "team": "Torpedo Nizhny Novgorod",
-  "opponent": "Lokomotiv Yaroslavl",
-  "arena": "Trade Union Sport Palace",
-  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
-  "date": "2026-12-19T14:00:00Z"
-},
-
-{
-  "id": "khl_2026121952",
-  "league": "KHL",
-  "team": "Dinamo Minsk",
-  "opponent": "CSKA Moscow",
-  "arena": "Minsk Arena",
-  "city": "Minsk, Belarus",
-  "date": "2026-12-19T14:10:00Z"
-},
-
-{
-  "id": "khl_2026122053",
-  "league": "KHL",
-  "team": "Lada Togliatti",
-  "opponent": "Neftekhimik Nizhnekamsk",
-  "arena": "Lada Arena",
-  "city": "Tolyatti, Russia",
-  "date": "2026-12-20T11:00:00Z"
-},
-
-{
-  "id": "khl_2026122054",
-  "league": "KHL",
-  "team": "Metallurg Magnitogorsk",
-  "opponent": "Avtomobilist Yekaterinburg",
-  "arena": "Arena Metallurg",
-  "city": "Magnitogorsk, Chelyabinsk Oblast",
-  "date": "2026-12-20T11:30:00Z"
-},
-
-{
-  "id": "khl_2026122055",
-  "league": "KHL",
-  "team": "Severstal Cherepovets",
-  "opponent": "SKA Saint Petersburg",
-  "arena": "Cherepovets Ice Palace",
-  "city": "Cherepovets, Vologda Oblast",
-  "date": "2026-12-20T14:00:00Z"
-},
-
 {
   "id": "khl_2026122156",
   "league": "KHL",
@@ -2137,7 +417,698 @@
   "arena": "Minsk Arena",
   "city": "Minsk, Belarus",
   "date": "2026-12-30T16:10:00Z"
-}
+},
+
+  {
+  "id": "khl_2027010301",
+  "league": "KHL",
+  "team": "Sibir Novosibirsk",
+  "opponent": "Amur Khabarovsk",
+  "arena": "Sibir-Arena",
+  "city": "Novosibirsk, Novosibirsk Oblast",
+  "date": "2027-01-03T10:30:00Z"
+},
+
+{
+  "id": "khl_2027010302",
+  "league": "KHL",
+  "team": "CSKA Moscow",
+  "opponent": "Shanghai Dragons",
+  "arena": "CSKA Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-03T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010303",
+  "league": "KHL",
+  "team": "Metallurg Magnitogorsk",
+  "opponent": "Dynamo Moscow",
+  "arena": "Arena Metallurg",
+  "city": "Magnitogorsk, Chelyabinsk Oblast",
+  "date": "2027-01-03T11:30:00Z"
+},
+
+{
+  "id": "khl_2027010304",
+  "league": "KHL",
+  "team": "Ak Bars Kazan",
+  "opponent": "Avtomobilist Yekaterinburg",
+  "arena": "Tatneft Arena",
+  "city": "Kazan, Russia",
+  "date": "2027-01-03T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010305",
+  "league": "KHL",
+  "team": "Torpedo Nizhny Novgorod",
+  "opponent": "Lada Togliatti",
+  "arena": "Trade Union Sport Palace",
+  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
+  "date": "2027-01-03T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010406",
+  "league": "KHL",
+  "team": "Neftekhimik Nizhnekamsk",
+  "opponent": "Salavat Yulaev Ufa",
+  "arena": "Neftekhim Arena",
+  "city": "Nizhnekamsk, Tatarstan",
+  "date": "2027-01-04T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010407",
+  "league": "KHL",
+  "team": "Traktor Chelyabinsk",
+  "opponent": "Dinamo Minsk",
+  "arena": "Traktor Ice Arena",
+  "city": "Chelyabinsk, Chelyabinsk Oblast",
+  "date": "2027-01-04T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010408",
+  "league": "KHL",
+  "team": "Lokomotiv Yaroslavl",
+  "opponent": "Admiral Vladivostok",
+  "arena": "Arena 2000",
+  "city": "Yaroslavl, Yaroslavl Oblast",
+  "date": "2027-01-04T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010409",
+  "league": "KHL",
+  "team": "SKA Saint Petersburg",
+  "opponent": "Spartak Moscow",
+  "arena": "SKA Arena",
+  "city": "Saint Petersburg, Russia",
+  "date": "2027-01-04T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010510",
+  "league": "KHL",
+  "team": "Sibir Novosibirsk",
+  "opponent": "Torpedo Nizhny Novgorod",
+  "arena": "Sibir-Arena",
+  "city": "Novosibirsk, Novosibirsk Oblast",
+  "date": "2027-01-05T10:30:00Z"
+},
+
+{
+  "id": "khl_2027010511",
+  "league": "KHL",
+  "team": "CSKA Moscow",
+  "opponent": "Lada Togliatti",
+  "arena": "CSKA Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010512",
+  "league": "KHL",
+  "team": "Severstal Cherepovets",
+  "opponent": "Dynamo Moscow",
+  "arena": "Cherepovets Ice Palace",
+  "city": "Cherepovets, Vologda Oblast",
+  "date": "2027-01-05T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010513",
+  "league": "KHL",
+  "team": "HC Sochi",
+  "opponent": "Avtomobilist Yekaterinburg",
+  "arena": "Bolshoy Ice Dome",
+  "city": "Sochi, Krasnodar Krai",
+  "date": "2027-01-05T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010514",
+  "league": "KHL",
+  "team": "Barys Astana",
+  "opponent": "Amur Khabarovsk",
+  "arena": "Barys Arena",
+  "city": "Astana, Kazakhstan",
+  "date": "2027-01-05T14:30:00Z"
+},
+
+{
+  "id": "khl_2027010615",
+  "league": "KHL",
+  "team": "Avangard Omsk",
+  "opponent": "Dinamo Minsk",
+  "arena": "G-Drive Arena",
+  "city": "Omsk, Omsk Oblast",
+  "date": "2027-01-06T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010616",
+  "league": "KHL",
+  "team": "Traktor Chelyabinsk",
+  "opponent": "Salavat Yulaev Ufa",
+  "arena": "Traktor Ice Arena",
+  "city": "Chelyabinsk, Chelyabinsk Oblast",
+  "date": "2027-01-06T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010617",
+  "league": "KHL",
+  "team": "Ak Bars Kazan",
+  "opponent": "Admiral Vladivostok",
+  "arena": "Tatneft Arena",
+  "city": "Kazan, Russia",
+  "date": "2027-01-06T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010618",
+  "league": "KHL",
+  "team": "Lokomotiv Yaroslavl",
+  "opponent": "Metallurg Magnitogorsk",
+  "arena": "Arena 2000",
+  "city": "Yaroslavl, Yaroslavl Oblast",
+  "date": "2027-01-06T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010619",
+  "league": "KHL",
+  "team": "SKA Saint Petersburg",
+  "opponent": "Spartak Moscow",
+  "arena": "SKA Arena",
+  "city": "Saint Petersburg, Russia",
+  "date": "2027-01-06T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010720",
+  "league": "KHL",
+  "team": "Sibir Novosibirsk",
+  "opponent": "Shanghai Dragons",
+  "arena": "Sibir-Arena",
+  "city": "Novosibirsk, Novosibirsk Oblast",
+  "date": "2027-01-07T10:30:00Z"
+},
+
+{
+  "id": "khl_2027010721",
+  "league": "KHL",
+  "team": "Neftekhimik Nizhnekamsk",
+  "opponent": "Amur Khabarovsk",
+  "arena": "Neftekhim Arena",
+  "city": "Nizhnekamsk, Tatarstan",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010722",
+  "league": "KHL",
+  "team": "Barys Astana",
+  "opponent": "Torpedo Nizhny Novgorod",
+  "arena": "Barys Arena",
+  "city": "Astana, Kazakhstan",
+  "date": "2027-01-07T12:00:00Z"
+},
+
+{
+  "id": "khl_2027010723",
+  "league": "KHL",
+  "team": "HC Sochi",
+  "opponent": "Lada Togliatti",
+  "arena": "Bolshoy Ice Dome",
+  "city": "Sochi, Krasnodar Krai",
+  "date": "2027-01-07T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010824",
+  "league": "KHL",
+  "team": "Avangard Omsk",
+  "opponent": "Salavat Yulaev Ufa",
+  "arena": "G-Drive Arena",
+  "city": "Omsk, Omsk Oblast",
+  "date": "2027-01-08T11:00:00Z"
+},
+
+{
+  "id": "khl_2027010825",
+  "league": "KHL",
+  "team": "Avtomobilist Yekaterinburg",
+  "opponent": "Admiral Vladivostok",
+  "arena": "UMMC Arena",
+  "city": "Yekaterinburg, Sverdlovsk Oblast",
+  "date": "2027-01-08T12:00:00Z"
+},
+
+{
+  "id": "khl_2027010826",
+  "league": "KHL",
+  "team": "Ak Bars Kazan",
+  "opponent": "CSKA Moscow",
+  "arena": "Tatneft Arena",
+  "city": "Kazan, Russia",
+  "date": "2027-01-08T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010827",
+  "league": "KHL",
+  "team": "Severstal Cherepovets",
+  "opponent": "Metallurg Magnitogorsk",
+  "arena": "Cherepovets Ice Palace",
+  "city": "Cherepovets, Vologda Oblast",
+  "date": "2027-01-08T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010828",
+  "league": "KHL",
+  "team": "Dynamo Moscow",
+  "opponent": "Dinamo Minsk",
+  "arena": "VTB Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-08T14:00:00Z"
+},
+
+{
+  "id": "khl_2027010929",
+  "league": "KHL",
+  "team": "Barys Astana",
+  "opponent": "Shanghai Dragons",
+  "arena": "Barys Arena",
+  "city": "Astana, Kazakhstan",
+  "date": "2027-01-09T12:00:00Z"
+},
+
+{
+  "id": "khl_2027010930",
+  "league": "KHL",
+  "team": "Lokomotiv Yaroslavl",
+  "opponent": "SKA Saint Petersburg",
+  "arena": "Arena 2000",
+  "city": "Yaroslavl, Yaroslavl Oblast",
+  "date": "2027-01-09T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011031",
+  "league": "KHL",
+  "team": "Traktor Chelyabinsk",
+  "opponent": "Neftekhimik Nizhnekamsk",
+  "arena": "Traktor Ice Arena",
+  "city": "Chelyabinsk, Chelyabinsk Oblast",
+  "date": "2027-01-10T11:00:00Z"
+},
+
+{
+  "id": "khl_2027011032",
+  "league": "KHL",
+  "team": "Avtomobilist Yekaterinburg",
+  "opponent": "Admiral Vladivostok",
+  "arena": "UMMC Arena",
+  "city": "Yekaterinburg, Sverdlovsk Oblast",
+  "date": "2027-01-10T12:00:00Z"
+},
+
+{
+  "id": "khl_2027011033",
+  "league": "KHL",
+  "team": "Ak Bars Kazan",
+  "opponent": "Sibir Novosibirsk",
+  "arena": "Tatneft Arena",
+  "city": "Kazan, Russia",
+  "date": "2027-01-10T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011034",
+  "league": "KHL",
+  "team": "Dynamo Moscow",
+  "opponent": "CSKA Moscow",
+  "arena": "VTB Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-10T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011035",
+  "league": "KHL",
+  "team": "Torpedo Nizhny Novgorod",
+  "opponent": "Spartak Moscow",
+  "arena": "Trade Union Sport Palace",
+  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
+  "date": "2027-01-10T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011136",
+  "league": "KHL",
+  "team": "Amur Khabarovsk",
+  "opponent": "Shanghai Dragons",
+  "arena": "Platinum Arena",
+  "city": "Khabarovsk, Khabarovsk Krai",
+  "date": "2027-01-11T09:00:00Z"
+},
+
+{
+  "id": "khl_2027011137",
+  "league": "KHL",
+  "team": "Metallurg Magnitogorsk",
+  "opponent": "Severstal Cherepovets",
+  "arena": "Arena Metallurg",
+  "city": "Magnitogorsk, Chelyabinsk Oblast",
+  "date": "2027-01-11T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011138",
+  "league": "KHL",
+  "team": "Salavat Yulaev Ufa",
+  "opponent": "Avangard Omsk",
+  "arena": "Ufa Arena",
+  "city": "Ufa, Bashkortostan",
+  "date": "2027-01-11T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011139",
+  "league": "KHL",
+  "team": "Lada Togliatti",
+  "opponent": "HC Sochi",
+  "arena": "Lada Arena",
+  "city": "Tolyatti, Russia",
+  "date": "2027-01-11T15:00:00Z"
+},
+
+{
+  "id": "khl_2027011240",
+  "league": "KHL",
+  "team": "Barys Astana",
+  "opponent": "Sibir Novosibirsk",
+  "arena": "Barys Arena",
+  "city": "Astana, Kazakhstan",
+  "date": "2027-01-12T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011241",
+  "league": "KHL",
+  "team": "Dinamo Minsk",
+  "opponent": "Spartak Moscow",
+  "arena": "Minsk Arena",
+  "city": "Minsk, Belarus",
+  "date": "2027-01-12T16:10:00Z"
+},
+
+{
+  "id": "khl_2027011242",
+  "league": "KHL",
+  "team": "Torpedo Nizhny Novgorod",
+  "opponent": "Neftekhimik Nizhnekamsk",
+  "arena": "Trade Union Sport Palace",
+  "city": "Nizhny Novgorod, Nizhny Novgorod Oblast",
+  "date": "2027-01-12T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011343",
+  "league": "KHL",
+  "team": "Admiral Vladivostok",
+  "opponent": "Shanghai Dragons",
+  "arena": "Fetisov Arena",
+  "city": "Vladivostok, Primorsky Krai",
+  "date": "2027-01-13T09:30:00Z"
+},
+
+{
+  "id": "khl_2027011344",
+  "league": "KHL",
+  "team": "Salavat Yulaev Ufa",
+  "opponent": "Lokomotiv Yaroslavl",
+  "arena": "Ufa Arena",
+  "city": "Ufa, Bashkortostan",
+  "date": "2027-01-13T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011345",
+  "league": "KHL",
+  "team": "Avtomobilist Yekaterinburg",
+  "opponent": "Traktor Chelyabinsk",
+  "arena": "UMMC Arena",
+  "city": "Yekaterinburg, Sverdlovsk Oblast",
+  "date": "2027-01-13T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011346",
+  "league": "KHL",
+  "team": "CSKA Moscow",
+  "opponent": "HC Sochi",
+  "arena": "CSKA Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011347",
+  "league": "KHL",
+  "team": "Dynamo Moscow",
+  "opponent": "Severstal Cherepovets",
+  "arena": "VTB Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011348",
+  "league": "KHL",
+  "team": "SKA Saint Petersburg",
+  "opponent": "Avangard Omsk",
+  "arena": "SKA Arena",
+  "city": "Saint Petersburg, Russia",
+  "date": "2027-01-13T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011449",
+  "league": "KHL",
+  "team": "Amur Khabarovsk",
+  "opponent": "Metallurg Magnitogorsk",
+  "arena": "Platinum Arena",
+  "city": "Khabarovsk, Khabarovsk Krai",
+  "date": "2027-01-14T09:00:00Z"
+},
+
+{
+  "id": "khl_2027011450",
+  "league": "KHL",
+  "team": "Dinamo Minsk",
+  "opponent": "Neftekhimik Nizhnekamsk",
+  "arena": "Minsk Arena",
+  "city": "Minsk, Belarus",
+  "date": "2027-01-14T16:10:00Z"
+},
+
+{
+  "id": "khl_2027011551",
+  "league": "KHL",
+  "team": "Sibir Novosibirsk",
+  "opponent": "HC Sochi",
+  "arena": "Sibir-Arena",
+  "city": "Novosibirsk, Novosibirsk Oblast",
+  "date": "2027-01-15T12:30:00Z"
+},
+
+{
+  "id": "khl_2027011552",
+  "league": "KHL",
+  "team": "Salavat Yulaev Ufa",
+  "opponent": "Traktor Chelyabinsk",
+  "arena": "Ufa Arena",
+  "city": "Ufa, Bashkortostan",
+  "date": "2027-01-15T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011553",
+  "league": "KHL",
+  "team": "Avtomobilist Yekaterinburg",
+  "opponent": "Lokomotiv Yaroslavl",
+  "arena": "UMMC Arena",
+  "city": "Yekaterinburg, Sverdlovsk Oblast",
+  "date": "2027-01-15T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011554",
+  "league": "KHL",
+  "team": "CSKA Moscow",
+  "opponent": "Avangard Omsk",
+  "arena": "CSKA Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011555",
+  "league": "KHL",
+  "team": "Dynamo Moscow",
+  "opponent": "Lada Togliatti",
+  "arena": "VTB Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011556",
+  "league": "KHL",
+  "team": "Spartak Moscow",
+  "opponent": "SKA Saint Petersburg",
+  "arena": "Megasport Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "khl_2027011657",
+  "league": "KHL",
+  "team": "Amur Khabarovsk",
+  "opponent": "Metallurg Magnitogorsk",
+  "arena": "Platinum Arena",
+  "city": "Khabarovsk, Khabarovsk Krai",
+  "date": "2027-01-16T07:00:00Z"
+},
+
+{
+  "id": "khl_2027011658",
+  "league": "KHL",
+  "team": "Admiral Vladivostok",
+  "opponent": "Ak Bars Kazan",
+  "arena": "Fetisov Arena",
+  "city": "Vladivostok, Primorsky Krai",
+  "date": "2027-01-16T07:00:00Z"
+},
+
+{
+  "id": "khl_2027011659",
+  "league": "KHL",
+  "team": "Severstal Cherepovets",
+  "opponent": "Barys Astana",
+  "arena": "Cherepovets Ice Palace",
+  "city": "Cherepovets, Vologda Oblast",
+  "date": "2027-01-16T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011760",
+  "league": "KHL",
+  "team": "Sibir Novosibirsk",
+  "opponent": "Traktor Chelyabinsk",
+  "arena": "Sibir-Arena",
+  "city": "Novosibirsk, Novosibirsk Oblast",
+  "date": "2027-01-17T10:30:00Z"
+},
+
+{
+  "id": "khl_2027011761",
+  "league": "KHL",
+  "team": "Neftekhimik Nizhnekamsk",
+  "opponent": "HC Sochi",
+  "arena": "Neftekhim Arena",
+  "city": "Nizhnekamsk, Tatarstan",
+  "date": "2027-01-17T11:00:00Z"
+},
+
+{
+  "id": "khl_2027011762",
+  "league": "KHL",
+  "team": "Avtomobilist Yekaterinburg",
+  "opponent": "Avangard Omsk",
+  "arena": "UMMC Arena",
+  "city": "Yekaterinburg, Sverdlovsk Oblast",
+  "date": "2027-01-17T12:00:00Z"
+},
+
+{
+  "id": "khl_2027011763",
+  "league": "KHL",
+  "team": "Dynamo Moscow",
+  "opponent": "SKA Saint Petersburg",
+  "arena": "VTB Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-17T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011764",
+  "league": "KHL",
+  "team": "Shanghai Dragons",
+  "opponent": "Lokomotiv Yaroslavl",
+  "arena": "SKA Arena",
+  "city": "Saint Petersburg, Russia",
+  "date": "2027-01-17T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011765",
+  "league": "KHL",
+  "team": "Spartak Moscow",
+  "opponent": "Lada Togliatti",
+  "arena": "Megasport Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-17T14:00:00Z"
+},
+
+{
+  "id": "khl_2027011866",
+  "league": "KHL",
+  "team": "Amur Khabarovsk",
+  "opponent": "Ak Bars Kazan",
+  "arena": "Platinum Arena",
+  "city": "Khabarovsk, Khabarovsk Krai",
+  "date": "2027-01-18T09:00:00Z"
+},
+
+{
+  "id": "khl_2027011867",
+  "league": "KHL",
+  "team": "Admiral Vladivostok",
+  "opponent": "Metallurg Magnitogorsk",
+  "arena": "Fetisov Arena",
+  "city": "Vladivostok, Primorsky Krai",
+  "date": "2027-01-18T09:30:00Z"
+},
+
+{
+  "id": "khl_2027011868",
+  "league": "KHL",
+  "team": "Severstal Cherepovets",
+  "opponent": "Torpedo Nizhny Novgorod",
+  "arena": "Cherepovets Ice Palace",
+  "city": "Cherepovets, Vologda Oblast",
+  "date": "2027-01-18T16:00:00Z"
+},
+
+{
+  "id": "khl_2027011869",
+  "league": "KHL",
+  "team": "CSKA Moscow",
+  "opponent": "Barys Astana",
+  "arena": "CSKA Arena",
+  "city": "Moscow, Russia",
+  "date": "2027-01-18T16:30:00Z"
+},
+  
 
   
 ]
