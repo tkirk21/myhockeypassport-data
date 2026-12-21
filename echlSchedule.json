@@ -9114,6 +9114,825 @@
   "arena": "Idaho Central Arena",
   "city": "Boise, Idaho",
   "date": "2027-04-01T01:10:00Z"
+},
+{
+  "id": "echl_2027040101",
+  "league": "ECHL",
+  "team": "Orlando Solar Bears",
+  "opponent": "Florida Everblades",
+  "arena": "Kia Center",
+  "city": "Orlando, Florida",
+  "date": "2027-04-01T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040202",
+  "league": "ECHL",
+  "team": "Maine Mariners",
+  "opponent": "Greensboro Gargoyles",
+  "arena": "Cross Insurance Arena",
+  "city": "Portland, Maine",
+  "date": "2027-04-02T22:30:00Z"
+},
+
+{
+  "id": "echl_2027040203",
+  "league": "ECHL",
+  "team": "Adirondack Thunder",
+  "opponent": "New Mexico Goatheads",
+  "arena": "Harding Mazzotti Arena",
+  "city": "Glens Falls, New York",
+  "date": "2027-04-02T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040204",
+  "league": "ECHL",
+  "team": "Trois-Rivières Lions",
+  "opponent": "Reading Royals",
+  "arena": "Colisee Videotron",
+  "city": "Trois-Rivières, Quebec, Canada",
+  "date": "2027-04-02T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040205",
+  "league": "ECHL",
+  "team": "Norfolk Admirals",
+  "opponent": "Savannah Ghost Pirates",
+  "arena": "Norfolk Scope",
+  "city": "Norfolk, Virginia",
+  "date": "2027-04-02T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040206",
+  "league": "ECHL",
+  "team": "Worcester Railers",
+  "opponent": "Trenton Ironhawks",
+  "arena": "DCU Center",
+  "city": "Worcester, Massachusetts",
+  "date": "2027-04-02T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040207",
+  "league": "ECHL",
+  "team": "South Carolina Stingrays",
+  "opponent": "Jacksonville Icemen",
+  "arena": "North Charleston Coliseum",
+  "city": "North Charleston, South Carolina",
+  "date": "2027-04-02T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040208",
+  "league": "ECHL",
+  "team": "Wheeling Nailers",
+  "opponent": "Toledo Walleye",
+  "arena": "WesBanco Arena",
+  "city": "Wheeling, West Virginia",
+  "date": "2027-04-02T23:10:00Z"
+},
+
+{
+  "id": "echl_2027040209",
+  "league": "ECHL",
+  "team": "Indy Fuel",
+  "opponent": "Bloomington Bison",
+  "arena": "Fishers Event Center",
+  "city": "Fishers, Indiana",
+  "date": "2027-04-02T23:15:00Z"
+},
+
+{
+  "id": "echl_2027040210",
+  "league": "ECHL",
+  "team": "Florida Everblades",
+  "opponent": "Orlando Solar Bears",
+  "arena": "Hertz Arena",
+  "city": "Estero, Florida",
+  "date": "2027-04-02T23:30:00Z"
+},
+
+{
+  "id": "echl_2027040211",
+  "league": "ECHL",
+  "team": "Fort Wayne Komets",
+  "opponent": "Cincinnati Cyclones",
+  "arena": "Memorial Coliseum",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-04-02T23:35:00Z"
+},
+
+{
+  "id": "echl_2027040212",
+  "league": "ECHL",
+  "team": "Tulsa Oilers",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "echl_2027040213",
+  "league": "ECHL",
+  "team": "Wichita Thunder",
+  "opponent": "Kansas City Mavericks",
+  "arena": "INTRUST Bank Arena",
+  "city": "Wichita, Kansas",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "echl_2027040214",
+  "league": "ECHL",
+  "team": "Allen Americans",
+  "opponent": "Rapid City Rush",
+  "arena": "Credit Union of Texas Event Center",
+  "city": "Allen, Texas",
+  "date": "2027-04-03T00:10:00Z"
+},
+
+{
+  "id": "echl_2027040215",
+  "league": "ECHL",
+  "team": "Idaho Steelheads",
+  "opponent": "Kalamazoo Wings",
+  "arena": "Idaho Central Arena",
+  "city": "Boise, Idaho",
+  "date": "2027-04-03T01:10:00Z"
+},
+
+{
+  "id": "echl_2027040316",
+  "league": "ECHL",
+  "team": "Trois-Rivières Lions",
+  "opponent": "Reading Royals",
+  "arena": "Colisee Videotron",
+  "city": "Trois-Rivières, Quebec, Canada",
+  "date": "2027-04-03T19:00:00Z"
+},
+
+{
+  "id": "echl_2027040317",
+  "league": "ECHL",
+  "team": "Maine Mariners",
+  "opponent": "Greensboro Gargoyles",
+  "arena": "Cross Insurance Arena",
+  "city": "Portland, Maine",
+  "date": "2027-04-03T22:00:00Z"
+},
+
+{
+  "id": "echl_2027040318",
+  "league": "ECHL",
+  "team": "Trenton Ironhawks",
+  "opponent": "Worcester Railers",
+  "arena": "CURE Insurance Arena",
+  "city": "Trenton, New Jersey",
+  "date": "2027-04-03T22:00:00Z"
+},
+
+{
+  "id": "echl_2027040319",
+  "league": "ECHL",
+  "team": "South Carolina Stingrays",
+  "opponent": "Jacksonville Icemen",
+  "arena": "North Charleston Coliseum",
+  "city": "North Charleston, South Carolina",
+  "date": "2027-04-03T22:05:00Z"
+},
+
+{
+  "id": "echl_2027040320",
+  "league": "ECHL",
+  "team": "Adirondack Thunder",
+  "opponent": "New Mexico Goatheads",
+  "arena": "Harding Mazzotti Arena",
+  "city": "Glens Falls, New York",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040321",
+  "league": "ECHL",
+  "team": "Indy Fuel",
+  "opponent": "Fort Wayne Komets",
+  "arena": "Fishers Event Center",
+  "city": "Fishers, Indiana",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040322",
+  "league": "ECHL",
+  "team": "Norfolk Admirals",
+  "opponent": "Savannah Ghost Pirates",
+  "arena": "Norfolk Scope",
+  "city": "Norfolk, Virginia",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040323",
+  "league": "ECHL",
+  "team": "Kansas City Mavericks",
+  "opponent": "Wichita Thunder",
+  "arena": "Cable Dahmer Arena",
+  "city": "Independence, Missouri",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040324",
+  "league": "ECHL",
+  "team": "Cincinnati Cyclones",
+  "opponent": "Bloomington Bison",
+  "arena": "Heritage Bank Center",
+  "city": "Cincinnati, Ohio",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040325",
+  "league": "ECHL",
+  "team": "Atlanta Gladiators",
+  "opponent": "Greenville Swamp Rabbits",
+  "arena": "Gas South Arena",
+  "city": "Duluth, Georgia",
+  "date": "2027-04-03T23:10:00Z"
+},
+
+{
+  "id": "echl_2027040326",
+  "league": "ECHL",
+  "team": "Toledo Walleye",
+  "opponent": "Wheeling Nailers",
+  "arena": "Huntington Center",
+  "city": "Toledo, Ohio",
+  "date": "2027-04-03T23:15:00Z"
+},
+
+{
+  "id": "echl_2027040327",
+  "league": "ECHL",
+  "team": "Tulsa Oilers",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-04-04T00:05:00Z"
+},
+
+{
+  "id": "echl_2027040328",
+  "league": "ECHL",
+  "team": "Allen Americans",
+  "opponent": "Rapid City Rush",
+  "arena": "Credit Union of Texas Event Center",
+  "city": "Allen, Texas",
+  "date": "2027-04-04T00:10:00Z"
+},
+
+{
+  "id": "echl_2027040329",
+  "league": "ECHL",
+  "team": "Idaho Steelheads",
+  "opponent": "Kalamazoo Wings",
+  "arena": "Idaho Central Arena",
+  "city": "Boise, Idaho",
+  "date": "2027-04-04T01:10:00Z"
+},
+
+{
+  "id": "echl_2027040430",
+  "league": "ECHL",
+  "team": "Trois-Rivières Lions",
+  "opponent": "Reading Royals",
+  "arena": "Colisee Videotron",
+  "city": "Trois-Rivières, Quebec, Canada",
+  "date": "2027-04-04T17:00:00Z"
+},
+
+{
+  "id": "echl_2027040431",
+  "league": "ECHL",
+  "team": "Maine Mariners",
+  "opponent": "Adirondack Thunder",
+  "arena": "Cross Insurance Arena",
+  "city": "Portland, Maine",
+  "date": "2027-04-04T19:00:00Z"
+},
+
+{
+  "id": "echl_2027040432",
+  "league": "ECHL",
+  "team": "Trenton Ironhawks",
+  "opponent": "Worcester Railers",
+  "arena": "CURE Insurance Arena",
+  "city": "Trenton, New Jersey",
+  "date": "2027-04-04T19:00:00Z"
+},
+
+{
+  "id": "echl_2027040433",
+  "league": "ECHL",
+  "team": "Greenville Swamp Rabbits",
+  "opponent": "South Carolina Stingrays",
+  "arena": "Bon Secours Wellness Arena",
+  "city": "Greenville, South Carolina",
+  "date": "2027-04-04T19:05:00Z"
+},
+
+{
+  "id": "echl_2027040434",
+  "league": "ECHL",
+  "team": "Atlanta Gladiators",
+  "opponent": "Jacksonville Icemen",
+  "arena": "Gas South Arena",
+  "city": "Duluth, Georgia",
+  "date": "2027-04-04T19:10:00Z"
+},
+
+{
+  "id": "echl_2027040435",
+  "league": "ECHL",
+  "team": "Tulsa Oilers",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-04-04T20:05:00Z"
+},
+
+{
+  "id": "echl_2027040436",
+  "league": "ECHL",
+  "team": "Bloomington Bison",
+  "opponent": "Indy Fuel",
+  "arena": "Grossinger Motors Arena",
+  "city": "Bloomington, Illinois",
+  "date": "2027-04-04T21:00:00Z"
+},
+
+{
+  "id": "echl_2027040437",
+  "league": "ECHL",
+  "team": "Kansas City Mavericks",
+  "opponent": "Wichita Thunder",
+  "arena": "Cable Dahmer Arena",
+  "city": "Independence, Missouri",
+  "date": "2027-04-04T21:05:00Z"
+},
+
+{
+  "id": "echl_2027040738",
+  "league": "ECHL",
+  "team": "Florida Everblades",
+  "opponent": "South Carolina Stingrays",
+  "arena": "Hertz Arena",
+  "city": "Estero, Florida",
+  "date": "2027-04-07T23:30:00Z"
+},
+
+{
+  "id": "echl_2027040739",
+  "league": "ECHL",
+  "team": "New Mexico Goatheads",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "Rio Rancho Events Center",
+  "city": "Rio Rancho, New Mexico",
+  "date": "2027-04-08T01:00:00Z"
+},
+
+{
+  "id": "echl_2027040740",
+  "league": "ECHL",
+  "team": "Rapid City Rush",
+  "opponent": "Tulsa Oilers",
+  "arena": "The Monument",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-04-08T01:05:00Z"
+},
+
+{
+  "id": "echl_2027040741",
+  "league": "ECHL",
+  "team": "Idaho Steelheads",
+  "opponent": "Kansas City Mavericks",
+  "arena": "Idaho Central Arena",
+  "city": "Boise, Idaho",
+  "date": "2027-04-08T01:10:00Z"
+},
+
+{
+  "id": "echl_2027040842",
+  "league": "ECHL",
+  "team": "Greensboro Gargoyles",
+  "opponent": "Trenton Ironhawks",
+  "arena": "First Horizon Coliseum",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-04-08T14:30:00Z"
+},
+
+{
+  "id": "echl_2027040843",
+  "league": "ECHL",
+  "team": "Reading Royals",
+  "opponent": "Norfolk Admirals",
+  "arena": "Santander Arena",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-04-08T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040944",
+  "league": "ECHL",
+  "team": "Maine Mariners",
+  "opponent": "Trois-Rivières Lions",
+  "arena": "Cross Insurance Arena",
+  "city": "Portland, Maine",
+  "date": "2027-04-09T22:30:00Z"
+},
+
+{
+  "id": "echl_2027040945",
+  "league": "ECHL",
+  "team": "Reading Royals",
+  "opponent": "Norfolk Admirals",
+  "arena": "Santander Arena",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040946",
+  "league": "ECHL",
+  "team": "Greensboro Gargoyles",
+  "opponent": "Trenton Ironhawks",
+  "arena": "First Horizon Coliseum",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040947",
+  "league": "ECHL",
+  "team": "Savannah Ghost Pirates",
+  "opponent": "Orlando Solar Bears",
+  "arena": "Enmarket Arena",
+  "city": "Savannah, Georgia",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "echl_2027040948",
+  "league": "ECHL",
+  "team": "Worcester Railers",
+  "opponent": "Adirondack Thunder",
+  "arena": "DCU Center",
+  "city": "Worcester, Massachusetts",
+  "date": "2027-04-09T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040949",
+  "league": "ECHL",
+  "team": "Greenville Swamp Rabbits",
+  "opponent": "Indy Fuel",
+  "arena": "Bon Secours Wellness Arena",
+  "city": "Greenville, South Carolina",
+  "date": "2027-04-09T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040950",
+  "league": "ECHL",
+  "team": "Cincinnati Cyclones",
+  "opponent": "Wheeling Nailers",
+  "arena": "Heritage Bank Center",
+  "city": "Cincinnati, Ohio",
+  "date": "2027-04-09T23:05:00Z"
+},
+
+{
+  "id": "echl_2027040951",
+  "league": "ECHL",
+  "team": "Atlanta Gladiators",
+  "opponent": "Jacksonville Icemen",
+  "arena": "Gas South Arena",
+  "city": "Duluth, Georgia",
+  "date": "2027-04-09T23:10:00Z"
+},
+
+{
+  "id": "echl_2027040952",
+  "league": "ECHL",
+  "team": "Toledo Walleye",
+  "opponent": "Kalamazoo Wings",
+  "arena": "Huntington Center",
+  "city": "Toledo, Ohio",
+  "date": "2027-04-09T23:15:00Z"
+},
+
+{
+  "id": "echl_2027040953",
+  "league": "ECHL",
+  "team": "Florida Everblades",
+  "opponent": "South Carolina Stingrays",
+  "arena": "Hertz Arena",
+  "city": "Estero, Florida",
+  "date": "2027-04-09T23:30:00Z"
+},
+
+{
+  "id": "echl_2027040954",
+  "league": "ECHL",
+  "team": "Bloomington Bison",
+  "opponent": "Fort Wayne Komets",
+  "arena": "Grossinger Motors Arena",
+  "city": "Bloomington, Illinois",
+  "date": "2027-04-10T00:00:00Z"
+},
+
+{
+  "id": "echl_2027040955",
+  "league": "ECHL",
+  "team": "Allen Americans",
+  "opponent": "Wichita Thunder",
+  "arena": "Credit Union of Texas Event Center",
+  "city": "Allen, Texas",
+  "date": "2027-04-10T00:10:00Z"
+},
+
+{
+  "id": "echl_2027040956",
+  "league": "ECHL",
+  "team": "New Mexico Goatheads",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "Rio Rancho Events Center",
+  "city": "Rio Rancho, New Mexico",
+  "date": "2027-04-10T01:00:00Z"
+},
+
+{
+  "id": "echl_2027040957",
+  "league": "ECHL",
+  "team": "Rapid City Rush",
+  "opponent": "Tulsa Oilers",
+  "arena": "The Monument",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-04-10T01:05:00Z"
+},
+
+{
+  "id": "echl_2027040958",
+  "league": "ECHL",
+  "team": "Idaho Steelheads",
+  "opponent": "Kansas City Mavericks",
+  "arena": "Idaho Central Arena",
+  "city": "Boise, Idaho",
+  "date": "2027-04-10T01:10:00Z"
+},
+
+{
+  "id": "echl_2027041059",
+  "league": "ECHL",
+  "team": "Maine Mariners",
+  "opponent": "Adirondack Thunder",
+  "arena": "Cross Insurance Arena",
+  "city": "Portland, Maine",
+  "date": "2027-04-10T22:00:00Z"
+},
+
+{
+  "id": "echl_2027041060",
+  "league": "ECHL",
+  "team": "Worcester Railers",
+  "opponent": "Trois-Rivières Lions",
+  "arena": "DCU Center",
+  "city": "Worcester, Massachusetts",
+  "date": "2027-04-10T22:05:00Z"
+},
+
+{
+  "id": "echl_2027041061",
+  "league": "ECHL",
+  "team": "Greenville Swamp Rabbits",
+  "opponent": "Indy Fuel",
+  "arena": "Bon Secours Wellness Arena",
+  "city": "Greenville, South Carolina",
+  "date": "2027-04-10T22:05:00Z"
+},
+
+{
+  "id": "echl_2027041062",
+  "league": "ECHL",
+  "team": "Greensboro Gargoyles",
+  "opponent": "Trenton Ironhawks",
+  "arena": "First Horizon Coliseum",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-04-10T23:00:00Z"
+},
+
+{
+  "id": "echl_2027041063",
+  "league": "ECHL",
+  "team": "Florida Everblades",
+  "opponent": "South Carolina Stingrays",
+  "arena": "Hertz Arena",
+  "city": "Estero, Florida",
+  "date": "2027-04-10T23:00:00Z"
+},
+
+{
+  "id": "echl_2027041064",
+  "league": "ECHL",
+  "team": "Jacksonville Icemen",
+  "opponent": "Orlando Solar Bears",
+  "arena": "VyStar Veterans Memorial Arena",
+  "city": "Jacksonville, Florida",
+  "date": "2027-04-10T23:00:00Z"
+},
+
+{
+  "id": "echl_2027041065",
+  "league": "ECHL",
+  "team": "Savannah Ghost Pirates",
+  "opponent": "Atlanta Gladiators",
+  "arena": "Enmarket Arena",
+  "city": "Savannah, Georgia",
+  "date": "2027-04-10T23:00:00Z"
+},
+
+{
+  "id": "echl_2027041066",
+  "league": "ECHL",
+  "team": "Kalamazoo Wings",
+  "opponent": "Bloomington Bison",
+  "arena": "Wings Event Center",
+  "city": "Kalamazoo, Michigan",
+  "date": "2027-04-10T23:00:00Z"
+},
+
+{
+  "id": "echl_2027041067",
+  "league": "ECHL",
+  "team": "Wichita Thunder",
+  "opponent": "Allen Americans",
+  "arena": "INTRUST Bank Arena",
+  "city": "Wichita, Kansas",
+  "date": "2027-04-10T23:05:00Z"
+},
+
+{
+  "id": "echl_2027041068",
+  "league": "ECHL",
+  "team": "Wheeling Nailers",
+  "opponent": "Cincinnati Cyclones",
+  "arena": "WesBanco Arena",
+  "city": "Wheeling, West Virginia",
+  "date": "2027-04-10T23:10:00Z"
+},
+
+{
+  "id": "echl_2027041069",
+  "league": "ECHL",
+  "team": "Fort Wayne Komets",
+  "opponent": "Toledo Walleye",
+  "arena": "Memorial Coliseum",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-04-10T23:35:00Z"
+},
+
+{
+  "id": "echl_2027041070",
+  "league": "ECHL",
+  "team": "New Mexico Goatheads",
+  "opponent": "Tahoe Knight Monsters",
+  "arena": "Rio Rancho Events Center",
+  "city": "Rio Rancho, New Mexico",
+  "date": "2027-04-11T01:00:00Z"
+},
+
+{
+  "id": "echl_2027041071",
+  "league": "ECHL",
+  "team": "Rapid City Rush",
+  "opponent": "Tulsa Oilers",
+  "arena": "The Monument",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-04-11T01:05:00Z"
+},
+
+{
+  "id": "echl_2027041072",
+  "league": "ECHL",
+  "team": "Idaho Steelheads",
+  "opponent": "Kansas City Mavericks",
+  "arena": "Idaho Central Arena",
+  "city": "Boise, Idaho",
+  "date": "2027-04-11T01:10:00Z"
+},
+
+{
+  "id": "echl_2027041173",
+  "league": "ECHL",
+  "team": "Reading Royals",
+  "opponent": "Norfolk Admirals",
+  "arena": "Santander Arena",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "echl_2027041174",
+  "league": "ECHL",
+  "team": "Adirondack Thunder",
+  "opponent": "Maine Mariners",
+  "arena": "Harding Mazzotti Arena",
+  "city": "Glens Falls, New York",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "echl_2027041175",
+  "league": "ECHL",
+  "team": "Jacksonville Icemen",
+  "opponent": "Orlando Solar Bears",
+  "arena": "VyStar Veterans Memorial Arena",
+  "city": "Jacksonville, Florida",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "echl_2027041176",
+  "league": "ECHL",
+  "team": "Savannah Ghost Pirates",
+  "opponent": "Atlanta Gladiators",
+  "arena": "Enmarket Arena",
+  "city": "Savannah, Georgia",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "echl_2027041177",
+  "league": "ECHL",
+  "team": "Kalamazoo Wings",
+  "opponent": "Bloomington Bison",
+  "arena": "Wings Event Center",
+  "city": "Kalamazoo, Michigan",
+  "date": "2027-04-11T19:00:00Z"
+},
+
+{
+  "id": "echl_2027041178",
+  "league": "ECHL",
+  "team": "Worcester Railers",
+  "opponent": "Trois-Rivières Lions",
+  "arena": "DCU Center",
+  "city": "Worcester, Massachusetts",
+  "date": "2027-04-11T19:05:00Z"
+},
+
+{
+  "id": "echl_2027041179",
+  "league": "ECHL",
+  "team": "Greenville Swamp Rabbits",
+  "opponent": "Indy Fuel",
+  "arena": "Bon Secours Wellness Arena",
+  "city": "Greenville, South Carolina",
+  "date": "2027-04-11T19:05:00Z"
+},
+
+{
+  "id": "echl_2027041180",
+  "league": "ECHL",
+  "team": "Wichita Thunder",
+  "opponent": "Allen Americans",
+  "arena": "INTRUST Bank Arena",
+  "city": "Wichita, Kansas",
+  "date": "2027-04-11T20:05:00Z"
+},
+
+{
+  "id": "echl_2027041181",
+  "league": "ECHL",
+  "team": "Fort Wayne Komets",
+  "opponent": "Cincinnati Cyclones",
+  "arena": "Memorial Coliseum",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-04-11T21:05:00Z"
+},
+
+{
+  "id": "echl_2027041182",
+  "league": "ECHL",
+  "team": "Toledo Walleye",
+  "opponent": "Wheeling Nailers",
+  "arena": "Huntington Center",
+  "city": "Toledo, Ohio",
+  "date": "2027-04-11T21:15:00Z"
 }  
 ]  
   
