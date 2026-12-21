@@ -937,6 +937,765 @@
   "arena": "Curt Frenzel Stadium",
   "city": "Augsburg, Germany",
   "date": "2027-01-31T18:00:00Z"
-}
+},
+
+  {
+  "id": "del_20270201001",
+  "league": "DEL",
+  "team": "Kölner Haie",
+  "opponent": "Eisbären Berlin",
+  "arena": "Lanxess Arena",
+  "city": "Cologne, Germany",
+  "date": "2027-02-01T18:30:00Z"
+},
+
+{
+  "id": "del_20270202002",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "ERC Ingolstadt",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-02-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270202003",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "Augsburger Panther",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-02-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270202004",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Schwenninger Wild Wings",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-02-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270202005",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "EHC Red Bull München",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-02-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270202006",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "Nürnberg Ice Tigers",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-02-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270203007",
+  "league": "DEL",
+  "team": "Eisbären Berlin",
+  "opponent": "Grizzlys Wolfsburg",
+  "arena": "Uber Arena",
+  "city": "Berlin, Germany",
+  "date": "2027-02-03T18:30:00Z"
+},
+
+{
+  "id": "del_20270203008",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "Kölner Haie",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-02-03T18:30:00Z"
+},
+
+{
+  "id": "del_20270204009",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "Nürnberg Ice Tigers",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-02-04T18:30:00Z"
+},
+
+{
+  "id": "del_20270205010",
+  "league": "DEL",
+  "team": "Schwenninger Wild Wings",
+  "opponent": "Augsburger Panther",
+  "arena": "Helios Arena",
+  "city": "Villingen-Schwenningen, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270205011",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Straubing Tigers",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270205012",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "Kölner Haie",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270205013",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Adler Mannheim",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270205014",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "Iserlohn Roosters",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270205015",
+  "league": "DEL",
+  "team": "ERC Ingolstadt",
+  "opponent": "Eisbären Berlin",
+  "arena": "Saturn Arena",
+  "city": "Ingolstadt, Germany",
+  "date": "2027-02-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270207016",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "ERC Ingolstadt",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270207017",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "Adler Mannheim",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270207018",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Löwen Frankfurt",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270207019",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "Eisbären Berlin",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "del_20270207020",
+  "league": "DEL",
+  "team": "Augsburger Panther",
+  "opponent": "Kölner Haie",
+  "arena": "Curt Frenzel Stadium",
+  "city": "Augsburg, Germany",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "del_20270207021",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "Schwenninger Wild Wings",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "del_20270207022",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "EHC Red Bull München",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-02-07T18:00:00Z"
+},
+
+{
+  "id": "del_20270217023",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "Fischtown Pinguins",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217024",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "Eisbären Berlin",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217025",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "Augsburger Panther",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217026",
+  "league": "DEL",
+  "team": "ERC Ingolstadt",
+  "opponent": "Schwenninger Wild Wings",
+  "arena": "Saturn Arena",
+  "city": "Ingolstadt, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217027",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "Kölner Haie",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217028",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Krefeld Pinguine",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270217029",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "Grizzlys Wolfsburg",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "del_20270219030",
+  "league": "DEL",
+  "team": "Kölner Haie",
+  "opponent": "Iserlohn Roosters",
+  "arena": "Lanxess Arena",
+  "city": "Cologne, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270219031",
+  "league": "DEL",
+  "team": "Eisbären Berlin",
+  "opponent": "Fischtown Pinguins",
+  "arena": "Uber Arena",
+  "city": "Berlin, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270219032",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "Nürnberg Ice Tigers",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270219033",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Straubing Tigers",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270219034",
+  "league": "DEL",
+  "team": "Augsburger Panther",
+  "opponent": "Adler Mannheim",
+  "arena": "Curt Frenzel Stadium",
+  "city": "Augsburg, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270219035",
+  "league": "DEL",
+  "team": "Schwenninger Wild Wings",
+  "opponent": "EHC Red Bull München",
+  "arena": "Helios Arena",
+  "city": "Villingen-Schwenningen, Germany",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "del_20270221036",
+  "league": "DEL",
+  "team": "Kölner Haie",
+  "opponent": "Krefeld Pinguine",
+  "arena": "Lanxess Arena",
+  "city": "Cologne, Germany",
+  "date": "2027-02-21T13:00:00Z"
+},
+
+{
+  "id": "del_20270221037",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "Löwen Frankfurt",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-02-21T13:00:00Z"
+},
+
+{
+  "id": "del_20270221038",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "Straubing Tigers",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-02-21T13:00:00Z"
+},
+
+{
+  "id": "del_20270221039",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "Schwenninger Wild Wings",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "del_20270221040",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Augsburger Panther",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "del_20270221041",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "Eisbären Berlin",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-02-21T18:00:00Z"
+},
+
+{
+  "id": "del_20270224042",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "ERC Ingolstadt",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-02-24T18:30:00Z"
+},
+
+{
+  "id": "del_20270225043",
+  "league": "DEL",
+  "team": "Schwenninger Wild Wings",
+  "opponent": "Grizzlys Wolfsburg",
+  "arena": "Helios Arena",
+  "city": "Villingen-Schwenningen, Germany",
+  "date": "2027-02-25T18:30:00Z"
+},
+
+{
+  "id": "del_20270226044",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "Kölner Haie",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270226045",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "Iserlohn Roosters",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270226046",
+  "league": "DEL",
+  "team": "Augsburger Panther",
+  "opponent": "Eisbären Berlin",
+  "arena": "Curt Frenzel Stadium",
+  "city": "Augsburg, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270226047",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "Krefeld Pinguine",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270226048",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "Löwen Frankfurt",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270226049",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "ERC Ingolstadt",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-02-26T18:30:00Z"
+},
+
+{
+  "id": "del_20270228050",
+  "league": "DEL",
+  "team": "ERC Ingolstadt",
+  "opponent": "Adler Mannheim",
+  "arena": "Saturn Arena",
+  "city": "Ingolstadt, Germany",
+  "date": "2027-02-28T13:00:00Z"
+},
+
+{
+  "id": "del_20270228051",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Fischtown Pinguins",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-02-28T13:00:00Z"
+},
+
+{
+  "id": "del_20270228052",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Augsburger Panther",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "del_20270228053",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "Eisbären Berlin",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "del_20270228054",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "Nürnberg Ice Tigers",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "del_20270228055",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "EHC Red Bull München",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-02-28T18:00:00Z"
+},
+{
+  "id": "del_20270302001",
+  "league": "DEL",
+  "team": "Eisbären Berlin",
+  "opponent": "Löwen Frankfurt",
+  "arena": "Uber Arena",
+  "city": "Berlin, Germany",
+  "date": "2027-03-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270302002",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "ERC Ingolstadt",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-03-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270302003",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "Kölner Haie",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-03-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270302004",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Adler Mannheim",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-03-02T18:30:00Z"
+},
+
+{
+  "id": "del_20270303005",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "Straubing Tigers",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-03-03T18:30:00Z"
+},
+
+{
+  "id": "del_20270303006",
+  "league": "DEL",
+  "team": "Augsburger Panther",
+  "opponent": "Iserlohn Roosters",
+  "arena": "Curt Frenzel Stadium",
+  "city": "Augsburg, Germany",
+  "date": "2027-03-03T18:30:00Z"
+},
+
+{
+  "id": "del_20270303007",
+  "league": "DEL",
+  "team": "Schwenninger Wild Wings",
+  "opponent": "Fischtown Pinguins",
+  "arena": "Helios Arena",
+  "city": "Villingen-Schwenningen, Germany",
+  "date": "2027-03-03T18:30:00Z"
+},
+
+{
+  "id": "del_20270305008",
+  "league": "DEL",
+  "team": "Schwenninger Wild Wings",
+  "opponent": "Straubing Tigers",
+  "arena": "Helios Arena",
+  "city": "Villingen-Schwenningen, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305009",
+  "league": "DEL",
+  "team": "Iserlohn Roosters",
+  "opponent": "Grizzlys Wolfsburg",
+  "arena": "Eissporthalle Iserlohn",
+  "city": "Iserlohn, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305010",
+  "league": "DEL",
+  "team": "Fischtown Pinguins",
+  "opponent": "Augsburger Panther",
+  "arena": "Eisarena Bremerhaven",
+  "city": "Bremerhaven, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305011",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "EHC Red Bull München",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305012",
+  "league": "DEL",
+  "team": "Löwen Frankfurt",
+  "opponent": "Nürnberg Ice Tigers",
+  "arena": "Eissporthalle Frankfurt",
+  "city": "Frankfurt, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305013",
+  "league": "DEL",
+  "team": "Krefeld Pinguine",
+  "opponent": "Eisbären Berlin",
+  "arena": "Yayla Arena",
+  "city": "Krefeld, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270305014",
+  "league": "DEL",
+  "team": "Kölner Haie",
+  "opponent": "ERC Ingolstadt",
+  "arena": "Lanxess Arena",
+  "city": "Cologne, Germany",
+  "date": "2027-03-05T18:30:00Z"
+},
+
+{
+  "id": "del_20270307015",
+  "league": "DEL",
+  "team": "Kölner Haie",
+  "opponent": "Löwen Frankfurt",
+  "arena": "Lanxess Arena",
+  "city": "Cologne, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307016",
+  "league": "DEL",
+  "team": "Nürnberg Ice Tigers",
+  "opponent": "Iserlohn Roosters",
+  "arena": "PSD Bank Nürnberg Arena",
+  "city": "Nuremberg, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307017",
+  "league": "DEL",
+  "team": "Adler Mannheim",
+  "opponent": "Schwenninger Wild Wings",
+  "arena": "SAP Arena",
+  "city": "Mannheim, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307018",
+  "league": "DEL",
+  "team": "ERC Ingolstadt",
+  "opponent": "Fischtown Pinguins",
+  "arena": "Saturn Arena",
+  "city": "Ingolstadt, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307019",
+  "league": "DEL",
+  "team": "EHC Red Bull München",
+  "opponent": "Eisbären Berlin",
+  "arena": "SAP Garden",
+  "city": "Munich, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307020",
+  "league": "DEL",
+  "team": "Grizzlys Wolfsburg",
+  "opponent": "Krefeld Pinguine",
+  "arena": "Eis Arena Wolfsburg",
+  "city": "Wolfsburg, Germany",
+  "date": "2027-03-07T13:00:00Z"
+},
+
+{
+  "id": "del_20270307021",
+  "league": "DEL",
+  "team": "Straubing Tigers",
+  "opponent": "Augsburger Panther",
+  "arena": "Eisstadion am Pulverturm",
+  "city": "Straubing, Germany",
+  "date": "2027-03-07T13:00:00Z"
+}  
   
 ]
