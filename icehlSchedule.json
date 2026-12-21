@@ -1088,6 +1088,445 @@
   "arena": "Eisarena Salzburg",
   "city": "Salzburg, Austria",
   "date": "2027-01-31T16:30:00Z"
+},
+  {
+  "id": "icehl_2027020301",
+  "league": "ICEHL",
+  "team": "EC KAC",
+  "opponent": "Ferencvárosi TC",
+  "arena": "Stadthalle Klagenfurt",
+  "city": "Klagenfurt, Austria",
+  "date": "2027-02-03T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020302",
+  "league": "ICEHL",
+  "team": "EC Red Bull Salzburg",
+  "opponent": "Vienna Capitals",
+  "arena": "Eisarena Salzburg",
+  "city": "Salzburg, Austria",
+  "date": "2027-02-03T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020303",
+  "league": "ICEHL",
+  "team": "HK Olimpija Ljubljana",
+  "opponent": "Graz99ers",
+  "arena": "Tivoli Hall",
+  "city": "Ljubljana, Slovenia",
+  "date": "2027-02-03T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020304",
+  "league": "ICEHL",
+  "team": "Pioneers Vorarlberg",
+  "opponent": "Steinbach Black Wings Linz",
+  "arena": "Vorarlberghalle",
+  "city": "Feldkirch, Austria",
+  "date": "2027-02-03T18:30:00Z"
+},
+
+{
+  "id": "icehl_2027020305",
+  "league": "ICEHL",
+  "team": "HC Bozen–Bolzano",
+  "opponent": "EC iDM Wärmepumpen VSV",
+  "arena": "Sparkasse Arena",
+  "city": "Bolzano, Italy",
+  "date": "2027-02-03T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027020306",
+  "league": "ICEHL",
+  "team": "HC Pustertal Wölfe",
+  "opponent": "Fehérvár AV19",
+  "arena": "Intercable Arena",
+  "city": "Bruneck, Italy",
+  "date": "2027-02-03T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027020307",
+  "league": "ICEHL",
+  "team": "Milano Hockey Club",
+  "opponent": "HC TIWAG Innsbruck",
+  "arena": "Fiera Ice Arena",
+  "city": "Rho, Italy",
+  "date": "2027-02-03T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027020508",
+  "league": "ICEHL",
+  "team": "EC Red Bull Salzburg",
+  "opponent": "EC iDM Wärmepumpen VSV",
+  "arena": "Eisarena Salzburg",
+  "city": "Salzburg, Austria",
+  "date": "2027-02-05T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020509",
+  "league": "ICEHL",
+  "team": "HC TIWAG Innsbruck",
+  "opponent": "HC Bozen–Bolzano",
+  "arena": "TIWAG Arena",
+  "city": "Innsbruck, Austria",
+  "date": "2027-02-05T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020510",
+  "league": "ICEHL",
+  "team": "Steinbach Black Wings Linz",
+  "opponent": "EC KAC",
+  "arena": "Linz AG Eisarena",
+  "city": "Linz, Austria",
+  "date": "2027-02-05T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020511",
+  "league": "ICEHL",
+  "team": "HC Pustertal Wölfe",
+  "opponent": "Ferencvárosi TC",
+  "arena": "Intercable Arena",
+  "city": "Bruneck, Italy",
+  "date": "2027-02-05T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027020612",
+  "league": "ICEHL",
+  "team": "Fehérvár AV19",
+  "opponent": "HK Olimpija Ljubljana",
+  "arena": "Alba Aréna",
+  "city": "Székesfehérvár,Hungary",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "icehl_2027020613",
+  "league": "ICEHL",
+  "team": "Graz99ers",
+  "opponent": "Pioneers Vorarlberg",
+  "arena": "Eisstadion Liebenau",
+  "city": " Graz, Austria",
+  "date": "2027-02-06T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027020614",
+  "league": "ICEHL",
+  "team": "Vienna Capitals",
+  "opponent": "Milano Hockey Club",
+  "arena": "Erste Bank Arena",
+  "city": "Vienna, Austria",
+  "date": "2027-02-06T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027020715",
+  "league": "ICEHL",
+  "team": "Ferencvárosi TC",
+  "opponent": "HK Olimpija Ljubljana",
+  "arena": "Tüskecsarnok",
+  "city": "Budapest, Hungary",
+  "date": "2027-02-07T14:30:00Z"
+},
+
+{
+  "id": "icehl_2027020716",
+  "league": "ICEHL",
+  "team": "Fehérvár AV19",
+  "opponent": "Milano Hockey Club",
+  "arena": "Alba Aréna",
+  "city": "Székesfehérvár,Hungary",
+  "date": "2027-02-07T16:00:00Z"
+},
+
+{
+  "id": "icehl_2027020717",
+  "league": "ICEHL",
+  "team": "EC KAC",
+  "opponent": "EC Red Bull Salzburg",
+  "arena": "Stadthalle Klagenfurt",
+  "city": "Klagenfurt, Austria",
+  "date": "2027-02-07T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027020718",
+  "league": "ICEHL",
+  "team": "EC iDM Wärmepumpen VSV",
+  "opponent": "HC Pustertal Wölfe",
+  "arena": "Stadthalle Villach",
+  "city": "Villach, Austria",
+  "date": "2027-02-07T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027020719",
+  "league": "ICEHL",
+  "team": "HC TIWAG Innsbruck",
+  "opponent": "Graz99ers",
+  "arena": "TIWAG Arena",
+  "city": "Innsbruck, Austria",
+  "date": "2027-02-07T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027020720",
+  "league": "ICEHL",
+  "team": "Vienna Capitals",
+  "opponent": "Pioneers Vorarlberg",
+  "arena": "Erste Bank Arena",
+  "city": "Vienna, Austria",
+  "date": "2027-02-07T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027020721",
+  "league": "ICEHL",
+  "team": "HC Bozen–Bolzano",
+  "opponent": "Steinbach Black Wings Linz",
+  "arena": "Sparkasse Arena",
+  "city": "Bolzano, Italy",
+  "date": "2027-02-07T17:00:00Z"
+},
+
+{
+  "id": "icehl_2027021722",
+  "league": "ICEHL",
+  "team": "Vienna Capitals",
+  "opponent": "EC iDM Wärmepumpen VSV",
+  "arena": "Erste Bank Arena",
+  "city": "Vienna, Austria",
+  "date": "2027-02-17T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027021723",
+  "league": "ICEHL",
+  "team": "Pioneers Vorarlberg",
+  "opponent": "Ferencvárosi TC",
+  "arena": "Vorarlberghalle",
+  "city": "Feldkirch, Austria",
+  "date": "2027-02-17T18:30:00Z"
+},
+
+{
+  "id": "icehl_2027021924",
+  "league": "ICEHL",
+  "team": "Graz99ers",
+  "opponent": "Fehérvár AV19",
+  "arena": "Eisstadion Liebenau",
+  "city": " Graz, Austria",
+  "date": "2027-02-19T17:30:00Z"
+},
+
+{
+  "id": "icehl_2027021925",
+  "league": "ICEHL",
+  "team": "EC KAC",
+  "opponent": "HC TIWAG Innsbruck",
+  "arena": "Stadthalle Klagenfurt",
+  "city": "Klagenfurt, Austria",
+  "date": "2027-02-19T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027021926",
+  "league": "ICEHL",
+  "team": "HK Olimpija Ljubljana",
+  "opponent": "HC Pustertal Wölfe",
+  "arena": "Tivoli Hall",
+  "city": "Ljubljana, Slovenia",
+  "date": "2027-02-19T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027021927",
+  "league": "ICEHL",
+  "team": "Steinbach Black Wings Linz",
+  "opponent": "Ferencvárosi TC",
+  "arena": "Linz AG Eisarena",
+  "city": "Linz, Austria",
+  "date": "2027-02-19T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027021928",
+  "league": "ICEHL",
+  "team": "Pioneers Vorarlberg",
+  "opponent": "EC Red Bull Salzburg",
+  "arena": "Vorarlberghalle",
+  "city": "Feldkirch, Austria",
+  "date": "2027-02-19T18:30:00Z"
+},
+
+{
+  "id": "icehl_2027021929",
+  "league": "ICEHL",
+  "team": "HC Bozen–Bolzano",
+  "opponent": "Vienna Capitals",
+  "arena": "Sparkasse Arena",
+  "city": "Bolzano, Italy",
+  "date": "2027-02-19T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027021930",
+  "league": "ICEHL",
+  "team": "Milano Hockey Club",
+  "opponent": "EC iDM Wärmepumpen VSV",
+  "arena": "Fiera Ice Arena",
+  "city": "Rho, Italy",
+  "date": "2027-02-19T18:45:00Z"
+},
+
+{
+  "id": "icehl_2027022031",
+  "league": "ICEHL",
+  "team": "HK Olimpija Ljubljana",
+  "opponent": "HC TIWAG Innsbruck",
+  "arena": "Tivoli Hall",
+  "city": "Ljubljana, Slovenia",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "icehl_2027022132",
+  "league": "ICEHL",
+  "team": "EC Red Bull Salzburg",
+  "opponent": "HC Bozen–Bolzano",
+  "arena": "Eisarena Salzburg",
+  "city": "Salzburg, Austria",
+  "date": "2027-02-21T14:00:00Z"
+},
+
+{
+  "id": "icehl_2027022133",
+  "league": "ICEHL",
+  "team": "Ferencvárosi TC",
+  "opponent": "Pioneers Vorarlberg",
+  "arena": "Tüskecsarnok",
+  "city": "Budapest, Hungary",
+  "date": "2027-02-21T14:30:00Z"
+},
+
+{
+  "id": "icehl_2027022134",
+  "league": "ICEHL",
+  "team": "Fehérvár AV19",
+  "opponent": "Steinbach Black Wings Linz",
+  "arena": "Alba Aréna",
+  "city": "Székesfehérvár,Hungary",
+  "date": "2027-02-21T16:00:00Z"
+},
+
+{
+  "id": "icehl_2027022135",
+  "league": "ICEHL",
+  "team": "Milano Hockey Club",
+  "opponent": "EC KAC",
+  "arena": "Fiera Ice Arena",
+  "city": "Rho, Italy",
+  "date": "2027-02-21T16:00:00Z"
+},
+
+{
+  "id": "icehl_2027022136",
+  "league": "ICEHL",
+  "team": "EC iDM Wärmepumpen VSV",
+  "opponent": "Graz99ers",
+  "arena": "Stadthalle Villach",
+  "city": "Villach, Austria",
+  "date": "2027-02-21T16:30:00Z"
+},
+
+{
+  "id": "icehl_2027022137",
+  "league": "ICEHL",
+  "team": "HC Pustertal Wölfe",
+  "opponent": "Vienna Capitals",
+  "arena": "Intercable Arena",
+  "city": "Bruneck, Italy",
+  "date": "2027-02-21T17:00:00Z"
+},
+
+{
+  "id": "icehl_2027022438",
+  "league": "ICEHL",
+  "team": "EC Red Bull Salzburg",
+  "opponent": "HC Pustertal Wölfe",
+  "arena": "Eisarena Salzburg",
+  "city": "Salzburg, Austria",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022439",
+  "league": "ICEHL",
+  "team": "EC iDM Wärmepumpen VSV",
+  "opponent": "HK Olimpija Ljubljana",
+  "arena": "Stadthalle Villach",
+  "city": "Villach, Austria",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022440",
+  "league": "ICEHL",
+  "team": "Graz99ers",
+  "opponent": "Ferencvárosi TC",
+  "arena": "Eisstadion Liebenau",
+  "city": " Graz, Austria",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022441",
+  "league": "ICEHL",
+  "team": "HC Bozen–Bolzano",
+  "opponent": "Fehérvár AV19",
+  "arena": "Sparkasse Arena",
+  "city": "Bolzano, Italy",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022442",
+  "league": "ICEHL",
+  "team": "HC TIWAG Innsbruck",
+  "opponent": "Milano Hockey Club",
+  "arena": "TIWAG Arena",
+  "city": "Innsbruck, Austria",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022443",
+  "league": "ICEHL",
+  "team": "Pioneers Vorarlberg",
+  "opponent": "EC KAC",
+  "arena": "Vorarlberghalle",
+  "city": "Feldkirch, Austria",
+  "date": "2027-02-24T18:15:00Z"
+},
+
+{
+  "id": "icehl_2027022444",
+  "league": "ICEHL",
+  "team": "Steinbach Black Wings Linz",
+  "opponent": "Vienna Capitals",
+  "arena": "Linz AG Eisarena",
+  "city": "Linz, Austria",
+  "date": "2027-02-24T18:15:00Z"
 }
   
 ]
