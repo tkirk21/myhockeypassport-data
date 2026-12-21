@@ -658,6 +658,255 @@
   "arena": "CC Amfi",
   "city": "Hamar, Norway",
   "date": "2027-01-30T17:30:00Z"
+},
+  {
+  "id": "ehl_2027020401",
+  "league": "EHL",
+  "team": "Nidaros",
+  "opponent": "Lillehammer",
+  "arena": "Leangen Ishall",
+  "city": "Trondheim, Norway",
+  "date": "2027-02-04T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027020402",
+  "league": "EHL",
+  "team": "Ringerike Panthers",
+  "opponent": "Storhamar",
+  "arena": "Schjongshallen",
+  "city": "Hønefoss, Norway",
+  "date": "2027-02-04T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027020403",
+  "league": "EHL",
+  "team": "Vålerenga",
+  "opponent": "Stjernen",
+  "arena": "Nye Jordal Amfi",
+  "city": "Oslo, Norway",
+  "date": "2027-02-04T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027020404",
+  "league": "EHL",
+  "team": "Stavanger Oilers",
+  "opponent": "Frisk Asker",
+  "arena": "DNB Arena",
+  "city": "Stavanger. Norway",
+  "date": "2027-02-04T18:00:00Z"
+},
+
+{
+  "id": "ehl_2027020605",
+  "league": "EHL",
+  "team": "Lillehammer",
+  "opponent": "Vålerenga",
+  "arena": "Eidsiva Arena",
+  "city": "Lillehammer, Norway",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027020606",
+  "league": "EHL",
+  "team": "Stjernen",
+  "opponent": "Narvik",
+  "arena": "Stjernehallen",
+  "city": "Fredrikstad, Norway",
+  "date": "2027-02-06T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027020607",
+  "league": "EHL",
+  "team": "Storhamar",
+  "opponent": "Stavanger Oilers",
+  "arena": "CC Amfi",
+  "city": "Hamar, Norway",
+  "date": "2027-02-06T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027020708",
+  "league": "EHL",
+  "team": "Frisk Asker",
+  "opponent": "Ringerike Panthers",
+  "arena": "Varner Arena",
+  "city": "Asker,Norway",
+  "date": "2027-02-07T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027021809",
+  "league": "EHL",
+  "team": "Ringerike Panthers",
+  "opponent": "Nidaros",
+  "arena": "Schjongshallen",
+  "city": "Hønefoss, Norway",
+  "date": "2027-02-18T17:00:00Z"
+},
+
+{
+  "id": "ehl_2027021810",
+  "league": "EHL",
+  "team": "Stavanger Oilers",
+  "opponent": "Narvik",
+  "arena": "DNB Arena",
+  "city": "Stavanger. Norway",
+  "date": "2027-02-18T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027021811",
+  "league": "EHL",
+  "team": "Storhamar",
+  "opponent": "Lillehammer",
+  "arena": "CC Amfi",
+  "city": "Hamar, Norway",
+  "date": "2027-02-18T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027021812",
+  "league": "EHL",
+  "team": "Frisk Asker",
+  "opponent": "Stjernen",
+  "arena": "Varner Arena",
+  "city": "Asker,Norway",
+  "date": "2027-02-18T18:00:00Z"
+},
+
+{
+  "id": "ehl_2027022013",
+  "league": "EHL",
+  "team": "Nidaros",
+  "opponent": "Narvik",
+  "arena": "Leangen Ishall",
+  "city": "Trondheim, Norway",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022014",
+  "league": "EHL",
+  "team": "Ringerike Panthers",
+  "opponent": "Stavanger Oilers",
+  "arena": "Schjongshallen",
+  "city": "Hønefoss, Norway",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022015",
+  "league": "EHL",
+  "team": "Stjernen",
+  "opponent": "Storhamar",
+  "arena": "Stjernehallen",
+  "city": "Fredrikstad, Norway",
+  "date": "2027-02-20T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022016",
+  "league": "EHL",
+  "team": "Vålerenga",
+  "opponent": "Frisk Asker",
+  "arena": "Nye Jordal Amfi",
+  "city": "Oslo, Norway",
+  "date": "2027-02-20T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027022117",
+  "league": "EHL",
+  "team": "Nidaros",
+  "opponent": "Narvik",
+  "arena": "Leangen Ishall",
+  "city": "Trondheim, Norway",
+  "date": "2027-02-21T16:00:00Z"
+},
+
+{
+  "id": "ehl_2027022518",
+  "league": "EHL",
+  "team": "Narvik",
+  "opponent": "Frisk Asker",
+  "arena": "Nordkraft Arena",
+  "city": "Narvik, Norway",
+  "date": "2027-02-25T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027022519",
+  "league": "EHL",
+  "team": "Stjernen",
+  "opponent": "Lillehammer",
+  "arena": "Stjernehallen",
+  "city": "Fredrikstad, Norway",
+  "date": "2027-02-25T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027022520",
+  "league": "EHL",
+  "team": "Storhamar",
+  "opponent": "Nidaros",
+  "arena": "CC Amfi",
+  "city": "Hamar, Norway",
+  "date": "2027-02-25T17:30:00Z"
+},
+
+{
+  "id": "ehl_2027022521",
+  "league": "EHL",
+  "team": "Stavanger Oilers",
+  "opponent": "Vålerenga",
+  "arena": "DNB Arena",
+  "city": "Stavanger. Norway",
+  "date": "2027-02-25T18:00:00Z"
+},
+
+{
+  "id": "ehl_2027022722",
+  "league": "EHL",
+  "team": "Lillehammer",
+  "opponent": "Ringerike Panthers",
+  "arena": "Eidsiva Arena",
+  "city": "Lillehammer, Norway",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022723",
+  "league": "EHL",
+  "team": "Nidaros",
+  "opponent": "Stjernen",
+  "arena": "Leangen Ishall",
+  "city": "Trondheim, Norway",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022724",
+  "league": "EHL",
+  "team": "Vålerenga",
+  "opponent": "Narvik",
+  "arena": "Nye Jordal Amfi",
+  "city": "Oslo, Norway",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "ehl_2027022725",
+  "league": "EHL",
+  "team": "Storhamar",
+  "opponent": "Frisk Asker",
+  "arena": "CC Amfi",
+  "city": "Hamar, Norway",
+  "date": "2027-02-27T17:30:00Z"
 }
   
 ]
