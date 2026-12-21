@@ -1726,6 +1726,605 @@
   "arena": "Tegera Arena",
   "city": "Leksand, Sweden",
   "date": "2027-01-29T19:30:00Z"
+},
+{
+  "id": "HockeyAllsvenskan_2027020301",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "Mora IK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020302",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "IK Oskarshamn",
+  "opponent": "Almtuna IS",
+  "arena": "Be-Ge Hockey Center",
+  "city": "Oskarshamn, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020303",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Kalmar HC",
+  "opponent": "BIK Karlskoga",
+  "arena": "Hatstore Arena",
+  "city": "Kalmar, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020304",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Modo Hockey",
+  "opponent": "Nybro Vikings",
+  "arena": "Hägglunds Arena",
+  "city": "Örnsköldsvik, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020305",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Visby Roma HK",
+  "opponent": "Vimmerby HC",
+  "arena": "Visby ishall",
+  "city": "Visby, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020306",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Västerås IK",
+  "opponent": "Leksands IF",
+  "arena": "ABB Arena Nord",
+  "city": "Västerås, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020307",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Östersunds IK",
+  "opponent": "Södertälje SK",
+  "arena": "Östersund Arena",
+  "city": "Östersund, Sweden",
+  "date": "2027-02-03T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020508",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Almtuna IS",
+  "opponent": "Östersunds IK",
+  "arena": "Upplands Bilforum Arena",
+  "city": "Uppsala, Sweden",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020509",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Vimmerby HC",
+  "opponent": "Kalmar HC",
+  "arena": "VBO Arena",
+  "city": "Vimmerby, Sweden",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020510",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "IK Oskarshamn",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020511",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "BIK Karlskoga",
+  "opponent": "Västerås IK",
+  "arena": "Nobelhallen",
+  "city": "Karlskoga, Sweden",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020512",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Leksands IF",
+  "opponent": "Visby Roma HK",
+  "arena": "Tegera Arena",
+  "city": "Leksand, Sweden",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020513",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Nybro Vikings",
+  "opponent": "Mora IK",
+  "arena": "Liljas Arena",
+  "city": "Nybro, Sweden",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020514",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Södertälje SK",
+  "opponent": "Modo Hockey",
+  "arena": "Scaniarinken",
+  "city": "Södertälje, Sweden",
+  "date": "2027-02-05T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020615",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Västerås IK",
+  "opponent": "Modo Hockey",
+  "arena": "ABB Arena Nord",
+  "city": "Västerås, Sweden",
+  "date": "2027-02-06T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020716",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Mora IK",
+  "opponent": "Vimmerby HC",
+  "arena": "Smidjegrav Arena",
+  "city": "Mora, Sweden",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020717",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Östersunds IK",
+  "opponent": "AIK",
+  "arena": "Östersund Arena",
+  "city": "Östersund, Sweden",
+  "date": "2027-02-07T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020718",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "BIK Karlskoga",
+  "opponent": "Nybro Vikings",
+  "arena": "Nobelhallen",
+  "city": "Karlskoga, Sweden",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027020719",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Visby Roma HK",
+  "opponent": "Almtuna IS",
+  "arena": "Visby ishall",
+  "city": "Visby, Sweden",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021320",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Modo Hockey",
+  "opponent": "Leksands IF",
+  "arena": "Hägglunds Arena",
+  "city": "Örnsköldsvik, Sweden",
+  "date": "2027-02-13T14:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021321",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "IK Oskarshamn",
+  "opponent": "Södertälje SK",
+  "arena": "Be-Ge Hockey Center",
+  "city": "Oskarshamn, Sweden",
+  "date": "2027-02-13T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021722",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "Almtuna IS",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021723",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Leksands IF",
+  "opponent": "Östersunds IK",
+  "arena": "Tegera Arena",
+  "city": "Leksand, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021724",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Modo Hockey",
+  "opponent": "Vimmerby HC",
+  "arena": "Hägglunds Arena",
+  "city": "Örnsköldsvik, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021725",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Mora IK",
+  "opponent": "Kalmar HC",
+  "arena": "Smidjegrav Arena",
+  "city": "Mora, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021726",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Nybro Vikings",
+  "opponent": "IK Oskarshamn",
+  "arena": "Liljas Arena",
+  "city": "Nybro, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021727",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Södertälje SK",
+  "opponent": "Västerås IK",
+  "arena": "Scaniarinken",
+  "city": "Södertälje, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021728",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Visby Roma HK",
+  "opponent": "BIK Karlskoga",
+  "arena": "Visby ishall",
+  "city": "Visby, Sweden",
+  "date": "2027-02-17T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021929",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "Vimmerby HC",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021930",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Almtuna IS",
+  "opponent": "Södertälje SK",
+  "arena": "Upplands Bilforum Arena",
+  "city": "Uppsala, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021931",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "BIK Karlskoga",
+  "opponent": "Mora IK",
+  "arena": "Nobelhallen",
+  "city": "Karlskoga, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021932",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "IK Oskarshamn",
+  "opponent": "Leksands IF",
+  "arena": "Be-Ge Hockey Center",
+  "city": "Oskarshamn, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021933",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Kalmar HC",
+  "opponent": "Nybro Vikings",
+  "arena": "Hatstore Arena",
+  "city": "Kalmar, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021934",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Västerås IK",
+  "opponent": "Visby Roma HK",
+  "arena": "ABB Arena Nord",
+  "city": "Västerås, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027021935",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Östersunds IK",
+  "opponent": "Modo Hockey",
+  "arena": "Östersund Arena",
+  "city": "Östersund, Sweden",
+  "date": "2027-02-19T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022036",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Södertälje SK",
+  "opponent": "Vimmerby HC",
+  "arena": "Scaniarinken",
+  "city": "Södertälje, Sweden",
+  "date": "2027-02-20T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022137",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Modo Hockey",
+  "opponent": "Almtuna IS",
+  "arena": "Hägglunds Arena",
+  "city": "Örnsköldsvik, Sweden",
+  "date": "2027-02-21T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022138",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Nybro Vikings",
+  "opponent": "Östersunds IK",
+  "arena": "Liljas Arena",
+  "city": "Nybro, Sweden",
+  "date": "2027-02-21T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022139",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Kalmar HC",
+  "opponent": "Västerås IK",
+  "arena": "Hatstore Arena",
+  "city": "Kalmar, Sweden",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022140",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Visby Roma HK",
+  "opponent": "AIK",
+  "arena": "Visby ishall",
+  "city": "Visby, Sweden",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022241",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Mora IK",
+  "opponent": "IK Oskarshamn",
+  "arena": "Smidjegrav Arena",
+  "city": "Mora, Sweden",
+  "date": "2027-02-22T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022442",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "Nybro Vikings",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022443",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Almtuna IS",
+  "opponent": "Kalmar HC",
+  "arena": "Upplands Bilforum Arena",
+  "city": "Uppsala, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022444",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "BIK Karlskoga",
+  "opponent": "Modo Hockey",
+  "arena": "Nobelhallen",
+  "city": "Karlskoga, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022445",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Södertälje SK",
+  "opponent": "Visby Roma HK",
+  "arena": "Scaniarinken",
+  "city": "Södertälje, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022446",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Vimmerby HC",
+  "opponent": "Leksands IF",
+  "arena": "VBO Arena",
+  "city": "Vimmerby, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022447",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Västerås IK",
+  "opponent": "Mora IK",
+  "arena": "ABB Arena Nord",
+  "city": "Västerås, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022448",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Östersunds IK",
+  "opponent": "IK Oskarshamn",
+  "arena": "Östersund Arena",
+  "city": "Östersund, Sweden",
+  "date": "2027-02-24T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022649",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Modo Hockey",
+  "opponent": "IK Oskarshamn",
+  "arena": "Hägglunds Arena",
+  "city": "Örnsköldsvik, Sweden",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022650",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Östersunds IK",
+  "opponent": "BIK Karlskoga",
+  "arena": "Östersund Arena",
+  "city": "Östersund, Sweden",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022651",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Nybro Vikings",
+  "opponent": "Södertälje SK",
+  "arena": "Liljas Arena",
+  "city": "Nybro, Sweden",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022652",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Vimmerby HC",
+  "opponent": "Almtuna IS",
+  "arena": "VBO Arena",
+  "city": "Vimmerby, Sweden",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022653",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Visby Roma HK",
+  "opponent": "Kalmar HC",
+  "arena": "Visby ishall",
+  "city": "Visby, Sweden",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022654",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Västerås IK",
+  "opponent": "AIK",
+  "arena": "ABB Arena Nord",
+  "city": "Västerås, Sweden",
+  "date": "2027-02-26T18:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022655",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Leksands IF",
+  "opponent": "Mora IK",
+  "arena": "Tegera Arena",
+  "city": "Leksand, Sweden",
+  "date": "2027-02-26T19:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022856",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Leksands IF",
+  "opponent": "Nybro Vikings",
+  "arena": "Tegera Arena",
+  "city": "Leksand, Sweden",
+  "date": "2027-02-28T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022857",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Vimmerby HC",
+  "opponent": "Östersunds IK",
+  "arena": "VBO Arena",
+  "city": "Vimmerby, Sweden",
+  "date": "2027-02-28T13:00:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022858",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "AIK",
+  "opponent": "BIK Karlskoga",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022859",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "IK Oskarshamn",
+  "opponent": "Västerås IK",
+  "arena": "Be-Ge Hockey Center",
+  "city": "Oskarshamn, Sweden",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "HockeyAllsvenskan_2027022860",
+  "league": "HOCKEYALLSVENSKAN",
+  "team": "Södertälje SK",
+  "opponent": "Kalmar HC",
+  "arena": "Scaniarinken",
+  "city": "Södertälje, Sweden",
+  "date": "2027-02-28T15:30:00Z"
 }  
   
 
