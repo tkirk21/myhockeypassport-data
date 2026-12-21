@@ -4188,6 +4188,24 @@
     "endDate": "1974-05-31"
   },
   {
+    "teamName": "Kalamazoo Wings",
+    "teamCode": "KAL",
+    "arena": "Waldo Stadium",
+    "city": "Kalamazoo, Michigan",
+    "address": "1903 W Michigan Ave, Kalamazoo, MI 49008",
+    "website": "https://kwings.com",
+    "latitude": 42.28573386496313, 
+    "longitude": -85.60112903841217,
+    "colorCode": "#E03A3E",
+    "colorCode2": "#003976",
+    "colorCode3": "#FFFFFF",
+    "league": "ECHL",
+    "timezone": "America/Detroit",
+    "startDate": "2027-01-31",
+    "endDate": "2027-02-01",
+    "arenaId": "wings_event_center_kalamazoo"
+  },
+  {
     "teamName": "Kentucky Thoroughblades",
     "teamCode": "KEN",
     "arena": "Rupp Arena",
