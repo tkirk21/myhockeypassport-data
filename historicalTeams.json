@@ -1011,6 +1011,26 @@
     "endDate": "2024-11-02"
   },
   {
+    "teamName": "Dallas Stars",
+    "teamCode": "DAL",
+    "arena": "AT&T Stadium",
+    "arenaId": "atat_stadium_arlington",
+    "city": "Arlington, Texas",
+    "address": "1 AT&T Way, Arlington, TX 76011",
+    "website": "https://nhl.com/stars",
+    "latitude": 32.74783301998834, 
+    "longitude": -97.09286288700036,
+    "colorCode": "#00823E",
+    "colorCode2": "#000000",
+    "colorCode3": "#A2AAAD",
+    "colorCode4": "#00FA00",
+    "colorCode5": "#FFFFFF",
+    "league": "NHL",
+    "timezone": "America/Dallas",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-21"
+  },
+  {
     "teamName": "Detroit Cougars",
     "teamCode": "DET",
     "arena": "Detroit Olympia",
