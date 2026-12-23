@@ -1,1944 +1,4 @@
 [  
-  {
-    "id": "na3hl_2026110101",
-    "league": "NA3HL",
-    "team": "Texas RoadRunners",
-    "opponent": "Bayou State Rougarou",
-    "arena": "Spirit Ice Arena",
-    "city": "College Station, Texas",
-    "date": "2026-11-01T18:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110102",
-    "league": "NA3HL",
-    "team": "Atlanta Capitals",
-    "opponent": "Austin Ice Bats",
-    "arena": "Atlanta Ice Forum",
-    "city": "Duluth, Georgia",
-    "date": "2026-11-01T18:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110103",
-    "league": "NA3HL",
-    "team": "Long Beach Sharks",
-    "opponent": "Norwich Sea Captains",
-    "arena": "Long Beach Municipal Ice Arena",
-    "city": "Long Beach, New York",
-    "date": "2026-11-01T19:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110104",
-    "league": "NA3HL",
-    "team": "Texas Brahmas",
-    "opponent": "New Mexico Ice Wolves",
-    "arena": "NYTEX Sports Centre",
-    "city": "North Richland Hills, Texas",
-    "date": "2026-11-01T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110105",
-    "league": "NA3HL",
-    "team": "St. Louis Jr. Blues",
-    "opponent": "West Bend Power",
-    "arena": "Affton Ice Rink",
-    "city": "Affton, Missouri",
-    "date": "2026-11-01T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110406",
-    "league": "NA3HL",
-    "team": "New Hampshire Jr. Mountain Kings",
-    "opponent": "Norwich Sea Captains",
-    "arena": "Delta Dental Arena",
-    "city": "Hooksett, New Hampshire",
-    "date": "2026-11-04T17:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110607",
-    "league": "NA3HL",
-    "team": "New Hampshire Jr. Mountain Kings",
-    "opponent": "New Jersey Titans",
-    "arena": "Delta Dental Arena",
-    "city": "Hooksett, New Hampshire",
-    "date": "2026-11-06T20:20:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110608",
-    "league": "NA3HL",
-    "team": "Garden State Gamblers",
-    "opponent": "Long Beach Sharks",
-    "arena": "The Ice Palace",
-    "city": "Brick Township, New Jersey",
-    "date": "2026-11-06T23:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110709",
-    "league": "NA3HL",
-    "team": "Bozeman Icedogs",
-    "opponent": "Badlands Sabres",
-    "arena": "Haynes Pavilion",
-    "city": "Bozeman, Montana",
-    "date": "2026-11-07T00:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110710",
-    "league": "NA3HL",
-    "team": "Rochester Grizzlies",
-    "opponent": "Peoria Mustangs",
-    "arena": "Rochester Recreation Center",
-    "city": "Rochester, Minnesota",
-    "date": "2026-11-07T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110711",
-    "league": "NA3HL",
-    "team": "Tulsa Oilers",
-    "opponent": "Phoenix Inferno",
-    "arena": "BOK Center",
-    "city": "Tulsa, Oklahoma",
-    "date": "2026-11-07T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110712",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "Alexandria Blizzard",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-07T01:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110713",
-    "league": "NA3HL",
-    "team": "North Iowa Bulls",
-    "opponent": "Granite City Lumberjacks",
-    "arena": "Mason City Arena",
-    "city": "Mason City, Iowa",
-    "date": "2026-11-07T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110714",
-    "league": "NA3HL",
-    "team": "Willmar WarHawks",
-    "opponent": "Minnesota Vulcans",
-    "arena": "Willmar Civic Center Arena",
-    "city": "Willmar, Minnesota",
-    "date": "2026-11-07T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110715",
-    "league": "NA3HL",
-    "team": "West Texas Wranglers",
-    "opponent": "Oklahoma City Warriors",
-    "arena": "Ice Ranch",
-    "city": "Amarillo, Texas",
-    "date": "2026-11-07T01:14:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110716",
-    "league": "NA3HL",
-    "team": "Wisconsin Woodsmen",
-    "opponent": "Wausau Cyclones",
-    "arena": "Tomah Ice Center",
-    "city": "Tomah, Wisconsin",
-    "date": "2026-11-07T01:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110717",
-    "league": "NA3HL",
-    "team": "West Bend Power",
-    "opponent": "Fox Cities Forge",
-    "arena": "Kettle Moraine Ice Center",
-    "city": "West Bend, Wisconsin",
-    "date": "2026-11-07T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110718",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Pelham Prowlers",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-07T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110719",
-    "league": "NA3HL",
-    "team": "Great Falls Americans",
-    "opponent": "Helena Bighorns",
-    "arena": "Great Falls Ice Plex",
-    "city": "Great Falls, Montana",
-    "date": "2026-11-07T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110720",
-    "league": "NA3HL",
-    "team": "Sheridan Hawks",
-    "opponent": "Butte Irish",
-    "arena": "Whitney Rink in the M&M's Center",
-    "city": "Sheridan, Wyoming",
-    "date": "2026-11-07T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110721",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Gillette Wild",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-07T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110722",
-    "league": "NA3HL",
-    "team": "New Hampshire Jr. Mountain Kings",
-    "opponent": "New Jersey Titans",
-    "arena": "Delta Dental Arena",
-    "city": "Hooksett, New Hampshire",
-    "date": "2026-11-07T19:20:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110723",
-    "league": "NA3HL",
-    "team": "Tulsa Oilers",
-    "opponent": "Phoenix Inferno",
-    "arena": "BOK Center",
-    "city": "Tulsa, Oklahoma",
-    "date": "2026-11-07T22:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110724",
-    "league": "NA3HL",
-    "team": "Great Falls Americans",
-    "opponent": "Badlands Sabres",
-    "arena": "Great Falls Ice Plex",
-    "city": "Great Falls, Montana",
-    "date": "2026-11-07T22:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110725",
-    "league": "NA3HL",
-    "team": "Garden State Gamblers",
-    "opponent": "Long Beach Sharks",
-    "arena": "The Ice Palace",
-    "city": "Brick Township, New Jersey",
-    "date": "2026-11-07T23:45:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110826",
-    "league": "NA3HL",
-    "team": "Rochester Grizzlies",
-    "opponent": "Peoria Mustangs",
-    "arena": "Rochester Recreation Center",
-    "city": "Rochester, Minnesota",
-    "date": "2026-11-08T00:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110827",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "Alexandria Blizzard",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-08T00:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110828",
-    "league": "NA3HL",
-    "team": "North Iowa Bulls",
-    "opponent": "Granite City Lumberjacks",
-    "arena": "Mason City Arena",
-    "city": "Mason City, Iowa",
-    "date": "2026-11-08T00:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110829",
-    "league": "NA3HL",
-    "team": "Fox Cities Forge",
-    "opponent": "West Bend Power",
-    "arena": "Appleton Family Ice Center",
-    "city": "Appleton, Wisconsin",
-    "date": "2026-11-08T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110830",
-    "league": "NA3HL",
-    "team": "Minnesota Vulcans",
-    "opponent": "Willmar WarHawks",
-    "arena": "Fogerty Ice Arena",
-    "city": "Blaine, Minnesota",
-    "date": "2026-11-08T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110831",
-    "league": "NA3HL",
-    "team": "West Texas Wranglers",
-    "opponent": "Oklahoma City Warriors",
-    "arena": "Ice Ranch",
-    "city": "Amarillo, Texas",
-    "date": "2026-11-08T01:14:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110832",
-    "league": "NA3HL",
-    "team": "Wisconsin Woodsmen",
-    "opponent": "Wausau Cyclones",
-    "arena": "Tomah Ice Center",
-    "city": "Tomah, Wisconsin",
-    "date": "2026-11-08T01:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110833",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Pelham Prowlers",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-08T01:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110834",
-    "league": "NA3HL",
-    "team": "Helena Bighorns",
-    "opponent": "Bozeman Icedogs",
-    "arena": "Steed Arena",
-    "city": "Helena, Montana",
-    "date": "2026-11-08T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110835",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Butte Irish",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-08T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110836",
-    "league": "NA3HL",
-    "team": "Sheridan Hawks",
-    "opponent": "Gillette Wild",
-    "arena": "Whitney Rink in the M&M's Center",
-    "city": "Sheridan, Wyoming",
-    "date": "2026-11-08T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026110837",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Pelham Prowlers",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-08T18:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111138",
-    "league": "NA3HL",
-    "team": "New Jersey Titans",
-    "opponent": "Garden State Gamblers",
-    "arena": "Middletown Sports Complex",
-    "city": "Middletown Township, New Jersey",
-    "date": "2026-11-11T18:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111339",
-    "league": "NA3HL",
-    "team": "Butte Irish",
-    "opponent": "Gillette Wild",
-    "arena": "Butte Community Ice Center",
-    "city": "Butte, Montana",
-    "date": "2026-11-13T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111340",
-    "league": "NA3HL",
-    "team": "Louisiana Drillers",
-    "opponent": "Texas RoadRunners",
-    "arena": "Planet Ice Rink",
-    "city": "Lafayette, Louisiana",
-    "date": "2026-11-13T22:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111341",
-    "league": "NA3HL",
-    "team": "Garden State Gamblers",
-    "opponent": "Norwich Sea Captains",
-    "arena": "The Ice Palace",
-    "city": "Brick Township, New Jersey",
-    "date": "2026-11-13T23:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111442",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "North Iowa Bulls",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-14T01:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111443",
-    "league": "NA3HL",
-    "team": "Willmar WarHawks",
-    "opponent": "Alexandria Blizzard",
-    "arena": "Willmar Civic Center Arena",
-    "city": "Willmar, Minnesota",
-    "date": "2026-11-14T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111444",
-    "league": "NA3HL",
-    "team": "Granite City Lumberjacks",
-    "opponent": "Minnesota Vulcans",
-    "arena": "Miller Buick GMC Rink",
-    "city": "Sauk Rapids, Minnesota",
-    "date": "2026-11-14T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111445",
-    "league": "NA3HL",
-    "team": "West Bend Power",
-    "opponent": "Peoria Mustangs",
-    "arena": "Kettle Moraine Ice Center",
-    "city": "West Bend, Wisconsin",
-    "date": "2026-11-14T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111446",
-    "league": "NA3HL",
-    "team": "Fox Cities Forge",
-    "opponent": "Rochester Grizzlies",
-    "arena": "Appleton Family Ice Center",
-    "city": "Appleton, Wisconsin",
-    "date": "2026-11-14T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111447",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Atlanta Capitals",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-14T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111448",
-    "league": "NA3HL",
-    "team": "Badlands Sabres",
-    "opponent": "Helena Bighorns",
-    "arena": "Roosevelt Park Ice Arena",
-    "city": "Rapid City, South Dakota",
-    "date": "2026-11-14T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111449",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Great Falls Americans",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-14T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111450",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Texas Brahmas",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-14T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111451",
-    "league": "NA3HL",
-    "team": "Butte Irish",
-    "opponent": "Gillette Wild",
-    "arena": "Butte Community Ice Center",
-    "city": "Butte, Montana",
-    "date": "2026-11-14T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111452",
-    "league": "NA3HL",
-    "team": "Bozeman Icedogs",
-    "opponent": "Sheridan Hawks",
-    "arena": "Haynes Pavilion",
-    "city": "Bozeman, Montana",
-    "date": "2026-11-14T02:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111453",
-    "league": "NA3HL",
-    "team": "Phoenix Inferno",
-    "opponent": "Tulsa Oilers",
-    "arena": "Fire 'n' Ice Arena",
-    "city": "Phoenix, Arizona",
-    "date": "2026-11-14T03:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111454",
-    "league": "NA3HL",
-    "team": "Louisiana Drillers",
-    "opponent": "Texas RoadRunners",
-    "arena": "Planet Ice Rink",
-    "city": "Lafayette, Louisiana",
-    "date": "2026-11-14T22:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111455",
-    "league": "NA3HL",
-    "team": "St. Louis Jr. Blues",
-    "opponent": "Wausau Cyclones",
-    "arena": "Affton Ice Rink",
-    "city": "Affton, Missouri",
-    "date": "2026-11-14T23:45:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111556",
-    "league": "NA3HL",
-    "team": "Rochester Grizzlies",
-    "opponent": "Fox Cities Forge",
-    "arena": "Rochester Recreation Center",
-    "city": "Rochester, Minnesota",
-    "date": "2026-11-15T00:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111557",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "North Iowa Bulls",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-15T00:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111558",
-    "league": "NA3HL",
-    "team": "Norwich Sea Captains",
-    "opponent": "Garden State Gamblers",
-    "arena": "Rosegarden Ice Arena",
-    "city": "Norwich, Connecticut",
-    "date": "2026-11-15T00:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111559",
-    "league": "NA3HL",
-    "team": "Long Beach Sharks",
-    "opponent": "New Hampshire Jr. Mountain Kings",
-    "arena": "Long Beach Municipal Ice Arena",
-    "city": "Long Beach, New York",
-    "date": "2026-11-15T00:45:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111560",
-    "league": "NA3HL",
-    "team": "Willmar WarHawks",
-    "opponent": "Minnesota Vulcans",
-    "arena": "Willmar Civic Center Arena",
-    "city": "Willmar, Minnesota",
-    "date": "2026-11-15T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111561",
-    "league": "NA3HL",
-    "team": "Wisconsin Woodsmen",
-    "opponent": "Peoria Mustangs",
-    "arena": "Tomah Ice Center",
-    "city": "Tomah, Wisconsin",
-    "date": "2026-11-15T01:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111562",
-    "league": "NA3HL",
-    "team": "Granite City Lumberjacks",
-    "opponent": "Alexandria Blizzard",
-    "arena": "Miller Buick GMC Rink",
-    "city": "Sauk Rapids, Minnesota",
-    "date": "2026-11-15T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111563",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Atlanta Capitals",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-15T01:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111564",
-    "league": "NA3HL",
-    "team": "Badlands Sabres",
-    "opponent": "Helena Bighorns",
-    "arena": "Roosevelt Park Ice Arena",
-    "city": "Rapid City, South Dakota",
-    "date": "2026-11-15T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111565",
-    "league": "NA3HL",
-    "team": "Phoenix Inferno",
-    "opponent": "Tulsa Oilers",
-    "arena": "Fire 'n' Ice Arena",
-    "city": "Phoenix, Arizona",
-    "date": "2026-11-15T02:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111566",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Great Falls Americans",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-15T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111567",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Texas Brahmas",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-15T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111568",
-    "league": "NA3HL",
-    "team": "Bozeman Icedogs",
-    "opponent": "Sheridan Hawks",
-    "arena": "Haynes Pavilion",
-    "city": "Bozeman, Montana",
-    "date": "2026-11-15T02:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111569",
-    "league": "NA3HL",
-    "team": "Austin Ice Bats",
-    "opponent": "Atlanta Capitals",
-    "arena": "The Crossover",
-    "city": "Leander, Texas",
-    "date": "2026-11-15T18:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111570",
-    "league": "NA3HL",
-    "team": "Long Beach Sharks",
-    "opponent": "New Hampshire Jr. Mountain Kings",
-    "arena": "Long Beach Municipal Ice Arena",
-    "city": "Long Beach, New York",
-    "date": "2026-11-15T19:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111571",
-    "league": "NA3HL",
-    "team": "Wisconsin Woodsmen",
-    "opponent": "Peoria Mustangs",
-    "arena": "Tomah Ice Center",
-    "city": "Tomah, Wisconsin",
-    "date": "2026-11-15T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111572",
-    "league": "NA3HL",
-    "team": "St. Louis Jr. Blues",
-    "opponent": "Wausau Cyclones",
-    "arena": "Affton Ice Rink",
-    "city": "Affton, Missouri",
-    "date": "2026-11-15T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111573",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Texas Brahmas",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-15T21:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111574",
-    "league": "NA3HL",
-    "team": "Louisiana Drillers",
-    "opponent": "Texas RoadRunners",
-    "arena": "Planet Ice Rink",
-    "city": "Lafayette, Louisiana",
-    "date": "2026-11-15T22:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111675",
-    "league": "NA3HL",
-    "team": "Long Beach Sharks",
-    "opponent": "New Hampshire Jr. Mountain Kings",
-    "arena": "Long Beach Municipal Ice Arena",
-    "city": "Long Beach, New York",
-    "date": "2026-11-16T17:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026111976",
-    "league": "NA3HL",
-    "team": "Oklahoma City Warriors",
-    "opponent": "New Mexico Ice Wolves",
-    "arena": "Blazers Ice Centre",
-    "city": "Oklahoma City, Oklahoma",
-    "date": "2026-11-19T20:45:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112077",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Sheridan Hawks",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-20T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112078",
-    "league": "NA3HL",
-    "team": "New Hampshire Jr. Mountain Kings",
-    "opponent": "Norwich Sea Captains",
-    "arena": "Delta Dental Arena",
-    "city": "Hooksett, New Hampshire",
-    "date": "2026-11-20T20:20:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112079",
-    "league": "NA3HL",
-    "team": "Oklahoma City Warriors",
-    "opponent": "New Mexico Ice Wolves",
-    "arena": "Blazers Ice Centre",
-    "city": "Oklahoma City, Oklahoma",
-    "date": "2026-11-20T20:45:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112080",
-    "league": "NA3HL",
-    "team": "Louisiana Drillers",
-    "opponent": "Bayou State Rougarou",
-    "arena": "Planet Ice Rink",
-    "city": "Lafayette, Louisiana",
-    "date": "2026-11-20T22:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112181",
-    "league": "NA3HL",
-    "team": "Rochester Grizzlies",
-    "opponent": "West Bend Power",
-    "arena": "Rochester Recreation Center",
-    "city": "Rochester, Minnesota",
-    "date": "2026-11-21T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112182",
-    "league": "NA3HL",
-    "team": "Minnesota Vulcans",
-    "opponent": "Granite City Lumberjacks",
-    "arena": "Fogerty Ice Arena",
-    "city": "Blaine, Minnesota",
-    "date": "2026-11-21T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112183",
-    "league": "NA3HL",
-    "team": "Alexandria Blizzard",
-    "opponent": "Minnesota Wilderness",
-    "arena": "Runestone Community Center",
-    "city": "Alexandria, Minnesota",
-    "date": "2026-11-21T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112184",
-    "league": "NA3HL",
-    "team": "North Iowa Bulls",
-    "opponent": "Willmar WarHawks",
-    "arena": "Mason City Arena",
-    "city": "Mason City, Iowa",
-    "date": "2026-11-21T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112185",
-    "league": "NA3HL",
-    "team": "Wisconsin Woodsmen",
-    "opponent": "Fox Cities Forge",
-    "arena": "Tomah Ice Center",
-    "city": "Tomah, Wisconsin",
-    "date": "2026-11-21T01:15:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112186",
-    "league": "NA3HL",
-    "team": "Gillette Wild",
-    "opponent": "Badlands Sabres",
-    "arena": "Spirit Hall Ice Arena",
-    "city": "Gillette, Wyoming",
-    "date": "2026-11-21T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112187",
-    "league": "NA3HL",
-    "team": "Helena Bighorns",
-    "opponent": "Bozeman Icedogs",
-    "arena": "Steed Arena",
-    "city": "Helena, Montana",
-    "date": "2026-11-21T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112188",
-    "league": "NA3HL",
-    "team": "Butte Irish",
-    "opponent": "Great Falls Americans",
-    "arena": "Butte Community Ice Center",
-    "city": "Butte, Montana",
-    "date": "2026-11-21T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112189",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Sheridan Hawks",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-21T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112290",
-    "league": "NA3HL",
-    "team": "Fox Cities Forge",
-    "opponent": "Wisconsin Woodsmen",
-    "arena": "Appleton Family Ice Center",
-    "city": "Appleton, Wisconsin",
-    "date": "2026-11-22T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112691",
-    "league": "NA3HL",
-    "team": "Alexandria Blizzard",
-    "opponent": "Willmar WarHawks",
-    "arena": "Runestone Community Center",
-    "city": "Alexandria, Minnesota",
-    "date": "2026-11-26T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112692",
-    "league": "NA3HL",
-    "team": "Granite City Lumberjacks",
-    "opponent": "Minnesota Vulcans",
-    "arena": "Miller Buick GMC Rink",
-    "city": "Sauk Rapids, Minnesota",
-    "date": "2026-11-26T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112893",
-    "league": "NA3HL",
-    "team": "Peoria Mustangs",
-    "opponent": "Wisconsin Woodsmen",
-    "arena": "Owens Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-28T00:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112894",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "North Iowa Bulls",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-28T01:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112895",
-    "league": "NA3HL",
-    "team": "Wausau Cyclones",
-    "opponent": "Rochester Grizzlies",
-    "arena": "Marathon Park",
-    "city": "Wausau, Wisconsin",
-    "date": "2026-11-28T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112896",
-    "league": "NA3HL",
-    "team": "West Texas Wranglers",
-    "opponent": "Tulsa Oilers",
-    "arena": "Ice Ranch",
-    "city": "Amarillo, Texas",
-    "date": "2026-11-28T01:14:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112897",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Phoenix Inferno",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-28T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112898",
-    "league": "NA3HL",
-    "team": "Fox Cities Forge",
-    "opponent": "West Bend Power",
-    "arena": "Appleton Family Ice Center",
-    "city": "Appleton, Wisconsin",
-    "date": "2026-11-28T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_2026112899",
-    "league": "NA3HL",
-    "team": "Sheridan Hawks",
-    "opponent": "Badlands Sabres",
-    "arena": "Whitney Rink in the M&M's Center",
-    "city": "Sheridan, Wyoming",
-    "date": "2026-11-28T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261128100",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Helena Bighorns",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-28T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261128101",
-    "league": "NA3HL",
-    "team": "Bozeman Icedogs",
-    "opponent": "Butte Irish",
-    "arena": "Haynes Pavilion",
-    "city": "Bozeman, Montana",
-    "date": "2026-11-28T02:35:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261128102",
-    "league": "NA3HL",
-    "team": "Texas Brahmas",
-    "opponent": "Oklahoma City Warriors",
-    "arena": "NYTEX Sports Centre",
-    "city": "North Richland Hills, Texas",
-    "date": "2026-11-28T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129103",
-    "league": "NA3HL",
-    "team": "Minnesota Wilderness",
-    "opponent": "North Iowa Bulls",
-    "arena": "Hippodrome",
-    "city": "Eveleth, Minnesota",
-    "date": "2026-11-29T00:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129104",
-    "league": "NA3HL",
-    "team": "Peoria Mustangs",
-    "opponent": "Wisconsin Woodsmen",
-    "arena": "Owens Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-29T00:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129105",
-    "league": "NA3HL",
-    "team": "Fox Cities Forge",
-    "opponent": "West Bend Power",
-    "arena": "Appleton Family Ice Center",
-    "city": "Appleton, Wisconsin",
-    "date": "2026-11-29T01:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129106",
-    "league": "NA3HL",
-    "team": "Alexandria Blizzard",
-    "opponent": "Granite City Lumberjacks",
-    "arena": "Runestone Community Center",
-    "city": "Alexandria, Minnesota",
-    "date": "2026-11-29T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129107",
-    "league": "NA3HL",
-    "team": "Willmar WarHawks",
-    "opponent": "Minnesota Vulcans",
-    "arena": "Willmar Civic Center Arena",
-    "city": "Willmar, Minnesota",
-    "date": "2026-11-29T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129108",
-    "league": "NA3HL",
-    "team": "Wausau Cyclones",
-    "opponent": "Rochester Grizzlies",
-    "arena": "Marathon Park",
-    "city": "Wausau, Wisconsin",
-    "date": "2026-11-29T01:10:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129109",
-    "league": "NA3HL",
-    "team": "West Texas Wranglers",
-    "opponent": "Tulsa Oilers",
-    "arena": "Ice Ranch",
-    "city": "Amarillo, Texas",
-    "date": "2026-11-29T01:14:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129110",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Phoenix Inferno",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-29T01:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129111",
-    "league": "NA3HL",
-    "team": "Great Falls Americans",
-    "opponent": "Bozeman Icedogs",
-    "arena": "Great Falls Ice Plex",
-    "city": "Great Falls, Montana",
-    "date": "2026-11-29T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129112",
-    "league": "NA3HL",
-    "team": "Badlands Sabres",
-    "opponent": "Gillette Wild",
-    "arena": "Roosevelt Park Ice Arena",
-    "city": "Rapid City, South Dakota",
-    "date": "2026-11-29T02:05:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129113",
-    "league": "NA3HL",
-    "team": "Yellowstone Quake",
-    "opponent": "Helena Bighorns",
-    "arena": "Riley Arena",
-    "city": "Cody, Wyoming",
-    "date": "2026-11-29T02:30:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129114",
-    "league": "NA3HL",
-    "team": "West Texas Wranglers",
-    "opponent": "Tulsa Oilers",
-    "arena": "Ice Ranch",
-    "city": "Amarillo, Texas",
-    "date": "2026-11-29T18:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129115",
-    "league": "NA3HL",
-    "team": "Texas Brahmas",
-    "opponent": "Oklahoma City Warriors",
-    "arena": "NYTEX Sports Centre",
-    "city": "North Richland Hills, Texas",
-    "date": "2026-11-29T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129116",
-    "league": "NA3HL",
-    "team": "St. Louis Jr. Blues",
-    "opponent": "Wisconsin Woodsmen",
-    "arena": "Affton Ice Rink",
-    "city": "Affton, Missouri",
-    "date": "2026-11-29T20:00:00Z"
-  },
-  
-  {
-    "id": "na3hl_20261129117",
-    "league": "NA3HL",
-    "team": "New Mexico Ice Wolves",
-    "opponent": "Phoenix Inferno",
-    "arena": "Outpost Ice Arena",
-    "city": "Albuquerque, New Mexico",
-    "date": "2026-11-29T21:00:00Z"
-  },
-
-  {
-  "id": "na3hl_2026120301",
-  "league": "NA3HL",
-  "team": "New Jersey Titans",
-  "opponent": "Norwich Sea Captains",
-  "arena": "Middletown Sports Complex",
-  "city": "Middletown Township, New Jersey",
-  "date": "2026-12-03T18:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120302",
-  "league": "NA3HL",
-  "team": "New Hampshire Jr. Mountain Kings",
-  "opponent": "Garden State Gamblers",
-  "arena": "Delta Dental Arena",
-  "city": "Hooksett, New Hampshire",
-  "date": "2026-12-03T19:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120403",
-  "league": "NA3HL",
-  "team": "Norwich Sea Captains",
-  "opponent": "New Jersey Titans",
-  "arena": "Rosegarden Ice Arena",
-  "city": "Norwich, Connecticut",
-  "date": "2026-12-04T17:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120404",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-04T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120505",
-  "league": "NA3HL",
-  "team": "New Hampshire Jr. Mountain Kings",
-  "opponent": "Garden State Gamblers",
-  "arena": "Delta Dental Arena",
-  "city": "Hooksett, New Hampshire",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120506",
-  "league": "NA3HL",
-  "team": "Atlanta Capitals",
-  "opponent": "Pelham Prowlers",
-  "arena": "Atlanta Ice Forum",
-  "city": "Duluth, Georgia",
-  "date": "2026-12-05T00:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120507",
-  "league": "NA3HL",
-  "team": "Peoria Mustangs",
-  "opponent": "Rochester Grizzlies",
-  "arena": "Owens Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-05T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120508",
-  "league": "NA3HL",
-  "team": "Minnesota Vulcans",
-  "opponent": "Granite City Lumberjacks",
-  "arena": "Fogerty Ice Arena",
-  "city": "Blaine, Minnesota",
-  "date": "2026-12-05T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026120509",
-  "league": "NA3HL",
-  "team": "Willmar WarHawks",
-  "opponent": "Minnesota Wilderness",
-  "arena": "Willmar Civic Center Arena",
-  "city": "Willmar, Minnesota",
-  "date": "2026-12-05T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026120510",
-  "league": "NA3HL",
-  "team": "Alexandria Blizzard",
-  "opponent": "North Iowa Bulls",
-  "arena": "Runestone Community Center",
-  "city": "Alexandria, Minnesota",
-  "date": "2026-12-05T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026120511",
-  "league": "NA3HL",
-  "team": "West Texas Wranglers",
-  "opponent": "Phoenix Inferno",
-  "arena": "Ice Ranch",
-  "city": "Amarillo, Texas",
-  "date": "2026-12-05T01:14:00Z"
-},
-
-{
-  "id": "na3hl_2026120512",
-  "league": "NA3HL",
-  "team": "Texas RoadRunners",
-  "opponent": "Austin Ice Bats",
-  "arena": "Spirit Ice Arena",
-  "city": "College Station, Texas",
-  "date": "2026-12-05T01:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120513",
-  "league": "NA3HL",
-  "team": "Wisconsin Woodsmen",
-  "opponent": "Fox Cities Forge",
-  "arena": "Tomah Ice Center",
-  "city": "Tomah, Wisconsin",
-  "date": "2026-12-05T01:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120514",
-  "league": "NA3HL",
-  "team": "Texas Brahmas",
-  "opponent": "Tulsa Oilers",
-  "arena": "NYTEX Sports Centre",
-  "city": "North Richland Hills, Texas",
-  "date": "2026-12-05T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120515",
-  "league": "NA3HL",
-  "team": "West Bend Power",
-  "opponent": "Wausau Cyclones",
-  "arena": "Kettle Moraine Ice Center",
-  "city": "West Bend, Wisconsin",
-  "date": "2026-12-05T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120516",
-  "league": "NA3HL",
-  "team": "Gillette Wild",
-  "opponent": "Badlands Sabres",
-  "arena": "Spirit Hall Ice Arena",
-  "city": "Gillette, Wyoming",
-  "date": "2026-12-05T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120517",
-  "league": "NA3HL",
-  "team": "Butte Irish",
-  "opponent": "Helena Bighorns",
-  "arena": "Butte Community Ice Center",
-  "city": "Butte, Montana",
-  "date": "2026-12-05T02:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120518",
-  "league": "NA3HL",
-  "team": "Sheridan Hawks",
-  "opponent": "Yellowstone Quake",
-  "arena": "Whitney Rink in the M&M's Center",
-  "city": "Sheridan, Wyoming",
-  "date": "2026-12-05T02:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120519",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-05T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120520",
-  "league": "NA3HL",
-  "team": "New Hampshire Jr. Mountain Kings",
-  "opponent": "Garden State Gamblers",
-  "arena": "Delta Dental Arena",
-  "city": "Hooksett, New Hampshire",
-  "date": "2026-12-05T23:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120521",
-  "league": "NA3HL",
-  "team": "St. Louis Jr. Blues",
-  "opponent": "Rochester Grizzlies",
-  "arena": "Affton Ice Rink",
-  "city": "Affton, Missouri",
-  "date": "2026-12-05T23:45:00Z"
-},
-
-{
-  "id": "na3hl_2026120622",
-  "league": "NA3HL",
-  "team": "Minnesota Wilderness",
-  "opponent": "Minnesota Vulcans",
-  "arena": "Hippodrome",
-  "city": "Eveleth, Minnesota",
-  "date": "2026-12-06T00:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120623",
-  "league": "NA3HL",
-  "team": "Fox Cities Forge",
-  "opponent": "Wausau Cyclones",
-  "arena": "Appleton Family Ice Center",
-  "city": "Appleton, Wisconsin",
-  "date": "2026-12-06T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120624",
-  "league": "NA3HL",
-  "team": "Atlanta Capitals",
-  "opponent": "Pelham Prowlers",
-  "arena": "Atlanta Ice Forum",
-  "city": "Duluth, Georgia",
-  "date": "2026-12-06T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120625",
-  "league": "NA3HL",
-  "team": "Willmar WarHawks",
-  "opponent": "Granite City Lumberjacks",
-  "arena": "Willmar Civic Center Arena",
-  "city": "Willmar, Minnesota",
-  "date": "2026-12-06T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026120626",
-  "league": "NA3HL",
-  "team": "Alexandria Blizzard",
-  "opponent": "North Iowa Bulls",
-  "arena": "Runestone Community Center",
-  "city": "Alexandria, Minnesota",
-  "date": "2026-12-06T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026120627",
-  "league": "NA3HL",
-  "team": "West Texas Wranglers",
-  "opponent": "Phoenix Inferno",
-  "arena": "Ice Ranch",
-  "city": "Amarillo, Texas",
-  "date": "2026-12-06T01:14:00Z"
-},
-
-{
-  "id": "na3hl_2026120628",
-  "league": "NA3HL",
-  "team": "Texas RoadRunners",
-  "opponent": "Austin Ice Bats",
-  "arena": "Spirit Ice Arena",
-  "city": "College Station, Texas",
-  "date": "2026-12-06T01:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120629",
-  "league": "NA3HL",
-  "team": "Texas Brahmas",
-  "opponent": "Tulsa Oilers",
-  "arena": "NYTEX Sports Centre",
-  "city": "North Richland Hills, Texas",
-  "date": "2026-12-06T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120630",
-  "league": "NA3HL",
-  "team": "West Bend Power",
-  "opponent": "Wisconsin Woodsmen",
-  "arena": "Kettle Moraine Ice Center",
-  "city": "West Bend, Wisconsin",
-  "date": "2026-12-06T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120631",
-  "league": "NA3HL",
-  "team": "Badlands Sabres",
-  "opponent": "Gillette Wild",
-  "arena": "Roosevelt Park Ice Arena",
-  "city": "Rapid City, South Dakota",
-  "date": "2026-12-06T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120632",
-  "league": "NA3HL",
-  "team": "Great Falls Americans",
-  "opponent": "Helena Bighorns",
-  "arena": "Great Falls Ice Plex",
-  "city": "Great Falls, Montana",
-  "date": "2026-12-06T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120633",
-  "league": "NA3HL",
-  "team": "Sheridan Hawks",
-  "opponent": "Yellowstone Quake",
-  "arena": "Whitney Rink in the M&M's Center",
-  "city": "Sheridan, Wyoming",
-  "date": "2026-12-06T02:30:00Z"
-},
-
-{
-  "id": "na3hl_2026120634",
-  "league": "NA3HL",
-  "team": "West Texas Wranglers",
-  "opponent": "Phoenix Inferno",
-  "arena": "Ice Ranch",
-  "city": "Amarillo, Texas",
-  "date": "2026-12-06T18:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120635",
-  "league": "NA3HL",
-  "team": "Texas RoadRunners",
-  "opponent": "Austin Ice Bats",
-  "arena": "Spirit Ice Arena",
-  "city": "College Station, Texas",
-  "date": "2026-12-06T18:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120636",
-  "league": "NA3HL",
-  "team": "St. Louis Jr. Blues",
-  "opponent": "Rochester Grizzlies",
-  "arena": "Affton Ice Rink",
-  "city": "Affton, Missouri",
-  "date": "2026-12-06T20:00:00Z"
-},
-
-{
-  "id": "na3hl_2026120637",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-06T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026120738",
-  "league": "NA3HL",
-  "team": "Bozeman Icedogs",
-  "opponent": "Great Falls Americans",
-  "arena": "Haynes Pavilion",
-  "city": "Bozeman, Montana",
-  "date": "2026-12-07T00:15:00Z"
-},
-
-{
-  "id": "na3hl_2026120939",
-  "league": "NA3HL",
-  "team": "Long Beach Sharks",
-  "opponent": "New Jersey Titans",
-  "arena": "Long Beach Municipal Ice Arena",
-  "city": "Long Beach, New York",
-  "date": "2026-12-09T17:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121140",
-  "league": "NA3HL",
-  "team": "Norwich Sea Captains",
-  "opponent": "New Jersey Titans",
-  "arena": "Rosegarden Ice Arena",
-  "city": "Norwich, Connecticut",
-  "date": "2026-12-11T17:15:00Z"
-},
-
-{
-  "id": "na3hl_2026121141",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Texas RoadRunners",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-11T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121242",
-  "league": "NA3HL",
-  "team": "Pelham Prowlers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-12T00:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121243",
-  "league": "NA3HL",
-  "team": "Peoria Mustangs",
-  "opponent": "St. Louis Jr. Blues",
-  "arena": "Owens Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-12T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121244",
-  "league": "NA3HL",
-  "team": "Tulsa Oilers",
-  "opponent": "West Texas Wranglers",
-  "arena": "BOK Center",
-  "city": "Tulsa, Oklahoma",
-  "date": "2026-12-12T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121245",
-  "league": "NA3HL",
-  "team": "Rochester Grizzlies",
-  "opponent": "Wisconsin Woodsmen",
-  "arena": "Rochester Recreation Center",
-  "city": "Rochester, Minnesota",
-  "date": "2026-12-12T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121246",
-  "league": "NA3HL",
-  "team": "Minnesota Vulcans",
-  "opponent": "Alexandria Blizzard",
-  "arena": "Fogerty Ice Arena",
-  "city": "Blaine, Minnesota",
-  "date": "2026-12-12T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026121247",
-  "league": "NA3HL",
-  "team": "Wausau Cyclones",
-  "opponent": "West Bend Power",
-  "arena": "Marathon Park",
-  "city": "Wausau, Wisconsin",
-  "date": "2026-12-12T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026121248",
-  "league": "NA3HL",
-  "team": "North Iowa Bulls",
-  "opponent": "Willmar WarHawks",
-  "arena": "Mason City Arena",
-  "city": "Mason City, Iowa",
-  "date": "2026-12-12T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026121249",
-  "league": "NA3HL",
-  "team": "Granite City Lumberjacks",
-  "opponent": "Minnesota Wilderness",
-  "arena": "Miller Buick GMC Rink",
-  "city": "Sauk Rapids, Minnesota",
-  "date": "2026-12-12T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121250",
-  "league": "NA3HL",
-  "team": "Helena Bighorns",
-  "opponent": "Sheridan Hawks",
-  "arena": "Steed Arena",
-  "city": "Helena, Montana",
-  "date": "2026-12-12T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121251",
-  "league": "NA3HL",
-  "team": "Great Falls Americans",
-  "opponent": "Yellowstone Quake",
-  "arena": "Great Falls Ice Plex",
-  "city": "Great Falls, Montana",
-  "date": "2026-12-12T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121252",
-  "league": "NA3HL",
-  "team": "Butte Irish",
-  "opponent": "Badlands Sabres",
-  "arena": "Butte Community Ice Center",
-  "city": "Butte, Montana",
-  "date": "2026-12-12T02:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121253",
-  "league": "NA3HL",
-  "team": "Bozeman Icedogs",
-  "opponent": "Gillette Wild",
-  "arena": "Haynes Pavilion",
-  "city": "Bozeman, Montana",
-  "date": "2026-12-12T02:35:00Z"
-},
-
-{
-  "id": "na3hl_2026121254",
-  "league": "NA3HL",
-  "team": "Pelham Prowlers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-12T19:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121255",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Texas RoadRunners",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-12T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121256",
-  "league": "NA3HL",
-  "team": "Norwich Sea Captains",
-  "opponent": "New Jersey Titans",
-  "arena": "Rosegarden Ice Arena",
-  "city": "Norwich, Connecticut",
-  "date": "2026-12-12T22:45:00Z"
-},
-
-{
-  "id": "na3hl_2026121357",
-  "league": "NA3HL",
-  "team": "Peoria Mustangs",
-  "opponent": "St. Louis Jr. Blues",
-  "arena": "Owens Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121358",
-  "league": "NA3HL",
-  "team": "North Iowa Bulls",
-  "opponent": "Minnesota Vulcans",
-  "arena": "Mason City Arena",
-  "city": "Mason City, Iowa",
-  "date": "2026-12-13T00:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121359",
-  "league": "NA3HL",
-  "team": "Long Beach Sharks",
-  "opponent": "Garden State Gamblers",
-  "arena": "Long Beach Municipal Ice Arena",
-  "city": "Long Beach, New York",
-  "date": "2026-12-13T00:45:00Z"
-},
-
-{
-  "id": "na3hl_2026121360",
-  "league": "NA3HL",
-  "team": "Tulsa Oilers",
-  "opponent": "West Texas Wranglers",
-  "arena": "BOK Center",
-  "city": "Tulsa, Oklahoma",
-  "date": "2026-12-13T01:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121361",
-  "league": "NA3HL",
-  "team": "Alexandria Blizzard",
-  "opponent": "Willmar WarHawks",
-  "arena": "Runestone Community Center",
-  "city": "Alexandria, Minnesota",
-  "date": "2026-12-13T01:10:00Z"
-},
-
-{
-  "id": "na3hl_2026121362",
-  "league": "NA3HL",
-  "team": "Wisconsin Woodsmen",
-  "opponent": "Fox Cities Forge",
-  "arena": "Tomah Ice Center",
-  "city": "Tomah, Wisconsin",
-  "date": "2026-12-13T01:15:00Z"
-},
-
-{
-  "id": "na3hl_2026121363",
-  "league": "NA3HL",
-  "team": "Granite City Lumberjacks",
-  "opponent": "Minnesota Wilderness",
-  "arena": "Miller Buick GMC Rink",
-  "city": "Sauk Rapids, Minnesota",
-  "date": "2026-12-13T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121364",
-  "league": "NA3HL",
-  "team": "West Bend Power",
-  "opponent": "Rochester Grizzlies",
-  "arena": "Kettle Moraine Ice Center",
-  "city": "West Bend, Wisconsin",
-  "date": "2026-12-13T01:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121365",
-  "league": "NA3HL",
-  "team": "Helena Bighorns",
-  "opponent": "Sheridan Hawks",
-  "arena": "Steed Arena",
-  "city": "Helena, Montana",
-  "date": "2026-12-13T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121366",
-  "league": "NA3HL",
-  "team": "Great Falls Americans",
-  "opponent": "Yellowstone Quake",
-  "arena": "Great Falls Ice Plex",
-  "city": "Great Falls, Montana",
-  "date": "2026-12-13T02:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121367",
-  "league": "NA3HL",
-  "team": "Butte Irish",
-  "opponent": "Badlands Sabres",
-  "arena": "Butte Community Ice Center",
-  "city": "Butte, Montana",
-  "date": "2026-12-13T02:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121368",
-  "league": "NA3HL",
-  "team": "Bozeman Icedogs",
-  "opponent": "Gillette Wild",
-  "arena": "Haynes Pavilion",
-  "city": "Bozeman, Montana",
-  "date": "2026-12-13T02:35:00Z"
-},
-
-{
-  "id": "na3hl_2026121369",
-  "league": "NA3HL",
-  "team": "Pelham Prowlers",
-  "opponent": "Bayou State Rougarou",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-13T15:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121370",
-  "league": "NA3HL",
-  "team": "Long Beach Sharks",
-  "opponent": "Garden State Gamblers",
-  "arena": "Long Beach Municipal Ice Arena",
-  "city": "Long Beach, New York",
-  "date": "2026-12-13T19:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121371",
-  "league": "NA3HL",
-  "team": "Texas Brahmas",
-  "opponent": "Oklahoma City Warriors",
-  "arena": "NYTEX Sports Centre",
-  "city": "North Richland Hills, Texas",
-  "date": "2026-12-13T20:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121372",
-  "league": "NA3HL",
-  "team": "Tulsa Oilers",
-  "opponent": "West Texas Wranglers",
-  "arena": "BOK Center",
-  "city": "Tulsa, Oklahoma",
-  "date": "2026-12-13T22:00:00Z"
-},
-
-{
-  "id": "na3hl_2026121373",
-  "league": "NA3HL",
-  "team": "Louisiana Drillers",
-  "opponent": "Texas RoadRunners",
-  "arena": "Planet Ice Rink",
-  "city": "Lafayette, Louisiana",
-  "date": "2026-12-13T22:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121674",
-  "league": "NA3HL",
-  "team": "Norwich Sea Captains",
-  "opponent": "New Hampshire Jr. Mountain Kings",
-  "arena": "Rosegarden Ice Arena",
-  "city": "Norwich, Connecticut",
-  "date": "2026-12-16T17:15:00Z"
-},
-
-{
-  "id": "na3hl_2026121775",
-  "league": "NA3HL",
-  "team": "Minnesota Wilderness",
-  "opponent": "Willmar WarHawks",
-  "arena": "Hippodrome",
-  "city": "Eveleth, Minnesota",
-  "date": "2026-12-17T01:05:00Z"
-},
-
-{
-  "id": "na3hl_2026121876",
-  "league": "NA3HL",
-  "team": "Garden State Gamblers",
-  "opponent": "New Jersey Titans",
-  "arena": "The Ice Palace",
-  "city": "Brick Township, New Jersey",
-  "date": "2026-12-18T18:30:00Z"
-},
-
-{
-  "id": "na3hl_2026121977",
-  "league": "NA3HL",
-  "team": "Alexandria Blizzard",
-  "opponent": "Granite City Lumberjacks",
-  "arena": "Runestone Community Center",
-  "city": "Alexandria, Minnesota",
-  "date": "2026-12-19T01:10:00Z"
-},
-
 {
   "id": "na3hl_2026123178",
   "league": "NA3HL",
@@ -1957,6 +17,1525 @@
   "arena": "Hippodrome",
   "city": "Eveleth, Minnesota",
   "date": "2026-12-31T23:05:00Z"
+},
+  {
+  "id": "na3hl_2027010201",
+  "league": "NA3HL",
+  "team": "Norwich Sea Captains",
+  "opponent": "Long Beach Sharks",
+  "arena": "Rosegarden Ice Arena",
+  "city": "Norwich, Connecticut",
+  "date": "2027-01-02T22:45:00Z"
+},
+
+{
+  "id": "na3hl_2027010202",
+  "league": "NA3HL",
+  "team": "St. Louis Jr. Blues",
+  "opponent": "West Bend Power",
+  "arena": "Affton Ice Rink",
+  "city": "Affton, Missouri",
+  "date": "2027-01-02T23:45:00Z"
+},
+
+{
+  "id": "na3hl_2027010303",
+  "league": "NA3HL",
+  "team": "Fox Cities Forge",
+  "opponent": "Rochester Grizzlies",
+  "arena": "Appleton Family Ice Center",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-01-03T01:00:00Z"
+},
+
+{
+  "id": "na3hl_2027010304",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-03T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027010305",
+  "league": "NA3HL",
+  "team": "Willmar WarHawks",
+  "opponent": "North Iowa Bulls",
+  "arena": "Willmar Civic Center Arena",
+  "city": "Willmar, Minnesota",
+  "date": "2027-01-03T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027010306",
+  "league": "NA3HL",
+  "team": "Wausau Cyclones",
+  "opponent": "Wisconsin Woodsmen",
+  "arena": "Marathon Park",
+  "city": "Wausau, Wisconsin",
+  "date": "2027-01-03T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027010307",
+  "league": "NA3HL",
+  "team": "Granite City Lumberjacks",
+  "opponent": "Alexandria Blizzard",
+  "arena": "Miller Buick GMC Rink",
+  "city": "Sauk Rapids, Minnesota",
+  "date": "2027-01-03T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010308",
+  "league": "NA3HL",
+  "team": "Long Beach Sharks",
+  "opponent": "Norwich Sea Captains",
+  "arena": "Long Beach Municipal Ice Arena",
+  "city": "Long Beach, New York",
+  "date": "2027-01-03T19:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010309",
+  "league": "NA3HL",
+  "team": "St. Louis Jr. Blues",
+  "opponent": "West Bend Power",
+  "arena": "Affton Ice Rink",
+  "city": "Affton, Missouri",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "na3hl_2027010610",
+  "league": "NA3HL",
+  "team": "New Jersey Titans",
+  "opponent": "Garden State Gamblers",
+  "arena": "Middletown Sports Complex",
+  "city": "Middletown Township, New Jersey",
+  "date": "2027-01-06T23:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010811",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "Long Beach Sharks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-08T20:20:00Z"
+},
+
+{
+  "id": "na3hl_2027010912",
+  "league": "NA3HL",
+  "team": "Peoria Mustangs",
+  "opponent": "Fox Cities Forge",
+  "arena": "Owens Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-09T01:00:00Z"
+},
+
+{
+  "id": "na3hl_2027010913",
+  "league": "NA3HL",
+  "team": "Tulsa Oilers",
+  "opponent": "Texas Brahmas",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-01-09T01:00:00Z"
+},
+
+{
+  "id": "na3hl_2027010914",
+  "league": "NA3HL",
+  "team": "Alexandria Blizzard",
+  "opponent": "Minnesota Vulcans",
+  "arena": "Runestone Community Center",
+  "city": "Alexandria, Minnesota",
+  "date": "2027-01-09T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027010915",
+  "league": "NA3HL",
+  "team": "Willmar WarHawks",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Willmar Civic Center Arena",
+  "city": "Willmar, Minnesota",
+  "date": "2027-01-09T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027010916",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Louisiana Drillers",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-09T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027010917",
+  "league": "NA3HL",
+  "team": "Wisconsin Woodsmen",
+  "opponent": "West Bend Power",
+  "arena": "Tomah Ice Center",
+  "city": "Tomah, Wisconsin",
+  "date": "2027-01-09T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027010918",
+  "league": "NA3HL",
+  "team": "Granite City Lumberjacks",
+  "opponent": "North Iowa Bulls",
+  "arena": "Miller Buick GMC Rink",
+  "city": "Sauk Rapids, Minnesota",
+  "date": "2027-01-09T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010919",
+  "league": "NA3HL",
+  "team": "Gillette Wild",
+  "opponent": "Badlands Sabres",
+  "arena": "Spirit Hall Ice Arena",
+  "city": "Gillette, Wyoming",
+  "date": "2027-01-09T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027010920",
+  "league": "NA3HL",
+  "team": "Great Falls Americans",
+  "opponent": "Bozeman Icedogs",
+  "arena": "Great Falls Ice Plex",
+  "city": "Great Falls, Montana",
+  "date": "2027-01-09T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027010921",
+  "league": "NA3HL",
+  "team": "Yellowstone Quake",
+  "opponent": "Butte Irish",
+  "arena": "Riley Arena",
+  "city": "Cody, Wyoming",
+  "date": "2027-01-09T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010922",
+  "league": "NA3HL",
+  "team": "Sheridan Hawks",
+  "opponent": "Helena Bighorns",
+  "arena": "Whitney Rink in the M&M's Center",
+  "city": "Sheridan, Wyoming",
+  "date": "2027-01-09T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027010923",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Atlanta Capitals",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-09T03:00:00Z"
+},
+
+{
+  "id": "na3hl_2027010924",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-09T03:15:00Z"
+},
+
+{
+  "id": "na3hl_2027010925",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "Long Beach Sharks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-09T19:20:00Z"
+},
+
+{
+  "id": "na3hl_2027010926",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Atlanta Capitals",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-09T19:45:00Z"
+},
+
+{
+  "id": "na3hl_2027010927",
+  "league": "NA3HL",
+  "team": "Tulsa Oilers",
+  "opponent": "Texas Brahmas",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-01-09T22:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011028",
+  "league": "NA3HL",
+  "team": "Peoria Mustangs",
+  "opponent": "Fox Cities Forge",
+  "arena": "Owens Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011029",
+  "league": "NA3HL",
+  "team": "Minnesota Wilderness",
+  "opponent": "Willmar WarHawks",
+  "arena": "Hippodrome",
+  "city": "Eveleth, Minnesota",
+  "date": "2027-01-10T00:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011030",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "Alexandria Blizzard",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-10T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027011031",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-10T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011032",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Louisiana Drillers",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-10T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011033",
+  "league": "NA3HL",
+  "team": "Wisconsin Woodsmen",
+  "opponent": "Rochester Grizzlies",
+  "arena": "Tomah Ice Center",
+  "city": "Tomah, Wisconsin",
+  "date": "2027-01-10T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011034",
+  "league": "NA3HL",
+  "team": "Granite City Lumberjacks",
+  "opponent": "North Iowa Bulls",
+  "arena": "Miller Buick GMC Rink",
+  "city": "Sauk Rapids, Minnesota",
+  "date": "2027-01-10T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011035",
+  "league": "NA3HL",
+  "team": "West Bend Power",
+  "opponent": "Wausau Cyclones",
+  "arena": "Kettle Moraine Ice Center",
+  "city": "West Bend, Wisconsin",
+  "date": "2027-01-10T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011036",
+  "league": "NA3HL",
+  "team": "Badlands Sabres",
+  "opponent": "Gillette Wild",
+  "arena": "Roosevelt Park Ice Arena",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-01-10T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011037",
+  "league": "NA3HL",
+  "team": "Yellowstone Quake",
+  "opponent": "Butte Irish",
+  "arena": "Riley Arena",
+  "city": "Cody, Wyoming",
+  "date": "2027-01-10T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011038",
+  "league": "NA3HL",
+  "team": "Sheridan Hawks",
+  "opponent": "Helena Bighorns",
+  "arena": "Whitney Rink in the M&M's Center",
+  "city": "Sheridan, Wyoming",
+  "date": "2027-01-10T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011039",
+  "league": "NA3HL",
+  "team": "Bozeman Icedogs",
+  "opponent": "Great Falls Americans",
+  "arena": "Haynes Pavilion",
+  "city": "Bozeman, Montana",
+  "date": "2027-01-10T02:35:00Z"
+},
+
+{
+  "id": "na3hl_2027011040",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Louisiana Drillers",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-10T18:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011041",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-10T20:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011042",
+  "league": "NA3HL",
+  "team": "St. Louis Jr. Blues",
+  "opponent": "Fox Cities Forge",
+  "arena": "Affton Ice Rink",
+  "city": "Affton, Missouri",
+  "date": "2027-01-10T20:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011343",
+  "league": "NA3HL",
+  "team": "Garden State Gamblers",
+  "opponent": "New Jersey Titans",
+  "arena": "The Ice Palace",
+  "city": "Brick Township, New Jersey",
+  "date": "2027-01-13T18:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011344",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-13T20:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011345",
+  "league": "NA3HL",
+  "team": "Oklahoma City Warriors",
+  "opponent": "Texas Brahmas",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-01-13T20:45:00Z"
+},
+
+{
+  "id": "na3hl_2027011446",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-14T20:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011447",
+  "league": "NA3HL",
+  "team": "Oklahoma City Warriors",
+  "opponent": "Texas Brahmas",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-01-14T20:45:00Z"
+},
+
+{
+  "id": "na3hl_2027011548",
+  "league": "NA3HL",
+  "team": "Garden State Gamblers",
+  "opponent": "Norwich Sea Captains",
+  "arena": "The Ice Palace",
+  "city": "Brick Township, New Jersey",
+  "date": "2027-01-15T19:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011549",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Pelham Prowlers",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-15T19:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011550",
+  "league": "NA3HL",
+  "team": "New Jersey Titans",
+  "opponent": "Long Beach Sharks",
+  "arena": "Middletown Sports Complex",
+  "city": "Middletown Township, New Jersey",
+  "date": "2027-01-15T20:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011551",
+  "league": "NA3HL",
+  "team": "Louisiana Drillers",
+  "opponent": "Austin Ice Bats",
+  "arena": "Planet Ice Rink",
+  "city": "Lafayette, Louisiana",
+  "date": "2027-01-15T22:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011652",
+  "league": "NA3HL",
+  "team": "Rochester Grizzlies",
+  "opponent": "St. Louis Jr. Blues",
+  "arena": "Rochester Recreation Center",
+  "city": "Rochester, Minnesota",
+  "date": "2027-01-16T01:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011653",
+  "league": "NA3HL",
+  "team": "North Iowa Bulls",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Mason City Arena",
+  "city": "Mason City, Iowa",
+  "date": "2027-01-16T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027011654",
+  "league": "NA3HL",
+  "team": "Wausau Cyclones",
+  "opponent": "West Bend Power",
+  "arena": "Marathon Park",
+  "city": "Wausau, Wisconsin",
+  "date": "2027-01-16T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027011655",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "Willmar WarHawks",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-16T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027011656",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Atlanta Capitals",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-16T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011657",
+  "league": "NA3HL",
+  "team": "New Mexico Ice Wolves",
+  "opponent": "Tulsa Oilers",
+  "arena": "Outpost Ice Arena",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-01-16T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011658",
+  "league": "NA3HL",
+  "team": "Fox Cities Forge",
+  "opponent": "Peoria Mustangs",
+  "arena": "Appleton Family Ice Center",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-01-16T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011659",
+  "league": "NA3HL",
+  "team": "Helena Bighorns",
+  "opponent": "Butte Irish",
+  "arena": "Steed Arena",
+  "city": "Helena, Montana",
+  "date": "2027-01-16T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011660",
+  "league": "NA3HL",
+  "team": "Badlands Sabres",
+  "opponent": "Yellowstone Quake",
+  "arena": "Roosevelt Park Ice Arena",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-01-16T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011661",
+  "league": "NA3HL",
+  "team": "Gillette Wild",
+  "opponent": "Sheridan Hawks",
+  "arena": "Spirit Hall Ice Arena",
+  "city": "Gillette, Wyoming",
+  "date": "2027-01-16T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011662",
+  "league": "NA3HL",
+  "team": "Phoenix Inferno",
+  "opponent": "West Texas Wranglers",
+  "arena": "Fire 'n' Ice Arena",
+  "city": "Phoenix, Arizona",
+  "date": "2027-01-16T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011663",
+  "league": "NA3HL",
+  "team": "Bozeman Icedogs",
+  "opponent": "Great Falls Americans",
+  "arena": "Haynes Pavilion",
+  "city": "Bozeman, Montana",
+  "date": "2027-01-16T02:35:00Z"
+},
+
+{
+  "id": "na3hl_2027011664",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Pelham Prowlers",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-16T19:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011665",
+  "league": "NA3HL",
+  "team": "Louisiana Drillers",
+  "opponent": "Austin Ice Bats",
+  "arena": "Planet Ice Rink",
+  "city": "Lafayette, Louisiana",
+  "date": "2027-01-16T22:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011666",
+  "league": "NA3HL",
+  "team": "Norwich Sea Captains",
+  "opponent": "Garden State Gamblers",
+  "arena": "Rosegarden Ice Arena",
+  "city": "Norwich, Connecticut",
+  "date": "2027-01-16T22:45:00Z"
+},
+
+{
+  "id": "na3hl_2027011767",
+  "league": "NA3HL",
+  "team": "Rochester Grizzlies",
+  "opponent": "St. Louis Jr. Blues",
+  "arena": "Rochester Recreation Center",
+  "city": "Rochester, Minnesota",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011768",
+  "league": "NA3HL",
+  "team": "New Jersey Titans",
+  "opponent": "Long Beach Sharks",
+  "arena": "Middletown Sports Complex",
+  "city": "Middletown Township, New Jersey",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011769",
+  "league": "NA3HL",
+  "team": "North Iowa Bulls",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Mason City Arena",
+  "city": "Mason City, Iowa",
+  "date": "2027-01-17T00:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011770",
+  "league": "NA3HL",
+  "team": "Fox Cities Forge",
+  "opponent": "Peoria Mustangs",
+  "arena": "Appleton Family Ice Center",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-01-17T01:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011771",
+  "league": "NA3HL",
+  "team": "Alexandria Blizzard",
+  "opponent": "Minnesota Vulcans",
+  "arena": "Runestone Community Center",
+  "city": "Alexandria, Minnesota",
+  "date": "2027-01-17T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027011772",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Atlanta Capitals",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-17T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011773",
+  "league": "NA3HL",
+  "team": "Wisconsin Woodsmen",
+  "opponent": "West Bend Power",
+  "arena": "Tomah Ice Center",
+  "city": "Tomah, Wisconsin",
+  "date": "2027-01-17T01:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011774",
+  "league": "NA3HL",
+  "team": "New Mexico Ice Wolves",
+  "opponent": "Tulsa Oilers",
+  "arena": "Outpost Ice Arena",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-01-17T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011775",
+  "league": "NA3HL",
+  "team": "Helena Bighorns",
+  "opponent": "Bozeman Icedogs",
+  "arena": "Steed Arena",
+  "city": "Helena, Montana",
+  "date": "2027-01-17T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011776",
+  "league": "NA3HL",
+  "team": "Great Falls Americans",
+  "opponent": "Butte Irish",
+  "arena": "Great Falls Ice Plex",
+  "city": "Great Falls, Montana",
+  "date": "2027-01-17T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011777",
+  "league": "NA3HL",
+  "team": "Badlands Sabres",
+  "opponent": "Yellowstone Quake",
+  "arena": "Roosevelt Park Ice Arena",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-01-17T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027011778",
+  "league": "NA3HL",
+  "team": "Sheridan Hawks",
+  "opponent": "Gillette Wild",
+  "arena": "Whitney Rink in the M&M's Center",
+  "city": "Sheridan, Wyoming",
+  "date": "2027-01-17T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027011779",
+  "league": "NA3HL",
+  "team": "Texas RoadRunners",
+  "opponent": "Atlanta Capitals",
+  "arena": "Spirit Ice Arena",
+  "city": "College Station, Texas",
+  "date": "2027-01-17T18:15:00Z"
+},
+
+{
+  "id": "na3hl_2027011780",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Pelham Prowlers",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-17T20:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011781",
+  "league": "NA3HL",
+  "team": "New Mexico Ice Wolves",
+  "opponent": "Tulsa Oilers",
+  "arena": "Outpost Ice Arena",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-01-17T21:00:00Z"
+},
+
+{
+  "id": "na3hl_2027011782",
+  "league": "NA3HL",
+  "team": "Louisiana Drillers",
+  "opponent": "Austin Ice Bats",
+  "arena": "Planet Ice Rink",
+  "city": "Lafayette, Louisiana",
+  "date": "2027-01-17T22:05:00Z"
+},
+
+{
+  "id": "na3hl_2027012083",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "Norwich Sea Captains",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-20T17:00:00Z"
+},
+
+{
+  "id": "na3hl_2027012084",
+  "league": "NA3HL",
+  "team": "New Jersey Titans",
+  "opponent": "Garden State Gamblers",
+  "arena": "Middletown Sports Complex",
+  "city": "Middletown Township, New Jersey",
+  "date": "2027-01-20T18:00:00Z"
+},
+
+{
+  "id": "na3hl_2027012285",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Atlanta Capitals",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-22T02:15:00Z"
+},
+
+{
+  "id": "na3hl_2027012386",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "New Jersey Titans",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "na3hl_2027012387",
+  "league": "NA3HL",
+  "team": "Minnesota Wilderness",
+  "opponent": "Alexandria Blizzard",
+  "arena": "Hippodrome",
+  "city": "Eveleth, Minnesota",
+  "date": "2027-01-23T01:05:00Z"
+},
+
+{
+  "id": "na3hl_2027012388",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "Granite City Lumberjacks",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-23T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027012389",
+  "league": "NA3HL",
+  "team": "Wausau Cyclones",
+  "opponent": "Peoria Mustangs",
+  "arena": "Marathon Park",
+  "city": "Wausau, Wisconsin",
+  "date": "2027-01-23T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027012390",
+  "league": "NA3HL",
+  "team": "North Iowa Bulls",
+  "opponent": "Willmar WarHawks",
+  "arena": "Mason City Arena",
+  "city": "Mason City, Iowa",
+  "date": "2027-01-23T01:10:00Z"
+},
+
+{
+  "id": "na3hl_2027012391",
+  "league": "NA3HL",
+  "team": "West Texas Wranglers",
+  "opponent": "New Mexico Ice Wolves",
+  "arena": "Ice Ranch",
+  "city": "Amarillo, Texas",
+  "date": "2027-01-23T01:14:00Z"
+},
+
+{
+  "id": "na3hl_2027012392",
+  "league": "NA3HL",
+  "team": "Fox Cities Forge",
+  "opponent": "Rochester Grizzlies",
+  "arena": "Appleton Family Ice Center",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-01-23T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027012393",
+  "league": "NA3HL",
+  "team": "West Bend Power",
+  "opponent": "St. Louis Jr. Blues",
+  "arena": "Kettle Moraine Ice Center",
+  "city": "West Bend, Wisconsin",
+  "date": "2027-01-23T01:30:00Z"
+},
+
+{
+  "id": "na3hl_2027012394",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-23T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027012395",
+  "league": "NA3HL",
+  "team": "Helena Bighorns",
+  "opponent": "Gillette Wild",
+  "arena": "Steed Arena",
+  "city": "Helena, Montana",
+  "date": "2027-01-23T02:05:00Z"
+},
+
+{
+  "id": "na3hl_2027012396",
+  "league": "NA3HL",
+  "team": "Butte Irish",
+  "opponent": "Yellowstone Quake",
+  "arena": "Butte Community Ice Center",
+  "city": "Butte, Montana",
+  "date": "2027-01-23T02:30:00Z"
+},
+
+{
+  "id": "na3hl_2027012397",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Atlanta Capitals",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-23T03:00:00Z"
+},
+
+{
+  "id": "na3hl_2027012398",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "New Jersey Titans",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-23T23:00:00Z"
+},
+
+{
+  "id": "na3hl_2027012499",
+  "league": "NA3HL",
+  "team": "Rochester Grizzlies",
+  "opponent": "Wisconsin Woodsmen",
+  "arena": "Rochester Recreation Center",
+  "city": "Rochester, Minnesota",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "na3hl_20270124100",
+  "league": "NA3HL",
+  "team": "Minnesota Wilderness",
+  "opponent": "Alexandria Blizzard",
+  "arena": "Hippodrome",
+  "city": "Eveleth, Minnesota",
+  "date": "2027-01-24T00:05:00Z"
+},
+
+{
+  "id": "na3hl_20270124101",
+  "league": "NA3HL",
+  "team": "Long Beach Sharks",
+  "opponent": "Norwich Sea Captains",
+  "arena": "Long Beach Municipal Ice Arena",
+  "city": "Long Beach, New York",
+  "date": "2027-01-24T00:45:00Z"
+},
+
+{
+  "id": "na3hl_20270124102",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "North Iowa Bulls",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-24T01:10:00Z"
+},
+
+{
+  "id": "na3hl_20270124103",
+  "league": "NA3HL",
+  "team": "Wausau Cyclones",
+  "opponent": "Peoria Mustangs",
+  "arena": "Marathon Park",
+  "city": "Wausau, Wisconsin",
+  "date": "2027-01-24T01:10:00Z"
+},
+
+{
+  "id": "na3hl_20270124104",
+  "league": "NA3HL",
+  "team": "West Texas Wranglers",
+  "opponent": "New Mexico Ice Wolves",
+  "arena": "Ice Ranch",
+  "city": "Amarillo, Texas",
+  "date": "2027-01-24T01:14:00Z"
+},
+
+{
+  "id": "na3hl_20270124105",
+  "league": "NA3HL",
+  "team": "West Bend Power",
+  "opponent": "St. Louis Jr. Blues",
+  "arena": "Kettle Moraine Ice Center",
+  "city": "West Bend, Wisconsin",
+  "date": "2027-01-24T01:30:00Z"
+},
+
+{
+  "id": "na3hl_20270124106",
+  "league": "NA3HL",
+  "team": "Granite City Lumberjacks",
+  "opponent": "Willmar WarHawks",
+  "arena": "Miller Buick GMC Rink",
+  "city": "Sauk Rapids, Minnesota",
+  "date": "2027-01-24T01:30:00Z"
+},
+
+{
+  "id": "na3hl_20270124107",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-24T01:35:00Z"
+},
+
+{
+  "id": "na3hl_20270124108",
+  "league": "NA3HL",
+  "team": "Great Falls Americans",
+  "opponent": "Badlands Sabres",
+  "arena": "Great Falls Ice Plex",
+  "city": "Great Falls, Montana",
+  "date": "2027-01-24T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270124109",
+  "league": "NA3HL",
+  "team": "Helena Bighorns",
+  "opponent": "Yellowstone Quake",
+  "arena": "Steed Arena",
+  "city": "Helena, Montana",
+  "date": "2027-01-24T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270124110",
+  "league": "NA3HL",
+  "team": "Butte Irish",
+  "opponent": "Gillette Wild",
+  "arena": "Butte Community Ice Center",
+  "city": "Butte, Montana",
+  "date": "2027-01-24T02:30:00Z"
+},
+
+{
+  "id": "na3hl_20270124111",
+  "league": "NA3HL",
+  "team": "West Texas Wranglers",
+  "opponent": "New Mexico Ice Wolves",
+  "arena": "Ice Ranch",
+  "city": "Amarillo, Texas",
+  "date": "2027-01-24T18:00:00Z"
+},
+
+{
+  "id": "na3hl_20270124112",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-24T18:35:00Z"
+},
+
+{
+  "id": "na3hl_20270124113",
+  "league": "NA3HL",
+  "team": "Long Beach Sharks",
+  "opponent": "Norwich Sea Captains",
+  "arena": "Long Beach Municipal Ice Arena",
+  "city": "Long Beach, New York",
+  "date": "2027-01-24T19:30:00Z"
+},
+
+{
+  "id": "na3hl_20270125114",
+  "league": "NA3HL",
+  "team": "Bozeman Icedogs",
+  "opponent": "Badlands Sabres",
+  "arena": "Haynes Pavilion",
+  "city": "Bozeman, Montana",
+  "date": "2027-01-25T00:15:00Z"
+},
+
+{
+  "id": "na3hl_20270125115",
+  "league": "NA3HL",
+  "team": "Garden State Gamblers",
+  "opponent": "New Jersey Titans",
+  "arena": "The Ice Palace",
+  "city": "Brick Township, New Jersey",
+  "date": "2027-01-25T16:00:00Z"
+},
+
+{
+  "id": "na3hl_20270126116",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Louisiana Drillers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-26T18:30:00Z"
+},
+
+{
+  "id": "na3hl_20270127117",
+  "league": "NA3HL",
+  "team": "Long Beach Sharks",
+  "opponent": "Garden State Gamblers",
+  "arena": "Long Beach Municipal Ice Arena",
+  "city": "Long Beach, New York",
+  "date": "2027-01-27T17:00:00Z"
+},
+
+{
+  "id": "na3hl_20270127118",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Louisiana Drillers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-27T20:15:00Z"
+},
+
+{
+  "id": "na3hl_20270128119",
+  "league": "NA3HL",
+  "team": "Pelham Prowlers",
+  "opponent": "Louisiana Drillers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-28T18:30:00Z"
+},
+
+{
+  "id": "na3hl_20270128120",
+  "league": "NA3HL",
+  "team": "Oklahoma City Warriors",
+  "opponent": "West Texas Wranglers",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-01-28T20:45:00Z"
+},
+
+{
+  "id": "na3hl_20270129121",
+  "league": "NA3HL",
+  "team": "Norwich Sea Captains",
+  "opponent": "New Hampshire Jr. Mountain Kings",
+  "arena": "Rosegarden Ice Arena",
+  "city": "Norwich, Connecticut",
+  "date": "2027-01-29T17:15:00Z"
+},
+
+{
+  "id": "na3hl_20270129122",
+  "league": "NA3HL",
+  "team": "Garden State Gamblers",
+  "opponent": "New Jersey Titans",
+  "arena": "The Ice Palace",
+  "city": "Brick Township, New Jersey",
+  "date": "2027-01-29T19:00:00Z"
+},
+
+{
+  "id": "na3hl_20270129123",
+  "league": "NA3HL",
+  "team": "Oklahoma City Warriors",
+  "opponent": "West Texas Wranglers",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-01-29T20:45:00Z"
+},
+
+{
+  "id": "na3hl_20270130124",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Atlanta Capitals",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-30T01:00:00Z"
+},
+
+{
+  "id": "na3hl_20270130125",
+  "league": "NA3HL",
+  "team": "Rochester Grizzlies",
+  "opponent": "Peoria Mustangs",
+  "arena": "Rochester Recreation Center",
+  "city": "Rochester, Minnesota",
+  "date": "2027-01-30T01:00:00Z"
+},
+
+{
+  "id": "na3hl_20270130126",
+  "league": "NA3HL",
+  "team": "Tulsa Oilers",
+  "opponent": "Texas Brahmas",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-01-30T01:00:00Z"
+},
+
+{
+  "id": "na3hl_20270130127",
+  "league": "NA3HL",
+  "team": "Alexandria Blizzard",
+  "opponent": "Granite City Lumberjacks",
+  "arena": "Runestone Community Center",
+  "city": "Alexandria, Minnesota",
+  "date": "2027-01-30T01:10:00Z"
+},
+
+{
+  "id": "na3hl_20270130128",
+  "league": "NA3HL",
+  "team": "Willmar WarHawks",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Willmar Civic Center Arena",
+  "city": "Willmar, Minnesota",
+  "date": "2027-01-30T01:10:00Z"
+},
+
+{
+  "id": "na3hl_20270130129",
+  "league": "NA3HL",
+  "team": "Minnesota Vulcans",
+  "opponent": "North Iowa Bulls",
+  "arena": "Fogerty Ice Arena",
+  "city": "Blaine, Minnesota",
+  "date": "2027-01-30T01:10:00Z"
+},
+
+{
+  "id": "na3hl_20270130130",
+  "league": "NA3HL",
+  "team": "West Bend Power",
+  "opponent": "Wausau Cyclones",
+  "arena": "Kettle Moraine Ice Center",
+  "city": "West Bend, Wisconsin",
+  "date": "2027-01-30T01:30:00Z"
+},
+
+{
+  "id": "na3hl_20270130131",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-30T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270130132",
+  "league": "NA3HL",
+  "team": "Badlands Sabres",
+  "opponent": "Bozeman Icedogs",
+  "arena": "Roosevelt Park Ice Arena",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-01-30T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270130133",
+  "league": "NA3HL",
+  "team": "Gillette Wild",
+  "opponent": "Butte Irish",
+  "arena": "Spirit Hall Ice Arena",
+  "city": "Gillette, Wyoming",
+  "date": "2027-01-30T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270130134",
+  "league": "NA3HL",
+  "team": "Great Falls Americans",
+  "opponent": "Helena Bighorns",
+  "arena": "Great Falls Ice Plex",
+  "city": "Great Falls, Montana",
+  "date": "2027-01-30T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270130135",
+  "league": "NA3HL",
+  "team": "Yellowstone Quake",
+  "opponent": "Sheridan Hawks",
+  "arena": "Riley Arena",
+  "city": "Cody, Wyoming",
+  "date": "2027-01-30T02:30:00Z"
+},
+
+{
+  "id": "na3hl_20270130136",
+  "league": "NA3HL",
+  "team": "Tulsa Oilers",
+  "opponent": "Texas Brahmas",
+  "arena": "BOK Center",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-01-30T22:00:00Z"
+},
+
+{
+  "id": "na3hl_20270130137",
+  "league": "NA3HL",
+  "team": "New Hampshire Jr. Mountain Kings",
+  "opponent": "Norwich Sea Captains",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-01-30T23:00:00Z"
+},
+
+{
+  "id": "na3hl_20270130138",
+  "league": "NA3HL",
+  "team": "St. Louis Jr. Blues",
+  "opponent": "Fox Cities Forge",
+  "arena": "Affton Ice Rink",
+  "city": "Affton, Missouri",
+  "date": "2027-01-30T23:45:00Z"
+},
+
+{
+  "id": "na3hl_20270131139",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Atlanta Capitals",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "na3hl_20270131140",
+  "league": "NA3HL",
+  "team": "Rochester Grizzlies",
+  "opponent": "Peoria Mustangs",
+  "arena": "Rochester Recreation Center",
+  "city": "Rochester, Minnesota",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "na3hl_20270131141",
+  "league": "NA3HL",
+  "team": "Minnesota Wilderness",
+  "opponent": "Willmar WarHawks",
+  "arena": "Hippodrome",
+  "city": "Eveleth, Minnesota",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "na3hl_20270131142",
+  "league": "NA3HL",
+  "team": "North Iowa Bulls",
+  "opponent": "Minnesota Vulcans",
+  "arena": "Mason City Arena",
+  "city": "Mason City, Iowa",
+  "date": "2027-01-31T00:30:00Z"
+},
+
+{
+  "id": "na3hl_20270131143",
+  "league": "NA3HL",
+  "team": "Granite City Lumberjacks",
+  "opponent": "Alexandria Blizzard",
+  "arena": "Miller Buick GMC Rink",
+  "city": "Sauk Rapids, Minnesota",
+  "date": "2027-01-31T01:30:00Z"
+},
+
+{
+  "id": "na3hl_20270131144",
+  "league": "NA3HL",
+  "team": "West Bend Power",
+  "opponent": "Wisconsin Woodsmen",
+  "arena": "Kettle Moraine Ice Center",
+  "city": "West Bend, Wisconsin",
+  "date": "2027-01-31T01:30:00Z"
+},
+
+{
+  "id": "na3hl_20270131145",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-31T01:35:00Z"
+},
+
+{
+  "id": "na3hl_20270131146",
+  "league": "NA3HL",
+  "team": "Badlands Sabres",
+  "opponent": "Bozeman Icedogs",
+  "arena": "Roosevelt Park Ice Arena",
+  "city": "Rapid City, South Dakota",
+  "date": "2027-01-31T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270131147",
+  "league": "NA3HL",
+  "team": "Gillette Wild",
+  "opponent": "Butte Irish",
+  "arena": "Spirit Hall Ice Arena",
+  "city": "Gillette, Wyoming",
+  "date": "2027-01-31T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270131148",
+  "league": "NA3HL",
+  "team": "Helena Bighorns",
+  "opponent": "Great Falls Americans",
+  "arena": "Steed Arena",
+  "city": "Helena, Montana",
+  "date": "2027-01-31T02:05:00Z"
+},
+
+{
+  "id": "na3hl_20270131149",
+  "league": "NA3HL",
+  "team": "Yellowstone Quake",
+  "opponent": "Sheridan Hawks",
+  "arena": "Riley Arena",
+  "city": "Cody, Wyoming",
+  "date": "2027-01-31T02:30:00Z"
+},
+
+{
+  "id": "na3hl_20270131150",
+  "league": "NA3HL",
+  "team": "Austin Ice Bats",
+  "opponent": "Texas RoadRunners",
+  "arena": "The Crossover",
+  "city": "Leander, Texas",
+  "date": "2027-01-31T18:35:00Z"
+},
+
+{
+  "id": "na3hl_20270131151",
+  "league": "NA3HL",
+  "team": "Bayou State Rougarou",
+  "opponent": "Atlanta Capitals",
+  "arena": "Monroe Civic Center",
+  "city": "Monroe, Louisiana",
+  "date": "2027-01-31T20:00:00Z"
+},
+
+{
+  "id": "na3hl_20270131152",
+  "league": "NA3HL",
+  "team": "St. Louis Jr. Blues",
+  "opponent": "Fox Cities Forge",
+  "arena": "Affton Ice Rink",
+  "city": "Affton, Missouri",
+  "date": "2027-01-31T20:00:00Z"
 }
 
   
