@@ -4425,6 +4425,835 @@
   "arena": "Sullivan Arena",
   "city": "Anchorage, Alaska",
   "date": "2027-03-28T03:00:00Z"
+},
+  {
+  "id": "nahl_2027040201",
+  "league": "NAHL",
+  "team": "St. Cloud Norsemen",
+  "opponent": "Watertown Shamrocks",
+  "arena": "St. Cloud Municipal Athletic Complex",
+  "city": "St. Cloud, Minnesota",
+  "date": "2027-04-02T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027040202",
+  "league": "NAHL",
+  "team": "New Hampshire Mountain Kings",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-04-02T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040203",
+  "league": "NAHL",
+  "team": "Elmira Aviators",
+  "opponent": "Maryland Black Bears",
+  "arena": "LeCom Events Center",
+  "city": "Elmira, New York",
+  "date": "2027-04-02T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040204",
+  "league": "NAHL",
+  "team": "Wisconsin Windigo",
+  "opponent": "Minnesota Wilderness",
+  "arena": "The Ponds of Brookfield",
+  "city": "Brookfield, Wisconsin",
+  "date": "2027-04-02T23:15:00Z"
+},
+
+{
+  "id": "nahl_2027040205",
+  "league": "NAHL",
+  "team": "Johnstown Tomahawks",
+  "opponent": "Philadelphia Rebels",
+  "arena": "1st Summit Arena",
+  "city": "Johnstown, Pennsylvania",
+  "date": "2027-04-02T23:30:00Z"
+},
+
+{
+  "id": "nahl_2027040306",
+  "league": "NAHL",
+  "team": "Watertown Shamrocks",
+  "opponent": "Minot Minotauros",
+  "arena": "Prairie Lakes Ice Arena",
+  "city": "Watertown, South Dakota",
+  "date": "2027-04-03T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027040307",
+  "league": "NAHL",
+  "team": "Houston Bulls",
+  "opponent": "Amarillo Wranglers",
+  "arena": "Deep South Ice & Sports Center",
+  "city": "Richmond, Texas",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040308",
+  "league": "NAHL",
+  "team": "Austin Bruins",
+  "opponent": "Bismarck Bobcats",
+  "arena": "Riverside Arena",
+  "city": "Austin, Minnesota",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040309",
+  "league": "NAHL",
+  "team": "Janesville Jets",
+  "opponent": "Springfield Jr. Blues",
+  "arena": "Mercy Health Arena",
+  "city": "Janesville, Wisconsin",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040310",
+  "league": "NAHL",
+  "team": "Corpus Christi IceRays",
+  "opponent": "Shreveport Mudbugs",
+  "arena": "American Bank Center",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040311",
+  "league": "NAHL",
+  "team": "Aberdeen Wings",
+  "opponent": "St. Cloud Norsemen",
+  "arena": "Odde Ice Center",
+  "city": "Aberdeen, South Dakota",
+  "date": "2027-04-03T00:15:00Z"
+},
+
+{
+  "id": "nahl_2027040312",
+  "league": "NAHL",
+  "team": "New Mexico Ice Wolves",
+  "opponent": "El Paso Rhinos",
+  "arena": "Outpost Ice Arena",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-03T00:30:00Z"
+},
+
+{
+  "id": "nahl_2027040313",
+  "league": "NAHL",
+  "team": "Lone Star Brahmas",
+  "opponent": "Oklahoma Warriors",
+  "arena": "NYTEX Sports Centre",
+  "city": "North Richland Hills, Texas",
+  "date": "2027-04-03T00:30:00Z"
+},
+
+{
+  "id": "nahl_2027040314",
+  "league": "NAHL",
+  "team": "Idaho Falls Spud Kings",
+  "opponent": "Billings Cattle Punchers",
+  "arena": "Mountain America Center",
+  "city": "Idaho Falls, Idaho",
+  "date": "2027-04-03T01:05:00Z"
+},
+
+{
+  "id": "nahl_2027040315",
+  "league": "NAHL",
+  "team": "Grand Junction River Hawks",
+  "opponent": "Pueblo Peppers",
+  "arena": "River City Sportplex",
+  "city": "Grand Junction, Colorado",
+  "date": "2027-04-03T01:30:00Z"
+},
+
+{
+  "id": "nahl_2027040316",
+  "league": "NAHL",
+  "team": "Anchorage Wolverines",
+  "opponent": "Fairbanks Ice Dogs",
+  "arena": "Sullivan Arena",
+  "city": "Anchorage, Alaska",
+  "date": "2027-04-03T03:00:00Z"
+},
+
+{
+  "id": "nahl_2027040317",
+  "league": "NAHL",
+  "team": "New Hampshire Mountain Kings",
+  "opponent": "Danbury Hat Tricks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-04-03T22:00:00Z"
+},
+
+{
+  "id": "nahl_2027040318",
+  "league": "NAHL",
+  "team": "Johnstown Tomahawks",
+  "opponent": "Philadelphia Rebels",
+  "arena": "1st Summit Arena",
+  "city": "Johnstown, Pennsylvania",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040319",
+  "league": "NAHL",
+  "team": "Elmira Aviators",
+  "opponent": "Maryland Black Bears",
+  "arena": "LeCom Events Center",
+  "city": "Elmira, New York",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040320",
+  "league": "NAHL",
+  "team": "Northeast Generals",
+  "opponent": "New Jersey Titans",
+  "arena": "Canton Ice House",
+  "city": "Canton, Massachusetts",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040321",
+  "league": "NAHL",
+  "team": "Wisconsin Windigo",
+  "opponent": "Minnesota Wilderness",
+  "arena": "The Ponds of Brookfield",
+  "city": "Brookfield, Wisconsin",
+  "date": "2027-04-03T23:15:00Z"
+},
+
+{
+  "id": "nahl_2027040422",
+  "league": "NAHL",
+  "team": "Watertown Shamrocks",
+  "opponent": "Minot Minotauros",
+  "arena": "Prairie Lakes Ice Arena",
+  "city": "Watertown, South Dakota",
+  "date": "2027-04-04T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027040423",
+  "league": "NAHL",
+  "team": "Janesville Jets",
+  "opponent": "Springfield Jr. Blues",
+  "arena": "Mercy Health Arena",
+  "city": "Janesville, Wisconsin",
+  "date": "2027-04-04T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040424",
+  "league": "NAHL",
+  "team": "Corpus Christi IceRays",
+  "opponent": "Shreveport Mudbugs",
+  "arena": "American Bank Center",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-04-04T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027040425",
+  "league": "NAHL",
+  "team": "Aberdeen Wings",
+  "opponent": "St. Cloud Norsemen",
+  "arena": "Odde Ice Center",
+  "city": "Aberdeen, South Dakota",
+  "date": "2027-04-04T00:15:00Z"
+},
+
+{
+  "id": "nahl_2027040426",
+  "league": "NAHL",
+  "team": "New Mexico Ice Wolves",
+  "opponent": "El Paso Rhinos",
+  "arena": "Outpost Ice Arena",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-04T00:30:00Z"
+},
+
+{
+  "id": "nahl_2027040427",
+  "league": "NAHL",
+  "team": "Lone Star Brahmas",
+  "opponent": "Oklahoma Warriors",
+  "arena": "NYTEX Sports Centre",
+  "city": "North Richland Hills, Texas",
+  "date": "2027-04-04T00:30:00Z"
+},
+
+{
+  "id": "nahl_2027040428",
+  "league": "NAHL",
+  "team": "Idaho Falls Spud Kings",
+  "opponent": "Billings Cattle Punchers",
+  "arena": "Mountain America Center",
+  "city": "Idaho Falls, Idaho",
+  "date": "2027-04-04T01:05:00Z"
+},
+
+{
+  "id": "nahl_2027040429",
+  "league": "NAHL",
+  "team": "Grand Junction River Hawks",
+  "opponent": "Pueblo Peppers",
+  "arena": "River City Sportplex",
+  "city": "Grand Junction, Colorado",
+  "date": "2027-04-04T01:30:00Z"
+},
+
+{
+  "id": "nahl_2027040430",
+  "league": "NAHL",
+  "team": "Anchorage Wolverines",
+  "opponent": "Fairbanks Ice Dogs",
+  "arena": "Sullivan Arena",
+  "city": "Anchorage, Alaska",
+  "date": "2027-04-04T03:00:00Z"
+},
+
+{
+  "id": "nahl_2027040431",
+  "league": "NAHL",
+  "team": "Northeast Generals",
+  "opponent": "New Jersey Titans",
+  "arena": "Canton Ice House",
+  "city": "Canton, Massachusetts",
+  "date": "2027-04-04T18:00:00Z"
+},
+
+{
+  "id": "nahl_2027040932",
+  "league": "NAHL",
+  "team": "New Jersey Titans",
+  "opponent": "Philadelphia Rebels",
+  "arena": "Middletown Sports Complex",
+  "city": "Middletown Township, New Jersey",
+  "date": "2027-04-09T22:30:00Z"
+},
+
+{
+  "id": "nahl_2027040933",
+  "league": "NAHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Elmira Aviators",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040934",
+  "league": "NAHL",
+  "team": "New Hampshire Mountain Kings",
+  "opponent": "Johnstown Tomahawks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027040935",
+  "league": "NAHL",
+  "team": "Maryland Black Bears",
+  "opponent": "Northeast Generals",
+  "arena": "Piney Orchard Ice Arena",
+  "city": "Odenton, Maryland",
+  "date": "2027-04-09T23:00:00Z"
+},
+
+{
+  "id": "nahl_2027041036",
+  "league": "NAHL",
+  "team": "Bismarck Bobcats",
+  "opponent": "Austin Bruins",
+  "arena": "VFW Sports Center",
+  "city": "Bismarck, North Dakota",
+  "date": "2027-04-10T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041037",
+  "league": "NAHL",
+  "team": "Watertown Shamrocks",
+  "opponent": "St. Cloud Norsemen",
+  "arena": "Prairie Lakes Ice Arena",
+  "city": "Watertown, South Dakota",
+  "date": "2027-04-10T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041038",
+  "league": "NAHL",
+  "team": "Oklahoma Warriors",
+  "opponent": "Houston Bulls",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-10T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041039",
+  "league": "NAHL",
+  "team": "Janesville Jets",
+  "opponent": "Minnesota Mallards",
+  "arena": "Mercy Health Arena",
+  "city": "Janesville, Wisconsin",
+  "date": "2027-04-10T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027041040",
+  "league": "NAHL",
+  "team": "Springfield Jr. Blues",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Nelson Center",
+  "city": "Springfield, Illinois",
+  "date": "2027-04-10T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027041041",
+  "league": "NAHL",
+  "team": "Shreveport Mudbugs",
+  "opponent": "Lone Star Brahmas",
+  "arena": "George's Pond",
+  "city": "Shreveport, Louisiana",
+  "date": "2027-04-10T00:11:00Z"
+},
+
+{
+  "id": "nahl_2027041042",
+  "league": "NAHL",
+  "team": "Amarillo Wranglers",
+  "opponent": "Corpus Christi IceRays",
+  "arena": "Budweiser Bull Pen",
+  "city": "Amarillo, Texas",
+  "date": "2027-04-10T00:14:00Z"
+},
+
+{
+  "id": "nahl_2027041043",
+  "league": "NAHL",
+  "team": "Minot Minotauros",
+  "opponent": "Aberdeen Wings",
+  "arena": "Pepsi Rink at Maysa Arena",
+  "city": "Minot, North Dakota",
+  "date": "2027-04-10T00:35:00Z"
+},
+
+{
+  "id": "nahl_2027041044",
+  "league": "NAHL",
+  "team": "Ogden Mustangs",
+  "opponent": "Billings Cattle Punchers",
+  "arena": "The Ice Sheet",
+  "city": "Ogden, Utah",
+  "date": "2027-04-10T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041045",
+  "league": "NAHL",
+  "team": "El Paso Rhinos",
+  "opponent": "New Mexico Ice Wolves",
+  "arena": "El Paso County Coliseum",
+  "city": "El Paso, Texas",
+  "date": "2027-04-10T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041046",
+  "league": "NAHL",
+  "team": "Idaho Falls Spud Kings",
+  "opponent": "Odessa Jackalopes",
+  "arena": "Mountain America Center",
+  "city": "Idaho Falls, Idaho",
+  "date": "2027-04-10T01:05:00Z"
+},
+
+{
+  "id": "nahl_2027041047",
+  "league": "NAHL",
+  "team": "Pueblo Peppers",
+  "opponent": "Grand Junction River Hawks",
+  "arena": "Pueblo Ice Arena",
+  "city": "Pueblo, Colorado",
+  "date": "2027-04-10T01:07:00Z"
+},
+
+{
+  "id": "nahl_2027041048",
+  "league": "NAHL",
+  "team": "Anchorage Wolverines",
+  "opponent": "Wisconsin Windigo",
+  "arena": "Sullivan Arena",
+  "city": "Anchorage, Alaska",
+  "date": "2027-04-10T03:00:00Z"
+},
+
+{
+  "id": "nahl_2027041049",
+  "league": "NAHL",
+  "team": "Fairbanks Ice Dogs",
+  "opponent": "Kenai River Brown Bears",
+  "arena": "Big Dipper Ice Arena",
+  "city": "Fairbanks, Alaska",
+  "date": "2027-04-10T03:30:00Z"
+},
+
+{
+  "id": "nahl_2027041050",
+  "league": "NAHL",
+  "team": "Danbury Hat Tricks",
+  "opponent": "Elmira Aviators",
+  "arena": "Danbury Arena",
+  "city": "Danbury, Connecticut",
+  "date": "2027-04-10T19:00:00Z"
+},
+
+{
+  "id": "nahl_2027041051",
+  "league": "NAHL",
+  "team": "New Hampshire Mountain Kings",
+  "opponent": "Johnstown Tomahawks",
+  "arena": "Delta Dental Arena",
+  "city": "Hooksett, New Hampshire",
+  "date": "2027-04-10T22:00:00Z"
+},
+
+{
+  "id": "nahl_2027041052",
+  "league": "NAHL",
+  "team": "Maryland Black Bears",
+  "opponent": "Northeast Generals",
+  "arena": "Piney Orchard Ice Arena",
+  "city": "Odenton, Maryland",
+  "date": "2027-04-10T22:30:00Z"
+},
+
+{
+  "id": "nahl_2027041053",
+  "league": "NAHL",
+  "team": "Philadelphia Rebels",
+  "opponent": "New Jersey Titans",
+  "arena": "Hollydell Ice Arena",
+  "city": "Sewell, New Jersey",
+  "date": "2027-04-10T23:30:00Z"
+},
+
+{
+  "id": "nahl_2027041054",
+  "league": "NAHL",
+  "team": "St. Cloud Norsemen",
+  "opponent": "Watertown Shamrocks",
+  "arena": "St. Cloud Municipal Athletic Complex",
+  "city": "St. Cloud, Minnesota",
+  "date": "2027-04-10T23:30:00Z"
+},
+
+{
+  "id": "nahl_2027041155",
+  "league": "NAHL",
+  "team": "Bismarck Bobcats",
+  "opponent": "Austin Bruins",
+  "arena": "VFW Sports Center",
+  "city": "Bismarck, North Dakota",
+  "date": "2027-04-11T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041156",
+  "league": "NAHL",
+  "team": "Oklahoma Warriors",
+  "opponent": "Houston Bulls",
+  "arena": "Blazers Ice Centre",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-11T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041157",
+  "league": "NAHL",
+  "team": "Janesville Jets",
+  "opponent": "Minnesota Mallards",
+  "arena": "Mercy Health Arena",
+  "city": "Janesville, Wisconsin",
+  "date": "2027-04-11T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027041158",
+  "league": "NAHL",
+  "team": "Shreveport Mudbugs",
+  "opponent": "Lone Star Brahmas",
+  "arena": "George's Pond",
+  "city": "Shreveport, Louisiana",
+  "date": "2027-04-11T00:11:00Z"
+},
+
+{
+  "id": "nahl_2027041159",
+  "league": "NAHL",
+  "team": "Amarillo Wranglers",
+  "opponent": "Corpus Christi IceRays",
+  "arena": "Budweiser Bull Pen",
+  "city": "Amarillo, Texas",
+  "date": "2027-04-11T00:14:00Z"
+},
+
+{
+  "id": "nahl_2027041160",
+  "league": "NAHL",
+  "team": "Minot Minotauros",
+  "opponent": "Aberdeen Wings",
+  "arena": "Pepsi Rink at Maysa Arena",
+  "city": "Minot, North Dakota",
+  "date": "2027-04-11T00:35:00Z"
+},
+
+{
+  "id": "nahl_2027041161",
+  "league": "NAHL",
+  "team": "Ogden Mustangs",
+  "opponent": "Billings Cattle Punchers",
+  "arena": "The Ice Sheet",
+  "city": "Ogden, Utah",
+  "date": "2027-04-11T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041162",
+  "league": "NAHL",
+  "team": "El Paso Rhinos",
+  "opponent": "New Mexico Ice Wolves",
+  "arena": "El Paso County Coliseum",
+  "city": "El Paso, Texas",
+  "date": "2027-04-11T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041163",
+  "league": "NAHL",
+  "team": "Idaho Falls Spud Kings",
+  "opponent": "Odessa Jackalopes",
+  "arena": "Mountain America Center",
+  "city": "Idaho Falls, Idaho",
+  "date": "2027-04-11T01:05:00Z"
+},
+
+{
+  "id": "nahl_2027041164",
+  "league": "NAHL",
+  "team": "Pueblo Peppers",
+  "opponent": "Grand Junction River Hawks",
+  "arena": "Pueblo Ice Arena",
+  "city": "Pueblo, Colorado",
+  "date": "2027-04-11T01:07:00Z"
+},
+
+{
+  "id": "nahl_2027041165",
+  "league": "NAHL",
+  "team": "Anchorage Wolverines",
+  "opponent": "Wisconsin Windigo",
+  "arena": "Sullivan Arena",
+  "city": "Anchorage, Alaska",
+  "date": "2027-04-11T03:00:00Z"
+},
+
+{
+  "id": "nahl_2027041166",
+  "league": "NAHL",
+  "team": "Fairbanks Ice Dogs",
+  "opponent": "Kenai River Brown Bears",
+  "arena": "Big Dipper Ice Arena",
+  "city": "Fairbanks, Alaska",
+  "date": "2027-04-11T03:30:00Z"
+},
+
+{
+  "id": "nahl_2027041767",
+  "league": "NAHL",
+  "team": "Bismarck Bobcats",
+  "opponent": "Minot Minotauros",
+  "arena": "VFW Sports Center",
+  "city": "Bismarck, North Dakota",
+  "date": "2027-04-17T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041768",
+  "league": "NAHL",
+  "team": "Minnesota Mallards",
+  "opponent": "Minnesota Wilderness",
+  "arena": "Forest Lake Sport Center",
+  "city": "Forest Lake, Minnesota",
+  "date": "2027-04-17T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041769",
+  "league": "NAHL",
+  "team": "Watertown Shamrocks",
+  "opponent": "Aberdeen Wings",
+  "arena": "Prairie Lakes Ice Arena",
+  "city": "Watertown, South Dakota",
+  "date": "2027-04-17T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041770",
+  "league": "NAHL",
+  "team": "St. Cloud Norsemen",
+  "opponent": "Austin Bruins",
+  "arena": "St. Cloud Municipal Athletic Complex",
+  "city": "St. Cloud, Minnesota",
+  "date": "2027-04-17T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041771",
+  "league": "NAHL",
+  "team": "Springfield Jr. Blues",
+  "opponent": "Janesville Jets",
+  "arena": "Nelson Center",
+  "city": "Springfield, Illinois",
+  "date": "2027-04-17T00:05:00Z"
+},
+
+{
+  "id": "nahl_2027041772",
+  "league": "NAHL",
+  "team": "Ogden Mustangs",
+  "opponent": "Pueblo Peppers",
+  "arena": "The Ice Sheet",
+  "city": "Ogden, Utah",
+  "date": "2027-04-17T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041773",
+  "league": "NAHL",
+  "team": "Grand Junction River Hawks",
+  "opponent": "Idaho Falls Spud Kings",
+  "arena": "River City Sportplex",
+  "city": "Grand Junction, Colorado",
+  "date": "2027-04-17T01:30:00Z"
+},
+
+{
+  "id": "nahl_2027041774",
+  "league": "NAHL",
+  "team": "Kenai River Brown Bears",
+  "opponent": "Wisconsin Windigo",
+  "arena": "Soldotna Regional Sports Complex",
+  "city": "Soldotna, Alaska",
+  "date": "2027-04-17T03:30:00Z"
+},
+
+{
+  "id": "nahl_2027041775",
+  "league": "NAHL",
+  "team": "Fairbanks Ice Dogs",
+  "opponent": "Anchorage Wolverines",
+  "arena": "Big Dipper Ice Arena",
+  "city": "Fairbanks, Alaska",
+  "date": "2027-04-17T03:30:00Z"
+},
+
+{
+  "id": "nahl_2027041776",
+  "league": "NAHL",
+  "team": "Austin Bruins",
+  "opponent": "St. Cloud Norsemen",
+  "arena": "Riverside Arena",
+  "city": "Austin, Minnesota",
+  "date": "2027-04-17T23:05:00Z"
+},
+
+{
+  "id": "nahl_2027041877",
+  "league": "NAHL",
+  "team": "Bismarck Bobcats",
+  "opponent": "Minot Minotauros",
+  "arena": "VFW Sports Center",
+  "city": "Bismarck, North Dakota",
+  "date": "2027-04-18T00:00:00Z"
+},
+
+{
+  "id": "nahl_2027041878",
+  "league": "NAHL",
+  "team": "Aberdeen Wings",
+  "opponent": "Watertown Shamrocks",
+  "arena": "Odde Ice Center",
+  "city": "Aberdeen, South Dakota",
+  "date": "2027-04-18T00:15:00Z"
+},
+
+{
+  "id": "nahl_2027041879",
+  "league": "NAHL",
+  "team": "Minnesota Wilderness",
+  "opponent": "Minnesota Mallards",
+  "arena": "Hippodrome",
+  "city": "Eveleth, Minnesota",
+  "date": "2027-04-18T00:15:00Z"
+},
+
+{
+  "id": "nahl_2027041880",
+  "league": "NAHL",
+  "team": "Ogden Mustangs",
+  "opponent": "Pueblo Peppers",
+  "arena": "The Ice Sheet",
+  "city": "Ogden, Utah",
+  "date": "2027-04-18T01:00:00Z"
+},
+
+{
+  "id": "nahl_2027041881",
+  "league": "NAHL",
+  "team": "Grand Junction River Hawks",
+  "opponent": "Idaho Falls Spud Kings",
+  "arena": "River City Sportplex",
+  "city": "Grand Junction, Colorado",
+  "date": "2027-04-18T01:30:00Z"
+},
+
+{
+  "id": "nahl_2027041882",
+  "league": "NAHL",
+  "team": "Kenai River Brown Bears",
+  "opponent": "Wisconsin Windigo",
+  "arena": "Soldotna Regional Sports Complex",
+  "city": "Soldotna, Alaska",
+  "date": "2027-04-18T03:30:00Z"
+},
+
+{
+  "id": "nahl_2027041883",
+  "league": "NAHL",
+  "team": "Fairbanks Ice Dogs",
+  "opponent": "Anchorage Wolverines",
+  "arena": "Big Dipper Ice Arena",
+  "city": "Fairbanks, Alaska",
+  "date": "2027-04-18T03:30:00Z"
 }
 
   
