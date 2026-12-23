@@ -2756,6 +2756,15 @@
   "city": "North Bay, Ontario",
   "date": "2027-01-17T19:00:00Z"
 },
+  {
+  "id": "qmjhl_2027011701",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Centre d'Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-17T20:00:00Z"
+},
 
 {
   "id": "ohl_2027011766",
