@@ -1,923 +1,4 @@
 [
-  {
-    "id": "nl_2026111101",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "SC Bern",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-11-11T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111102",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-11T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111203",
-    "league": "NL",
-    "team": "EHC Biel-Bienne",
-    "opponent": "ZSC Lions",
-    "arena": "Tissot Arena",
-    "city": "Biel/Bienne, Switzerland",
-    "date": "2026-11-12T19:00:00Z"
-  },
-  
-  {
-    "id": "nl_2026111304",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-11-13T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111305",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-11-13T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111306",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "SCL Tigers",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-11-13T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111307",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-13T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111408",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "HC Davos",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111409",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "EHC Kloten",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111410",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "SC Bern",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111411",
-    "league": "NL",
-    "team": "SC Rapperswil-Jona Lakers",
-    "opponent": "HC Lugano",
-    "arena": "St. Galler Kantonalbank Arena",
-    "city": "Rapperswil-Jona, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111412",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111413",
-    "league": "NL",
-    "team": "ZSC Lions",
-    "opponent": "EV Zug",
-    "arena": "Swiss Life Arena",
-    "city": "Zürich, Switzerland",
-    "date": "2026-11-14T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111514",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "Genève-Servette HC",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-11-15T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111515",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "Lausanne HC",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-11-15T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111816",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "HC Ajoie",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026111917",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "ZSC Lions",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-11-19T19:00:00Z"
-  },
-  
-  {
-    "id": "nl_2026112018",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "EHC Kloten",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-11-20T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112019",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-11-20T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112020",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "HC Ajoie",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-11-20T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112021",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-11-20T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112022",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "Genève-Servette HC",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-20T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112123",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-11-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112124",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "EV Zug",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-11-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112125",
-    "league": "NL",
-    "team": "EHC Biel-Bienne",
-    "opponent": "SC Bern",
-    "arena": "Tissot Arena",
-    "city": "Biel/Bienne, Switzerland",
-    "date": "2026-11-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112126",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "HC Davos",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-11-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112127",
-    "league": "NL",
-    "team": "ZSC Lions",
-    "opponent": "HC Lugano",
-    "arena": "Swiss Life Arena",
-    "city": "Zürich, Switzerland",
-    "date": "2026-11-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112228",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "Lausanne HC",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-11-22T13:00:00Z"
-  },
-  
-  {
-    "id": "nl_2026112229",
-    "league": "NL",
-    "team": "SC Rapperswil-Jona Lakers",
-    "opponent": "SCL Tigers",
-    "arena": "St. Galler Kantonalbank Arena",
-    "city": "Rapperswil-Jona, Switzerland",
-    "date": "2026-11-22T13:00:00Z"
-  },
-  
-  {
-    "id": "nl_2026112430",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112431",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "Genève-Servette HC",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112432",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "ZSC Lions",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112433",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112434",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112435",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "HC Ajoie",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112436",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "EHC Kloten",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-24T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112637",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-11-26T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112638",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "EV Zug",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-11-26T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112739",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "EHC Kloten",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-11-27T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112740",
-    "league": "NL",
-    "team": "SC Rapperswil-Jona Lakers",
-    "opponent": "ZSC Lions",
-    "arena": "St. Galler Kantonalbank Arena",
-    "city": "Rapperswil-Jona, Switzerland",
-    "date": "2026-11-27T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112741",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "SC Bern",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-11-27T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112742",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "Genève-Servette HC",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-11-27T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112743",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-11-27T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112844",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-11-28T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112845",
-    "league": "NL",
-    "team": "EHC Biel-Bienne",
-    "opponent": "Lausanne HC",
-    "arena": "Tissot Arena",
-    "city": "Biel/Bienne, Switzerland",
-    "date": "2026-11-28T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112846",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-11-28T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112847",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "SCL Tigers",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-11-28T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112848",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "HC Davos",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-11-28T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026112949",
-    "league": "NL",
-    "team": "ZSC Lions",
-    "opponent": "HC Ajoie",
-    "arena": "Swiss Life Arena",
-    "city": "Zürich, Switzerland",
-    "date": "2026-11-29T13:00:00Z"
-  },
-  
-  {
-    "id": "nl_2026112950",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "HC Lugano",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-11-29T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120201",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "SCL Tigers",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-12-02T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120302",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "HC Ajoie",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-12-03T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120403",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "HC Lugano",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-12-04T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120404",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "Lausanne HC",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-12-04T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120405",
-    "league": "NL",
-    "team": "SC Rapperswil-Jona Lakers",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "St. Galler Kantonalbank Arena",
-    "city": "Rapperswil-Jona, Switzerland",
-    "date": "2026-12-04T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120406",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "SC Bern",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-12-04T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120507",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "Genève-Servette HC",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120508",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120509",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "HC Davos",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120510",
-    "league": "NL",
-    "team": "EHC Biel-Bienne",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "Tissot Arena",
-    "city": "Biel/Bienne, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120511",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "EV Zug",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120512",
-    "league": "NL",
-    "team": "ZSC Lions",
-    "opponent": "SCL Tigers",
-    "arena": "Swiss Life Arena",
-    "city": "Zürich, Switzerland",
-    "date": "2026-12-05T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120613",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "ZSC Lions",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-12-06T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120614",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-12-06T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026120615",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "EHC Kloten",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-12-06T14:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121616",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "HC Ajoie",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121617",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "HC Lugano",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121618",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "SCL Tigers",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121619",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "ZSC Lions",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121620",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121621",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121622",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-12-16T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121823",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "EHC Kloten",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121824",
-    "league": "NL",
-    "team": "EHC Biel-Bienne",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "Tissot Arena",
-    "city": "Biel/Bienne, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121825",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "HC Davos",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121826",
-    "league": "NL",
-    "team": "SC Rapperswil-Jona Lakers",
-    "opponent": "Genève-Servette HC",
-    "arena": "St. Galler Kantonalbank Arena",
-    "city": "Rapperswil-Jona, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121827",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "EV Zug",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121828",
-    "league": "NL",
-    "team": "SCL Tigers",
-    "opponent": "Lausanne HC",
-    "arena": "Emmental Versicherung Arena",
-    "city": "Langnau im Emmental, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121829",
-    "league": "NL",
-    "team": "ZSC Lions",
-    "opponent": "SC Bern",
-    "arena": "Swiss Life Arena",
-    "city": "Zürich, Switzerland",
-    "date": "2026-12-18T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121930",
-    "league": "NL",
-    "team": "HC Ambrì-Piotta",
-    "opponent": "ZSC Lions",
-    "arena": "Gottardo Arena",
-    "city": "Ambrì, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121931",
-    "league": "NL",
-    "team": "SC Bern",
-    "opponent": "HC Ajoie",
-    "arena": "PostFinance Arena",
-    "city": "Bern, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121932",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121933",
-    "league": "NL",
-    "team": "Genève-Servette HC",
-    "opponent": "Fribourg-Gottéron",
-    "arena": "Patinoire des Vernets",
-    "city": "Geneva, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121934",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121935",
-    "league": "NL",
-    "team": "Lausanne HC",
-    "opponent": "HC Lugano",
-    "arena": "Vaudoise Aréna",
-    "city": "Lausanne, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026121936",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "SCL Tigers",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-12-19T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122137",
-    "league": "NL",
-    "team": "Fribourg-Gottéron",
-    "opponent": "SCL Tigers",
-    "arena": "BCF Arena",
-    "city": "Fribourg, Switzerland",
-    "date": "2026-12-21T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122238",
-    "league": "NL",
-    "team": "HC Davos",
-    "opponent": "EHC Biel-Bienne",
-    "arena": "VAT Arena",
-    "city": "Davos, Switzerland",
-    "date": "2026-12-22T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122239",
-    "league": "NL",
-    "team": "HC Ajoie",
-    "opponent": "SC Rapperswil-Jona Lakers",
-    "arena": "Raiffeisen Arena",
-    "city": "Porrentruy, Switzerland",
-    "date": "2026-12-22T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122240",
-    "league": "NL",
-    "team": "EHC Kloten",
-    "opponent": "ZSC Lions",
-    "arena": "SWISS Arena",
-    "city": "Kloten, Switzerland",
-    "date": "2026-12-22T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122241",
-    "league": "NL",
-    "team": "HC Lugano",
-    "opponent": "HC Ambrì-Piotta",
-    "arena": "Cornèr Arena",
-    "city": "Lugano, Switzerland",
-    "date": "2026-12-22T18:45:00Z"
-  },
-  
-  {
-    "id": "nl_2026122242",
-    "league": "NL",
-    "team": "EV Zug",
-    "opponent": "SC Bern",
-    "arena": "Bossard Arena",
-    "city": "Zug, Switzerland",
-    "date": "2026-12-22T18:45:00Z"
-  },
   
   {
     "id": "nl_2026122343",
@@ -987,6 +68,755 @@
     "arena": "Swiss Life Arena",
     "city": "Zürich, Switzerland",
     "date": "2026-12-23T18:45:00Z"
-  }  
+  },
+  {
+  "id": "nl_2027010201",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "SC Bern",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-01-02T13:00:00Z"
+},
+
+{
+  "id": "nl_2027010202",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "HC Davos",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010203",
+  "league": "NL",
+  "team": "HC Ambrì-Piotta",
+  "opponent": "Lausanne HC",
+  "arena": "Gottardo Arena",
+  "city": "Ambrì, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010204",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "SCL Tigers",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010205",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010206",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "HC Lugano",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010207",
+  "league": "NL",
+  "team": "ZSC Lions",
+  "opponent": "EV Zug",
+  "arena": "Swiss Life Arena",
+  "city": "Zürich, Switzerland",
+  "date": "2027-01-02T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010308",
+  "league": "NL",
+  "team": "SC Bern",
+  "opponent": "EHC Kloten",
+  "arena": "PostFinance Arena",
+  "city": "Bern, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010309",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010310",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "SC Rapperswil-Jona Lakers",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010311",
+  "league": "NL",
+  "team": "HC Lugano",
+  "opponent": "HC Ajoie",
+  "arena": "Cornèr Arena",
+  "city": "Lugano, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010312",
+  "league": "NL",
+  "team": "SCL Tigers",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "Emmental Versicherung Arena",
+  "city": "Langnau im Emmental, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010313",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "Genève-Servette HC",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-03T14:45:00Z"
+},
+
+{
+  "id": "nl_2027010414",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "ZSC Lions",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-01-04T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010515",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-05T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010516",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "Genève-Servette HC",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-05T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010517",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "HC Lugano",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-01-05T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010618",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "EHC Kloten",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-01-06T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010719",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "Lausanne HC",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-01-07T19:00:00Z"
+},
+
+{
+  "id": "nl_2027010820",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-01-08T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010821",
+  "league": "NL",
+  "team": "HC Ambrì-Piotta",
+  "opponent": "EV Zug",
+  "arena": "Gottardo Arena",
+  "city": "Ambrì, Switzerland",
+  "date": "2027-01-08T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010822",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "SC Bern",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-08T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010823",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "SCL Tigers",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-01-08T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010824",
+  "league": "NL",
+  "team": "ZSC Lions",
+  "opponent": "HC Lugano",
+  "arena": "Swiss Life Arena",
+  "city": "Zürich, Switzerland",
+  "date": "2027-01-08T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010925",
+  "league": "NL",
+  "team": "SC Bern",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "PostFinance Arena",
+  "city": "Bern, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010926",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "Genève-Servette HC",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010927",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "ZSC Lions",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010928",
+  "league": "NL",
+  "team": "HC Lugano",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "Cornèr Arena",
+  "city": "Lugano, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010929",
+  "league": "NL",
+  "team": "SCL Tigers",
+  "opponent": "HC Ajoie",
+  "arena": "Emmental Versicherung Arena",
+  "city": "Langnau im Emmental, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027010930",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "EHC Kloten",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-09T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011031",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "SC Rapperswil-Jona Lakers",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-01-10T13:00:00Z"
+},
+
+{
+  "id": "nl_2027011032",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "HC Davos",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-01-10T14:45:00Z"
+},
+
+{
+  "id": "nl_2027011333",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-13T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011334",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-01-13T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011435",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "ZSC Lions",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-01-14T19:00:00Z"
+},
+
+{
+  "id": "nl_2027011536",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-01-15T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011537",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "EV Zug",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-01-15T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011538",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "SCL Tigers",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-01-15T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011539",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-01-15T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011540",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "SC Bern",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-01-15T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011641",
+  "league": "NL",
+  "team": "HC Ambrì-Piotta",
+  "opponent": "Genève-Servette HC",
+  "arena": "Gottardo Arena",
+  "city": "Ambrì, Switzerland",
+  "date": "2027-01-16T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011642",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "Lausanne HC",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-16T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011643",
+  "league": "NL",
+  "team": "HC Lugano",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "Cornèr Arena",
+  "city": "Lugano, Switzerland",
+  "date": "2027-01-16T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011644",
+  "league": "NL",
+  "team": "SCL Tigers",
+  "opponent": "EHC Kloten",
+  "arena": "Emmental Versicherung Arena",
+  "city": "Langnau im Emmental, Switzerland",
+  "date": "2027-01-16T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011645",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "HC Davos",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-16T18:45:00Z"
+},
+
+{
+  "id": "nl_2027011746",
+  "league": "NL",
+  "team": "SC Bern",
+  "opponent": "SC Rapperswil-Jona Lakers",
+  "arena": "PostFinance Arena",
+  "city": "Bern, Switzerland",
+  "date": "2027-01-17T13:00:00Z"
+},
+
+{
+  "id": "nl_2027011747",
+  "league": "NL",
+  "team": "ZSC Lions",
+  "opponent": "HC Ajoie",
+  "arena": "Swiss Life Arena",
+  "city": "Zürich, Switzerland",
+  "date": "2027-01-17T14:45:00Z"
+},
+
+{
+  "id": "nl_2027012048",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "SC Bern",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-20T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012249",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "EV Zug",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012250",
+  "league": "NL",
+  "team": "HC Ambrì-Piotta",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "Gottardo Arena",
+  "city": "Ambrì, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012251",
+  "league": "NL",
+  "team": "SC Bern",
+  "opponent": "SCL Tigers",
+  "arena": "PostFinance Arena",
+  "city": "Bern, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012252",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "SC Rapperswil-Jona Lakers",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012253",
+  "league": "NL",
+  "team": "HC Lugano",
+  "opponent": "Genève-Servette HC",
+  "arena": "Cornèr Arena",
+  "city": "Lugano, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012254",
+  "league": "NL",
+  "team": "ZSC Lions",
+  "opponent": "HC Davos",
+  "arena": "Swiss Life Arena",
+  "city": "Zürich, Switzerland",
+  "date": "2027-01-22T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012355",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-01-23T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012356",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "HC Lugano",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-01-23T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012357",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-01-23T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012358",
+  "league": "NL",
+  "team": "SCL Tigers",
+  "opponent": "ZSC Lions",
+  "arena": "Emmental Versicherung Arena",
+  "city": "Langnau im Emmental, Switzerland",
+  "date": "2027-01-23T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012359",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "Lausanne HC",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-23T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012460",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "HC Ajoie",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-01-24T13:00:00Z"
+},
+
+{
+  "id": "nl_2027012661",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "ZSC Lions",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-26T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012662",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "SC Bern",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-01-26T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012863",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "SC Rapperswil-Jona Lakers",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-01-28T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012964",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012965",
+  "league": "NL",
+  "team": "EHC Biel-Bienne",
+  "opponent": "EV Zug",
+  "arena": "Tissot Arena",
+  "city": "Biel/Bienne, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012966",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "Lausanne HC",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012967",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "EHC Kloten",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012968",
+  "league": "NL",
+  "team": "HC Lugano",
+  "opponent": "SC Bern",
+  "arena": "Cornèr Arena",
+  "city": "Lugano, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012969",
+  "league": "NL",
+  "team": "SCL Tigers",
+  "opponent": "HC Davos",
+  "arena": "Emmental Versicherung Arena",
+  "city": "Langnau im Emmental, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027012970",
+  "league": "NL",
+  "team": "ZSC Lions",
+  "opponent": "Genève-Servette HC",
+  "arena": "Swiss Life Arena",
+  "city": "Zürich, Switzerland",
+  "date": "2027-01-29T18:45:00Z"
+},
+
+{
+  "id": "nl_2027013071",
+  "league": "NL",
+  "team": "HC Ambrì-Piotta",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "Gottardo Arena",
+  "city": "Ambrì, Switzerland",
+  "date": "2027-01-30T18:45:00Z"
+},
+
+{
+  "id": "nl_2027013072",
+  "league": "NL",
+  "team": "SC Bern",
+  "opponent": "ZSC Lions",
+  "arena": "PostFinance Arena",
+  "city": "Bern, Switzerland",
+  "date": "2027-01-30T18:45:00Z"
+},
+
+{
+  "id": "nl_2027013073",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "Fribourg-Gottéron",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-01-30T18:45:00Z"
+},
+
+{
+  "id": "nl_2027013074",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "HC Ajoie",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-01-30T18:45:00Z"
+},
+
+{
+  "id": "nl_2027013075",
+  "league": "NL",
+  "team": "EV Zug",
+  "opponent": "HC Lugano",
+  "arena": "Bossard Arena",
+  "city": "Zug, Switzerland",
+  "date": "2027-01-30T18:45:00Z"
+}
  
 ]
