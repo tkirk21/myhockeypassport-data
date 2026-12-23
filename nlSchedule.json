@@ -1386,6 +1386,75 @@
   "arena": "Bossard Arena",
   "city": "Zug, Switzerland",
   "date": "2027-02-27T18:45:00Z"
+},
+  {
+  "id": "nl_2027030101",
+  "league": "NL",
+  "team": "HC Ajoie",
+  "opponent": "ZSC Lions",
+  "arena": "Raiffeisen Arena",
+  "city": "Porrentruy, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030102",
+  "league": "NL",
+  "team": "HC Davos",
+  "opponent": "EV Zug",
+  "arena": "VAT Arena",
+  "city": "Davos, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030103",
+  "league": "NL",
+  "team": "Fribourg-Gottéron",
+  "opponent": "HC Lugano",
+  "arena": "BCF Arena",
+  "city": "Fribourg, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030104",
+  "league": "NL",
+  "team": "Genève-Servette HC",
+  "opponent": "HC Ambrì-Piotta",
+  "arena": "Patinoire des Vernets",
+  "city": "Geneva, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030105",
+  "league": "NL",
+  "team": "EHC Kloten",
+  "opponent": "SCL Tigers",
+  "arena": "SWISS Arena",
+  "city": "Kloten, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030106",
+  "league": "NL",
+  "team": "SC Rapperswil-Jona Lakers",
+  "opponent": "SC Bern",
+  "arena": "St. Galler Kantonalbank Arena",
+  "city": "Rapperswil-Jona, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
+},
+
+{
+  "id": "nl_2027030107",
+  "league": "NL",
+  "team": "Lausanne HC",
+  "opponent": "EHC Biel-Bienne",
+  "arena": "Vaudoise Aréna",
+  "city": "Lausanne, Switzerland",
+  "date": "2027-03-01T18:45:00Z"
 }
  
 ]
