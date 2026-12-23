@@ -3954,7 +3954,15 @@
   "city": "Brampton, Ontario",
   "date": "2027-02-20T00:00:00Z"
 },
-
+{
+  "id": "qmjhl_2027022101",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Sudbury Wolves",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-21T21:00:00Z"
+},
 {
   "id": "ohl_2027021966",
   "league": "OHL",
