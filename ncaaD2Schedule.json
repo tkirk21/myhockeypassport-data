@@ -1,72 +1,62 @@
 [
-  {
-  "id": "ncaa2_2026110701",
+{
+  "id": "ncaa2_2027010201",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "Mass.-Lowell",
+  "opponent": "RIT",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-11-07T00:00:00Z"
+  "date": "2027-01-02T00:00:00Z"
 },
 
 {
-  "id": "ncaa2_2026111302",
+  "id": "ncaa2_2027010902",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "RPI",
+  "opponent": "Merrimack",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-11-13T00:00:00Z"
+  "date": "2027-01-09T00:00:00Z"
 },
 
 {
-  "id": "ncaa2_2026111403",
+  "id": "ncaa2_2027011503",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "Union",
+  "opponent": "Northeastern",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-11-14T00:00:00Z"
+  "date": "2027-01-15T00:00:00Z"
 },
 
 {
-  "id": "ncaa2_2026112104",
+  "id": "ncaa2_2027011604",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "Connecticut",
+  "opponent": "Northeastern",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-11-21T00:00:00Z"
+  "date": "2027-01-16T00:00:00Z"
 },
 
 {
-  "id": "ncaa2_2026112805",
+  "id": "ncaa2_2027012305",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "Brown",
+  "opponent": "Boston College",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-11-28T00:00:00Z"
-},
-
-  {
-  "id": "ncaa2_2026120401",
-  "league": "NCAA DIV II",
-  "team": "Southern New Hampshire University Penmen",
-  "opponent": "Maine",
-  "arena": "Ice Den",
-  "city": "Manchester, New Hampshire",
-  "date": "2026-12-04T00:00:00Z"
+  "date": "2027-01-23T00:00:00Z"
 },
 
 {
-  "id": "ncaa2_2026120502",
+  "id": "ncaa2_2027012906",
   "league": "NCAA DIV II",
   "team": "Southern New Hampshire University Penmen",
-  "opponent": "Maine",
+  "opponent": "Merrimack",
   "arena": "Ice Den",
   "city": "Manchester, New Hampshire",
-  "date": "2026-12-05T00:00:00Z"
+  "date": "2027-01-29T00:00:00Z"
 }
   
 ]
