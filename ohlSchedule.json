@@ -2106,6 +2106,1197 @@
   "arena": "Sadlon Arena",
   "city": "Barrie, Ontario",
   "date": "2027-01-01T00:30:00Z"
+},
+  {
+  "id": "ohl_2027010101",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "North Bay Battalion",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-01T19:05:00Z"
+},
+
+{
+  "id": "ohl_2027010102",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Peterborough Petes",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-02T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027010203",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Sudbury Wolves",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-02T21:00:00Z"
+},
+
+{
+  "id": "ohl_2027010204",
+  "league": "OHL",
+  "team": "Kingston Frontenacs",
+  "opponent": "London Knights",
+  "arena": "Slush Puppie Place",
+  "city": "Kingston, Ontario",
+  "date": "2027-01-02T21:05:00Z"
+},
+
+{
+  "id": "ohl_2027010205",
+  "league": "OHL",
+  "team": "Owen Sound Attack",
+  "opponent": "Erie Otters",
+  "arena": "Harry Lumley Bayshore Community Centre",
+  "city": "Owen Sound, Ontario",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010206",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Windsor Spitfires",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-03T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010207",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Sarnia Sting",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-03T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010208",
+  "league": "OHL",
+  "team": "Sault Ste. Marie Greyhounds",
+  "opponent": "Kitchener Rangers",
+  "arena": "GFL Memorial Gardens",
+  "city": "Sault Ste. Marie, Ontario",
+  "date": "2027-01-03T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027010209",
+  "league": "OHL",
+  "team": "Barrie Colts",
+  "opponent": "Niagara IceDogs",
+  "arena": "Sadlon Arena",
+  "city": "Barrie, Ontario",
+  "date": "2027-01-03T00:30:00Z"
+},
+
+{
+  "id": "ohl_2027010310",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Peterborough Petes",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-03T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027010311",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Sudbury Wolves",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-03T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027010312",
+  "league": "OHL",
+  "team": "Owen Sound Attack",
+  "opponent": "Erie Otters",
+  "arena": "Harry Lumley Bayshore Community Centre",
+  "city": "Owen Sound, Ontario",
+  "date": "2027-01-03T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027010313",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "Barrie Colts",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-03T19:05:00Z"
+},
+
+{
+  "id": "ohl_2027010314",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "London Knights",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-03T20:00:00Z"
+},
+
+{
+  "id": "ohl_2027010315",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Kitchener Rangers",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-03T21:00:00Z"
+},
+
+{
+  "id": "ohl_2027010316",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Sarnia Sting",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-03T21:07:00Z"
+},
+
+{
+  "id": "ohl_2027010617",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Oshawa Generals",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-07T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010618",
+  "league": "OHL",
+  "team": "Erie Otters",
+  "opponent": "Brampton Steelheads",
+  "arena": "Erie Insurance Arena",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-01-07T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010619",
+  "league": "OHL",
+  "team": "Sudbury Wolves",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "Sudbury Community Arena",
+  "city": "Greater Sudbury, Ontario",
+  "date": "2027-01-07T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010720",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Windsor Spitfires",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010721",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Ottawa 67's",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-08T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010722",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-08T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010823",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Barrie Colts",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010824",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Ottawa 67's",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010825",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Erie Otters",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010826",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Oshawa Generals",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010827",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010828",
+  "league": "OHL",
+  "team": "Sudbury Wolves",
+  "opponent": "Windsor Spitfires",
+  "arena": "Sudbury Community Arena",
+  "city": "Greater Sudbury, Ontario",
+  "date": "2027-01-09T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010829",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Peterborough Petes",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-09T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010830",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Owen Sound Attack",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-09T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027010831",
+  "league": "OHL",
+  "team": "Sault Ste. Marie Greyhounds",
+  "opponent": "North Bay Battalion",
+  "arena": "GFL Memorial Gardens",
+  "city": "Sault Ste. Marie, Ontario",
+  "date": "2027-01-09T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027010932",
+  "league": "OHL",
+  "team": "Erie Otters",
+  "opponent": "Niagara IceDogs",
+  "arena": "Erie Insurance Arena",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-01-09T23:00:00Z"
+},
+
+{
+  "id": "ohl_2027010933",
+  "league": "OHL",
+  "team": "Owen Sound Attack",
+  "opponent": "Guelph Storm",
+  "arena": "Harry Lumley Bayshore Community Centre",
+  "city": "Owen Sound, Ontario",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010934",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Peterborough Petes",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027010935",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Kitchener Rangers",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-10T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027010936",
+  "league": "OHL",
+  "team": "Barrie Colts",
+  "opponent": "Sudbury Wolves",
+  "arena": "Sadlon Arena",
+  "city": "Barrie, Ontario",
+  "date": "2027-01-10T00:30:00Z"
+},
+
+{
+  "id": "ohl_2027011037",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Ottawa 67's",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-10T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027011038",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Brantford Bulldogs",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-10T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027011039",
+  "league": "OHL",
+  "team": "Sault Ste. Marie Greyhounds",
+  "opponent": "Windsor Spitfires",
+  "arena": "GFL Memorial Gardens",
+  "city": "Sault Ste. Marie, Ontario",
+  "date": "2027-01-10T19:07:00Z"
+},
+
+{
+  "id": "ohl_2027011040",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Flint Firebirds",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-10T21:00:00Z"
+},
+
+{
+  "id": "ohl_2027011041",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-10T21:07:00Z"
+},
+
+{
+  "id": "ohl_2027011042",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Peterborough Petes",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-10T22:30:00Z"
+},
+
+{
+  "id": "ohl_2027011043",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "Owen Sound Attack",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-10T23:05:00Z"
+},
+
+{
+  "id": "ohl_2027011244",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "London Knights",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-13T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011345",
+  "league": "OHL",
+  "team": "Kingston Frontenacs",
+  "opponent": "Saginaw Spirit",
+  "arena": "Slush Puppie Place",
+  "city": "Kingston, Ontario",
+  "date": "2027-01-14T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011346",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Kitchener Rangers",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-14T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011447",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011448",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Flint Firebirds",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-15T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011449",
+  "league": "OHL",
+  "team": "Peterborough Petes",
+  "opponent": "Sudbury Wolves",
+  "arena": "Peterborough Memorial Centre",
+  "city": "Peterborough, Ontario",
+  "date": "2027-01-15T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011450",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "London Knights",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-15T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011551",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011552",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Oshawa Generals",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011553",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Barrie Colts",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011554",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "Saginaw Spirit",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011555",
+  "league": "OHL",
+  "team": "Erie Otters",
+  "opponent": "Flint Firebirds",
+  "arena": "Erie Insurance Arena",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011556",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Owen Sound Attack",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011557",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Guelph Storm",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027011558",
+  "league": "OHL",
+  "team": "Kingston Frontenacs",
+  "opponent": "Sudbury Wolves",
+  "arena": "Slush Puppie Place",
+  "city": "Kingston, Ontario",
+  "date": "2027-01-16T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011559",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Windsor Spitfires",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-16T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011660",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Brampton Steelheads",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-16T21:00:00Z"
+},
+
+{
+  "id": "ohl_2027011661",
+  "league": "OHL",
+  "team": "Erie Otters",
+  "opponent": "Oshawa Generals",
+  "arena": "Erie Insurance Arena",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-01-16T23:00:00Z"
+},
+
+{
+  "id": "ohl_2027011662",
+  "league": "OHL",
+  "team": "Peterborough Petes",
+  "opponent": "Saginaw Spirit",
+  "arena": "Peterborough Memorial Centre",
+  "city": "Peterborough, Ontario",
+  "date": "2027-01-17T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027011663",
+  "league": "OHL",
+  "team": "Barrie Colts",
+  "opponent": "North Bay Battalion",
+  "arena": "Sadlon Arena",
+  "city": "Barrie, Ontario",
+  "date": "2027-01-17T00:30:00Z"
+},
+
+{
+  "id": "ohl_2027011764",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Niagara IceDogs",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-17T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027011765",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Owen Sound Attack",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-17T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027011766",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-17T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027011767",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "London Knights",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-17T19:07:00Z"
+},
+
+{
+  "id": "ohl_2027011768",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "Sudbury Wolves",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-17T20:00:00Z"
+},
+
+{
+  "id": "ohl_2027011769",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "Sarnia Sting",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-17T21:05:00Z"
+},
+
+{
+  "id": "ohl_2027012170",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Flint Firebirds",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012171",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Brampton Steelheads",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-22T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012172",
+  "league": "OHL",
+  "team": "Peterborough Petes",
+  "opponent": "Ottawa 67's",
+  "arena": "Peterborough Memorial Centre",
+  "city": "Peterborough, Ontario",
+  "date": "2027-01-22T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012173",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "Kingston Frontenacs",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-22T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012274",
+  "league": "OHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "North Bay Battalion",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012275",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Niagara IceDogs",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012276",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Peterborough Petes",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012277",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Erie Otters",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012278",
+  "league": "OHL",
+  "team": "Sudbury Wolves",
+  "opponent": "Flint Firebirds",
+  "arena": "Sudbury Community Arena",
+  "city": "Greater Sudbury, Ontario",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012279",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012280",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Windsor Spitfires",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-23T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027012381",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "Oshawa Generals",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-23T20:00:00Z"
+},
+
+{
+  "id": "ohl_2027012382",
+  "league": "OHL",
+  "team": "Erie Otters",
+  "opponent": "Guelph Storm",
+  "arena": "Erie Insurance Arena",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-01-23T23:00:00Z"
+},
+
+{
+  "id": "ohl_2027012383",
+  "league": "OHL",
+  "team": "Niagara IceDogs",
+  "opponent": "Kitchener Rangers",
+  "arena": "Meridian Centre",
+  "city": "St. Catharines, Ontario",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012384",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Peterborough Petes",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012385",
+  "league": "OHL",
+  "team": "Owen Sound Attack",
+  "opponent": "Saginaw Spirit",
+  "arena": "Harry Lumley Bayshore Community Centre",
+  "city": "Owen Sound, Ontario",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012386",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Brampton Steelheads",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-24T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012387",
+  "league": "OHL",
+  "team": "Sault Ste. Marie Greyhounds",
+  "opponent": "Sudbury Wolves",
+  "arena": "GFL Memorial Gardens",
+  "city": "Sault Ste. Marie, Ontario",
+  "date": "2027-01-24T00:07:00Z"
+},
+
+{
+  "id": "ohl_2027012388",
+  "league": "OHL",
+  "team": "Barrie Colts",
+  "opponent": "London Knights",
+  "arena": "Sadlon Arena",
+  "city": "Barrie, Ontario",
+  "date": "2027-01-24T00:30:00Z"
+},
+
+{
+  "id": "ohl_2027012489",
+  "league": "OHL",
+  "team": "North Bay Battalion",
+  "opponent": "Ottawa 67's",
+  "arena": "Boart Longyear Memorial Gardens",
+  "city": "North Bay, Ontario",
+  "date": "2027-01-24T19:00:00Z"
+},
+
+{
+  "id": "ohl_2027012490",
+  "league": "OHL",
+  "team": "Sault Ste. Marie Greyhounds",
+  "opponent": "Flint Firebirds",
+  "arena": "GFL Memorial Gardens",
+  "city": "Sault Ste. Marie, Ontario",
+  "date": "2027-01-24T19:07:00Z"
+},
+
+{
+  "id": "ohl_2027012491",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-24T21:00:00Z"
+},
+
+{
+  "id": "ohl_2027012492",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "Brampton Steelheads",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-24T21:05:00Z"
+},
+
+{
+  "id": "ohl_2027012493",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "Saginaw Spirit",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-24T23:05:00Z"
+},
+
+{
+  "id": "ohl_2027012794",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Kitchener Rangers",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-27T23:37:00Z"
+},
+
+{
+  "id": "ohl_2027012795",
+  "league": "OHL",
+  "team": "Brantford Bulldogs",
+  "opponent": "Erie Otters",
+  "arena": "TD Civic Centre",
+  "city": "Brantford, Ontario",
+  "date": "2027-01-28T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012796",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Flint Firebirds",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-28T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012897",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "Niagara IceDogs",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-29T00:00:00Z"
+},
+
+{
+  "id": "ohl_2027012898",
+  "league": "OHL",
+  "team": "Peterborough Petes",
+  "opponent": "North Bay Battalion",
+  "arena": "Peterborough Memorial Centre",
+  "city": "Peterborough, Ontario",
+  "date": "2027-01-29T00:05:00Z"
+},
+
+{
+  "id": "ohl_2027012899",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-29T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270129100",
+  "league": "OHL",
+  "team": "Brampton Steelheads",
+  "opponent": "Barrie Colts",
+  "arena": "CAA Centre",
+  "city": "Brampton, Ontario",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270129101",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Owen Sound Attack",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270129102",
+  "league": "OHL",
+  "team": "London Knights",
+  "opponent": "Brantford Bulldogs",
+  "arena": "Canada Life Place",
+  "city": "London, Ontario",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270129103",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Erie Otters",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270129104",
+  "league": "OHL",
+  "team": "Kingston Frontenacs",
+  "opponent": "Niagara IceDogs",
+  "arena": "Slush Puppie Place",
+  "city": "Kingston, Ontario",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270129105",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "Peterborough Petes",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270129106",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Windsor Spitfires",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270129107",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Sudbury Wolves",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270129108",
+  "league": "OHL",
+  "team": "Guelph Storm",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "Sleeman Centre",
+  "city": "Guelph, Ontario",
+  "date": "2027-01-30T00:07:00Z"
+},
+
+{
+  "id": "ohl_20270130109",
+  "league": "OHL",
+  "team": "Kingston Frontenacs",
+  "opponent": "North Bay Battalion",
+  "arena": "Slush Puppie Place",
+  "city": "Kingston, Ontario",
+  "date": "2027-01-30T21:05:00Z"
+},
+
+{
+  "id": "ohl_20270130110",
+  "league": "OHL",
+  "team": "Owen Sound Attack",
+  "opponent": "London Knights",
+  "arena": "Harry Lumley Bayshore Community Centre",
+  "city": "Owen Sound, Ontario",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270130111",
+  "league": "OHL",
+  "team": "Flint Firebirds",
+  "opponent": "Sudbury Wolves",
+  "arena": "Dort Financial Center",
+  "city": "Flint, Michigan",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "ohl_20270130112",
+  "league": "OHL",
+  "team": "Peterborough Petes",
+  "opponent": "Ottawa 67's",
+  "arena": "Peterborough Memorial Centre",
+  "city": "Peterborough, Ontario",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270130113",
+  "league": "OHL",
+  "team": "Saginaw Spirit",
+  "opponent": "Erie Otters",
+  "arena": "Dow Event Center",
+  "city": "Saginaw, Michigan",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "ohl_20270130114",
+  "league": "OHL",
+  "team": "Barrie Colts",
+  "opponent": "Brampton Steelheads",
+  "arena": "Sadlon Arena",
+  "city": "Barrie, Ontario",
+  "date": "2027-01-31T00:30:00Z"
+},
+
+{
+  "id": "ohl_20270131115",
+  "league": "OHL",
+  "team": "Kitchener Rangers",
+  "opponent": "Sault Ste. Marie Greyhounds",
+  "arena": "Kitchener Memorial Auditorium",
+  "city": "Kitchener, Ontario",
+  "date": "2027-01-31T19:00:00Z"
+},
+
+{
+  "id": "ohl_20270131116",
+  "league": "OHL",
+  "team": "Sarnia Sting",
+  "opponent": "Sudbury Wolves",
+  "arena": "Progressive Auto Sales Arena",
+  "city": "Sarnia, Ontario",
+  "date": "2027-01-31T19:05:00Z"
+},
+
+{
+  "id": "ohl_20270131117",
+  "league": "OHL",
+  "team": "Ottawa 67's",
+  "opponent": "North Bay Battalion",
+  "arena": "TD Place",
+  "city": "Ottawa, Ontario",
+  "date": "2027-01-31T20:00:00Z"
+},
+
+{
+  "id": "ohl_20270131118",
+  "league": "OHL",
+  "team": "Windsor Spitfires",
+  "opponent": "Guelph Storm",
+  "arena": "WFCU Centre",
+  "city": "Windsor, Ontario",
+  "date": "2027-01-31T21:05:00Z"
+},
+
+{
+  "id": "ohl_20270131119",
+  "league": "OHL",
+  "team": "Oshawa Generals",
+  "opponent": "Brantford Bulldogs",
+  "arena": "Tribute Communities Centre",
+  "city": "Oshawa, Ontario",
+  "date": "2027-01-31T23:05:00Z"
 }
+
+
  
 ]
