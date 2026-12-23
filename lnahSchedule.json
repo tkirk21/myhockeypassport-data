@@ -526,6 +526,125 @@
   "arena": "Centre Sportif Lacroix-Dutil",
   "city": "Saint-Georges, Quebec",
   "date": "2027-02-28T00:30:00Z"
+},
+  {
+  "id": "lnah_2027030601",
+  "league": "LNAH",
+  "team": "Saint-Georges Cool FM 103.5",
+  "opponent": "Bataillon Saint-Hyacinthe",
+  "arena": "Centre Sportif Lacroix-Dutil",
+  "city": "Saint-Georges, Quebec",
+  "date": "2027-03-06T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027030602",
+  "league": "LNAH",
+  "team": "Jonquière Marquis",
+  "opponent": "Assurancia Thetford",
+  "arena": "Palais des Sports de Saguenay",
+  "city": "Saguenay, Quebec",
+  "date": "2027-03-06T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027030603",
+  "league": "LNAH",
+  "team": "National Québec",
+  "opponent": "3L Rivière-du-Loup",
+  "arena": "Complexe Sportif Bonair",
+  "city": "L'Ancienne-Lorette, Quebec",
+  "date": "2027-03-06T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027030704",
+  "league": "LNAH",
+  "team": "Mariners Manotick",
+  "opponent": "Jonquière Marquis",
+  "arena": "Mike O'Neil Arena",
+  "city": "Manotick, Ontario",
+  "date": "2027-03-07T00:30:00Z"
+},
+
+{
+  "id": "lnah_2027030705",
+  "league": "LNAH",
+  "team": "Mariners Manotick",
+  "opponent": "National Québec",
+  "arena": "Mike O'Neil Arena",
+  "city": "Manotick, Ontario",
+  "date": "2027-03-07T19:00:00Z"
+},
+
+{
+  "id": "lnah_2027030706",
+  "league": "LNAH",
+  "team": "Assurancia Thetford",
+  "opponent": "Saint-Georges Cool FM 103.5",
+  "arena": "Centre Mario Gosselin",
+  "city": "Thetford Mines, Quebec",
+  "date": "2027-03-07T21:00:00Z"
+},
+
+{
+  "id": "lnah_2027031307",
+  "league": "LNAH",
+  "team": "Saint-Georges Cool FM 103.5",
+  "opponent": "3L Rivière-du-Loup",
+  "arena": "Centre Sportif Lacroix-Dutil",
+  "city": "Saint-Georges, Quebec",
+  "date": "2027-03-13T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027031308",
+  "league": "LNAH",
+  "team": "Mariners Manotick",
+  "opponent": "Assurancia Thetford",
+  "arena": "Mike O'Neil Arena",
+  "city": "Manotick, Ontario",
+  "date": "2027-03-13T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027031309",
+  "league": "LNAH",
+  "team": "Jonquière Marquis",
+  "opponent": "Bataillon Saint-Hyacinthe",
+  "arena": "Palais des Sports de Saguenay",
+  "city": "Saguenay, Quebec",
+  "date": "2027-03-13T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027031310",
+  "league": "LNAH",
+  "team": "National Québec",
+  "opponent": "Éperviers Sorel-Tracy",
+  "arena": "Complexe Sportif Bonair",
+  "city": "L'Ancienne-Lorette, Quebec",
+  "date": "2027-03-13T01:00:00Z"
+},
+
+{
+  "id": "lnah_2027031411",
+  "league": "LNAH",
+  "team": "Assurancia Thetford",
+  "opponent": "Mariners Manotick",
+  "arena": "Centre Mario Gosselin",
+  "city": "Thetford Mines, Quebec",
+  "date": "2027-03-14T00:30:00Z"
+},
+
+{
+  "id": "lnah_2027031412",
+  "league": "LNAH",
+  "team": "Éperviers Sorel-Tracy",
+  "opponent": "National Québec",
+  "arena": "Colisée Cardin",
+  "city": "Sorel-Tracy, Quebec",
+  "date": "2027-03-14T18:00:00Z"
 }
 
 ]
