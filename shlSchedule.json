@@ -1,713 +1,4 @@
 [
-  {
-  "id": "shl_2026111201",
-  "league": "SHL",
-  "team": "Brynäs IF",
-  "opponent": "Skellefteå AIK",
-  "arena": "Monitor ERP Arena",
-  "city": "Gävle, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111202",
-  "league": "SHL",
-  "team": "Frölunda HC",
-  "opponent": "Malmö Redhawks",
-  "arena": "Scandinavium",
-  "city": "Gothenburg, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111203",
-  "league": "SHL",
-  "team": "Färjestad BK",
-  "opponent": "Djurgårdens IF",
-  "arena": "Löfbergs Arena",
-  "city": "Karlstad, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111204",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Luleå Hockey",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111205",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Örebro HK",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111206",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "Rögle BK",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111207",
-  "league": "SHL",
-  "team": "Växjö Lakers",
-  "opponent": "Timrå IK",
-  "arena": "Vida Arena",
-  "city": "Växjö, Sweden",
-  "date": "2026-11-12T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111408",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Timrå IK",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111409",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Brynäs IF",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111410",
-  "league": "SHL",
-  "team": "Malmö Redhawks",
-  "opponent": "Växjö Lakers",
-  "arena": "Malmö Arena",
-  "city": "Malmö, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111411",
-  "league": "SHL",
-  "team": "Luleå Hockey",
-  "opponent": "Färjestad BK",
-  "arena": "Coop Norrbotten Arena",
-  "city": "Luleå, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111412",
-  "league": "SHL",
-  "team": "Rögle BK",
-  "opponent": "Frölunda HC",
-  "arena": "Catena Arena",
-  "city": "Ängelholm, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111413",
-  "league": "SHL",
-  "team": "Skellefteå AIK",
-  "opponent": "Linköping HC",
-  "arena": "Skellefteå Kraft Arena",
-  "city": "Skellefteå, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111414",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "Djurgårdens IF",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-11-14T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111915",
-  "league": "SHL",
-  "team": "Brynäs IF",
-  "opponent": "Luleå Hockey",
-  "arena": "Monitor ERP Arena",
-  "city": "Gävle, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111916",
-  "league": "SHL",
-  "team": "Djurgårdens IF",
-  "opponent": "Skellefteå AIK",
-  "arena": "Hovet",
-  "city": "Stockholm, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111917",
-  "league": "SHL",
-  "team": "Färjestad BK",
-  "opponent": "Frölunda HC",
-  "arena": "Löfbergs Arena",
-  "city": "Karlstad, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111918",
-  "league": "SHL",
-  "team": "Malmö Redhawks",
-  "opponent": "Rögle BK",
-  "arena": "Malmö Arena",
-  "city": "Malmö, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111919",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "HV71",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111920",
-  "league": "SHL",
-  "team": "Timrå IK",
-  "opponent": "Örebro HK",
-  "arena": "SCA Arena",
-  "city": "Timrå, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026111921",
-  "league": "SHL",
-  "team": "Växjö Lakers",
-  "opponent": "IF Björklöven",
-  "arena": "Vida Arena",
-  "city": "Växjö, Sweden",
-  "date": "2026-11-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112122",
-  "league": "SHL",
-  "team": "Djurgårdens IF",
-  "opponent": "Luleå Hockey",
-  "arena": "Hovet",
-  "city": "Stockholm, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112123",
-  "league": "SHL",
-  "team": "Frölunda HC",
-  "opponent": "Brynäs IF",
-  "arena": "Scandinavium",
-  "city": "Gothenburg, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112124",
-  "league": "SHL",
-  "team": "Färjestad BK",
-  "opponent": "Malmö Redhawks",
-  "arena": "Löfbergs Arena",
-  "city": "Karlstad, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112125",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Växjö Lakers",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112126",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Linköping HC",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112127",
-  "league": "SHL",
-  "team": "Rögle BK",
-  "opponent": "Timrå IK",
-  "arena": "Catena Arena",
-  "city": "Ängelholm, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112128",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "Skellefteå AIK",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-11-21T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112429",
-  "league": "SHL",
-  "team": "Luleå Hockey",
-  "opponent": "Malmö Redhawks",
-  "arena": "Coop Norrbotten Arena",
-  "city": "Luleå, Sweden",
-  "date": "2026-11-24T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112430",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "Frölunda HC",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-11-24T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112631",
-  "league": "SHL",
-  "team": "Frölunda HC",
-  "opponent": "IF Björklöven",
-  "arena": "Scandinavium",
-  "city": "Gothenburg, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112632",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "Brynäs IF",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112633",
-  "league": "SHL",
-  "team": "Skellefteå AIK",
-  "opponent": "Rögle BK",
-  "arena": "Skellefteå Kraft Arena",
-  "city": "Skellefteå, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112634",
-  "league": "SHL",
-  "team": "Timrå IK",
-  "opponent": "Färjestad BK",
-  "arena": "SCA Arena",
-  "city": "Timrå, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112635",
-  "league": "SHL",
-  "team": "Växjö Lakers",
-  "opponent": "Djurgårdens IF",
-  "arena": "Vida Arena",
-  "city": "Växjö, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112636",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "HV71",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-11-26T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112837",
-  "league": "SHL",
-  "team": "Brynäs IF",
-  "opponent": "Örebro HK",
-  "arena": "Monitor ERP Arena",
-  "city": "Gävle, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112838",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "IF Björklöven",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112839",
-  "league": "SHL",
-  "team": "Malmö Redhawks",
-  "opponent": "Djurgårdens IF",
-  "arena": "Malmö Arena",
-  "city": "Malmö, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112840",
-  "league": "SHL",
-  "team": "Luleå Hockey",
-  "opponent": "Rögle BK",
-  "arena": "Coop Norrbotten Arena",
-  "city": "Luleå, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112841",
-  "league": "SHL",
-  "team": "Skellefteå AIK",
-  "opponent": "Färjestad BK",
-  "arena": "Skellefteå Kraft Arena",
-  "city": "Skellefteå, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112842",
-  "league": "SHL",
-  "team": "Timrå IK",
-  "opponent": "Linköping HC",
-  "arena": "SCA Arena",
-  "city": "Timrå, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-{
-  "id": "shl_2026112843",
-  "league": "SHL",
-  "team": "Växjö Lakers",
-  "opponent": "Frölunda HC",
-  "arena": "Vida Arena",
-  "city": "Växjö, Sweden",
-  "date": "2026-11-28T11:00:00Z"
-},
-
-  {
-  "id": "shl_2026120301",
-  "league": "SHL",
-  "team": "Frölunda HC",
-  "opponent": "Timrå IK",
-  "arena": "Scandinavium",
-  "city": "Gothenburg, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120302",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Skellefteå AIK",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120303",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Djurgårdens IF",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120304",
-  "league": "SHL",
-  "team": "Malmö Redhawks",
-  "opponent": "Brynäs IF",
-  "arena": "Malmö Arena",
-  "city": "Malmö, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120305",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "Färjestad BK",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120306",
-  "league": "SHL",
-  "team": "Rögle BK",
-  "opponent": "Växjö Lakers",
-  "arena": "Catena Arena",
-  "city": "Ängelholm, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120307",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "Luleå Hockey",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-12-03T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120508",
-  "league": "SHL",
-  "team": "Djurgårdens IF",
-  "opponent": "Timrå IK",
-  "arena": "Hovet",
-  "city": "Stockholm, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120509",
-  "league": "SHL",
-  "team": "Färjestad BK",
-  "opponent": "HV71",
-  "arena": "Löfbergs Arena",
-  "city": "Karlstad, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120510",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Luleå Hockey",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120511",
-  "league": "SHL",
-  "team": "Rögle BK",
-  "opponent": "Brynäs IF",
-  "arena": "Catena Arena",
-  "city": "Ängelholm, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120512",
-  "league": "SHL",
-  "team": "Skellefteå AIK",
-  "opponent": "Frölunda HC",
-  "arena": "Skellefteå Kraft Arena",
-  "city": "Skellefteå, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120513",
-  "league": "SHL",
-  "team": "Växjö Lakers",
-  "opponent": "Linköping HC",
-  "arena": "Vida Arena",
-  "city": "Växjö, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026120514",
-  "league": "SHL",
-  "team": "Örebro HK",
-  "opponent": "Malmö Redhawks",
-  "arena": "Behrn Arena",
-  "city": "Örebro, Sweden",
-  "date": "2026-12-05T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121715",
-  "league": "SHL",
-  "team": "Färjestad BK",
-  "opponent": "Örebro HK",
-  "arena": "Löfbergs Arena",
-  "city": "Karlstad, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121716",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Brynäs IF",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121717",
-  "league": "SHL",
-  "team": "IF Björklöven",
-  "opponent": "Rögle BK",
-  "arena": "Winpos Arena",
-  "city": "Umeå, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121718",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "Djurgårdens IF",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121719",
-  "league": "SHL",
-  "team": "Luleå Hockey",
-  "opponent": "Frölunda HC",
-  "arena": "Coop Norrbotten Arena",
-  "city": "Luleå, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121720",
-  "league": "SHL",
-  "team": "Skellefteå AIK",
-  "opponent": "Växjö Lakers",
-  "arena": "Skellefteå Kraft Arena",
-  "city": "Skellefteå, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121721",
-  "league": "SHL",
-  "team": "Timrå IK",
-  "opponent": "Malmö Redhawks",
-  "arena": "SCA Arena",
-  "city": "Timrå, Sweden",
-  "date": "2026-12-17T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121922",
-  "league": "SHL",
-  "team": "Brynäs IF",
-  "opponent": "Färjestad BK",
-  "arena": "Monitor ERP Arena",
-  "city": "Gävle, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121923",
-  "league": "SHL",
-  "team": "Djurgårdens IF",
-  "opponent": "Rögle BK",
-  "arena": "Hovet",
-  "city": "Stockholm, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121924",
-  "league": "SHL",
-  "team": "HV71",
-  "opponent": "Frölunda HC",
-  "arena": "Husqvarna Garden",
-  "city": "Jönköping, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121925",
-  "league": "SHL",
-  "team": "Malmö Redhawks",
-  "opponent": "Skellefteå AIK",
-  "arena": "Malmö Arena",
-  "city": "Malmö, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121926",
-  "league": "SHL",
-  "team": "Linköping HC",
-  "opponent": "Örebro HK",
-  "arena": "Saab Arena",
-  "city": "Linköping, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121927",
-  "league": "SHL",
-  "team": "Luleå Hockey",
-  "opponent": "Växjö Lakers",
-  "arena": "Coop Norrbotten Arena",
-  "city": "Luleå, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
-
-{
-  "id": "shl_2026121928",
-  "league": "SHL",
-  "team": "Timrå IK",
-  "opponent": "IF Björklöven",
-  "arena": "SCA Arena",
-  "city": "Timrå, Sweden",
-  "date": "2026-12-19T11:00:00Z"
-},
 
 {
   "id": "shl_2026122629",
@@ -887,7 +178,1753 @@
   "arena": "Coop Norrbotten Arena",
   "city": "Luleå, Sweden",
   "date": "2026-12-30T11:00:00Z"
+},
+  {
+  "id": "shl_2027010201",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Malmö Redhawks",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010202",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Timrå IK",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010203",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Frölunda HC",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010204",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "IF Björklöven",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010205",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Brynäs IF",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010206",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Örebro HK",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010207",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "HV71",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-01-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010508",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Linköping HC",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010509",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Växjö Lakers",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010510",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "HV71",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010511",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Skellefteå AIK",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010512",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Örebro HK",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010513",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Timrå IK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010514",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Luleå Hockey",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-05T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010715",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Frölunda HC",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010716",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Färjestad BK",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010717",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Växjö Lakers",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010718",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Luleå Hockey",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010719",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Rögle BK",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010720",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Djurgårdens IF",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010721",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Timrå IK",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-01-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010922",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Malmö Redhawks",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010923",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "IF Björklöven",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010924",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Djurgårdens IF",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010925",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Skellefteå AIK",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010926",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Linköping HC",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010927",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Brynäs IF",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027010928",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Färjestad BK",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-01-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011429",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Linköping HC",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011430",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Brynäs IF",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011431",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Frölunda HC",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011432",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "HV71",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011433",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Skellefteå AIK",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011434",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Rögle BK",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011435",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Örebro HK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-01-14T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011636",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Skellefteå AIK",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011637",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Frölunda HC",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011638",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Luleå Hockey",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011639",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Timrå IK",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011640",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Växjö Lakers",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011641",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Djurgårdens IF",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027011642",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Malmö Redhawks",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-01-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012143",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Örebro HK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012144",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Växjö Lakers",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012145",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "IF Björklöven",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012146",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Linköping HC",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012147",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Färjestad BK",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012148",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "HV71",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012149",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Brynäs IF",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-01-21T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012350",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Djurgårdens IF",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012351",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Färjestad BK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012352",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Brynäs IF",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012353",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Frölunda HC",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012354",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "HV71",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012355",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Rögle BK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012356",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Linköping HC",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-01-23T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012657",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Djurgårdens IF",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-26T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012858",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "HV71",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012859",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Timrå IK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012860",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Örebro HK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012861",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "IF Björklöven",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012862",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Skellefteå AIK",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012863",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Malmö Redhawks",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027012864",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Luleå Hockey",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-01-28T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013065",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Luleå Hockey",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013066",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Växjö Lakers",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013067",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Djurgårdens IF",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013068",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Brynäs IF",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013069",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Malmö Redhawks",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013070",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Timrå IK",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+
+{
+  "id": "shl_2027013071",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Rögle BK",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-01-30T11:00:00Z"
+},
+ {
+  "id": "shl_2027020201",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Frölunda HC",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020202",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Linköping HC",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020203",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Skellefteå AIK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020204",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Färjestad BK",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020205",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "IF Björklöven",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020206",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Växjö Lakers",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020207",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Brynäs IF",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-02-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020408",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Malmö Redhawks",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020409",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Timrå IK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020410",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "IF Björklöven",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020411",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Örebro HK",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020412",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "HV71",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020413",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Skellefteå AIK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-02-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020614",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Linköping HC",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020615",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "IF Björklöven",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020616",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Färjestad BK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020617",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Växjö Lakers",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020618",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Rögle BK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020619",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Örebro HK",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027020620",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Luleå Hockey",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-02-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021621",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Frölunda HC",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021622",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Färjestad BK",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021623",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Timrå IK",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021624",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Brynäs IF",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021625",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Växjö Lakers",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021626",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Malmö Redhawks",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021627",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "HV71",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-02-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021828",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Rögle BK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021829",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Djurgårdens IF",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021830",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Malmö Redhawks",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021831",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Skellefteå AIK",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021832",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Brynäs IF",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021833",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "IF Björklöven",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027021834",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Färjestad BK",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-02-18T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022035",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Örebro HK",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022036",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Linköping HC",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022037",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Luleå Hockey",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022038",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Malmö Redhawks",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022039",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "IF Björklöven",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022040",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Växjö Lakers",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022041",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Djurgårdens IF",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-02-20T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022542",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "IF Björklöven",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022543",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Rögle BK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022544",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Timrå IK",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022545",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Örebro HK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022546",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Linköping HC",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022547",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "HV71",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022548",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Frölunda HC",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-02-25T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022749",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Färjestad BK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022750",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Timrå IK",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022751",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Frölunda HC",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022752",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Växjö Lakers",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022753",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "HV71",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022754",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Örebro HK",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+
+{
+  "id": "shl_2027022755",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Brynäs IF",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-02-27T11:00:00Z"
+},
+  {
+  "id": "shl_2027030201",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Växjö Lakers",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030202",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Skellefteå AIK",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030203",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Rögle BK",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030204",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Luleå Hockey",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030205",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Djurgårdens IF",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030206",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Frölunda HC",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030207",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "IF Björklöven",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-03-02T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030408",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "HV71",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030409",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Skellefteå AIK",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030410",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Luleå Hockey",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030411",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Rögle BK",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030412",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Linköping HC",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030413",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Malmö Redhawks",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030414",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Timrå IK",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-03-04T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030615",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Brynäs IF",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030616",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Örebro HK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030617",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "HV71",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030618",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "Skellefteå AIK",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030619",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Luleå Hockey",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030620",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Timrå IK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-03-06T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030721",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Färjestad BK",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-03-07T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030922",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Rögle BK",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030923",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "HV71",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030924",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Linköping HC",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030925",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Växjö Lakers",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030926",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "IF Björklöven",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030927",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Malmö Redhawks",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027030928",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Djurgårdens IF",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-03-09T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031129",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "Skellefteå AIK",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031130",
+  "league": "SHL",
+  "team": "Färjestad BK",
+  "opponent": "Brynäs IF",
+  "arena": "Löfbergs Arena",
+  "city": "Karlstad, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031131",
+  "league": "SHL",
+  "team": "IF Björklöven",
+  "opponent": "Luleå Hockey",
+  "arena": "Winpos Arena",
+  "city": "Umeå, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031132",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "Djurgårdens IF",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031133",
+  "league": "SHL",
+  "team": "Linköping HC",
+  "opponent": "HV71",
+  "arena": "Saab Arena",
+  "city": "Linköping, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031134",
+  "league": "SHL",
+  "team": "Timrå IK",
+  "opponent": "Rögle BK",
+  "arena": "SCA Arena",
+  "city": "Timrå, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031135",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Örebro HK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-03-11T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031336",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Malmö Redhawks",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031337",
+  "league": "SHL",
+  "team": "Djurgårdens IF",
+  "opponent": "Luleå Hockey",
+  "arena": "Hovet",
+  "city": "Stockholm, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031338",
+  "league": "SHL",
+  "team": "Frölunda HC",
+  "opponent": "IF Björklöven",
+  "arena": "Scandinavium",
+  "city": "Gothenburg, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031339",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Timrå IK",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031340",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Skellefteå AIK",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031341",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Färjestad BK",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031342",
+  "league": "SHL",
+  "team": "Örebro HK",
+  "opponent": "Linköping HC",
+  "arena": "Behrn Arena",
+  "city": "Örebro, Sweden",
+  "date": "2027-03-13T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031643",
+  "league": "SHL",
+  "team": "Brynäs IF",
+  "opponent": "Frölunda HC",
+  "arena": "Monitor ERP Arena",
+  "city": "Gävle, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031644",
+  "league": "SHL",
+  "team": "HV71",
+  "opponent": "Färjestad BK",
+  "arena": "Husqvarna Garden",
+  "city": "Jönköping, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031645",
+  "league": "SHL",
+  "team": "Malmö Redhawks",
+  "opponent": "IF Björklöven",
+  "arena": "Malmö Arena",
+  "city": "Malmö, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031646",
+  "league": "SHL",
+  "team": "Luleå Hockey",
+  "opponent": "Örebro HK",
+  "arena": "Coop Norrbotten Arena",
+  "city": "Luleå, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031647",
+  "league": "SHL",
+  "team": "Rögle BK",
+  "opponent": "Linköping HC",
+  "arena": "Catena Arena",
+  "city": "Ängelholm, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031648",
+  "league": "SHL",
+  "team": "Skellefteå AIK",
+  "opponent": "Timrå IK",
+  "arena": "Skellefteå Kraft Arena",
+  "city": "Skellefteå, Sweden",
+  "date": "2027-03-16T11:00:00Z"
+},
+
+{
+  "id": "shl_2027031649",
+  "league": "SHL",
+  "team": "Växjö Lakers",
+  "opponent": "Djurgårdens IF",
+  "arena": "Vida Arena",
+  "city": "Växjö, Sweden",
+  "date": "2027-03-16T11:00:00Z"
 }
-  
   
 ]
