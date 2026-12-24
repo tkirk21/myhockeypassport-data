@@ -1,1905 +1,4 @@
 [
-  {
-  "id": "whl_2026110101",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-11-01T20:00:00Z"
-},
-{
-  "id": "whl_2026110102",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Kamloops Blazers",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-01T21:00:00Z"
-},
-{
-  "id": "whl_2026110103",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Swift Current Broncos",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-11-01T22:00:00Z"
-},
-{
-  "id": "whl_2026110104",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Red Deer Rebels",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-01T23:00:00Z"
-},
-{
-  "id": "whl_2026110105",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Prince George Cougars",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-01T23:00:00Z"
-},
-{
-  "id": "whl_2026110106",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Victoria Royals",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-11-02T00:00:00Z"
-},
-{
-  "id": "whl_2026110307",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Kamloops Blazers",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-11-04T02:00:00Z"
-},
-{
-  "id": "whl_2026110408",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Calgary Hitmen",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-05T01:00:00Z"
-},
-{
-  "id": "whl_2026110409",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-05T02:00:00Z"
-},
-{
-  "id": "whl_2026110410",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-05T02:00:00Z"
-},
-{
-  "id": "whl_2026110411",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-11-05T03:00:00Z"
-},
-{
-  "id": "whl_2026110412",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Spokane Chiefs",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-11-05T02:05:00Z"
-},
-{
-  "id": "whl_2026110613",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-11-07T01:00:00Z"
-},
-{
-  "id": "whl_2026110614",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Calgary Hitmen",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-07T01:00:00Z"
-},
-{
-  "id": "whl_2026110615",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Red Deer Rebels",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-07T02:00:00Z"
-},
-{
-  "id": "whl_2026110616",
-  "league": "WHL",
-  "team": "Kamloops Blazers",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Sandman Centre",
-  "city": "Kamloops, British Columbia",
-  "date": "2026-11-07T02:00:00Z"
-},
-{
-  "id": "whl_2026110617",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kelowna Rockets",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-07T02:00:00Z"
-},
-{
-  "id": "whl_2026110618",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Tri-City Americans",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-07T02:00:00Z"
-},
-{
-  "id": "whl_2026110619",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Spokane Chiefs",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-11-07T03:00:00Z"
-},
-{
-  "id": "whl_2026110620",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-07T02:05:00Z"
-},
-{
-  "id": "whl_2026110621",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-07T03:05:00Z"
-},
-{
-  "id": "whl_2026110722",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Saskatoon Blades",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-11-08T00:00:00Z"
-},
-{
-  "id": "whl_2026110723",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Calgary Hitmen",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-11-08T00:00:00Z"
-},
-{
-  "id": "whl_2026110724",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-11-08T01:00:00Z"
-},
-{
-  "id": "whl_2026110725",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kelowna Rockets",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-08T01:00:00Z"
-},
-{
-  "id": "whl_2026110726",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Spokane Chiefs",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-11-08T02:00:00Z"
-},
-{
-  "id": "whl_2026110727",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Everett Silvertips",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-11-08T02:00:00Z"
-},
-{
-  "id": "whl_2026110728",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Tri-City Americans",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-08T01:05:00Z"
-},
-{
-  "id": "whl_2026110729",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-11-08T02:05:00Z"
-},
-{
-  "id": "whl_2026110730",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-08T02:00:00Z"
-},
-{
-  "id": "whl_2026110831",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-08T23:00:00Z"
-},
-{
-  "id": "whl_2026110832",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Wenatchee Wild",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-11-08T23:00:00Z"
-},
-{
-  "id": "whl_2026110833",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Tri-City Americans",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-09T00:05:00Z"
-},
-{
-  "id": "whl_2026111034",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Regina Pats",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-11T01:00:00Z"
-},
-{
-  "id": "whl_2026111035",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-11T02:00:00Z"
-},
-{
-  "id": "whl_2026111036",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Penticton Vees",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-11T02:00:00Z"
-},
-{
-  "id": "whl_2026111037",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Spokane Chiefs",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-11T02:00:00Z"
-},
-{
-  "id": "whl_2026111038",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-11-11T02:05:00Z"
-},
-{
-  "id": "whl_2026111039",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Victoria Royals",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-11-11T03:05:00Z"
-},
-{
-  "id": "whl_2026111140",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Portland Winterhawks",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-11-11T22:00:00Z"
-},
-{
-  "id": "whl_2026111141",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Wenatchee Wild",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-11-11T22:00:00Z"
-},
-{
-  "id": "whl_2026111142",
-  "league": "WHL",
-  "team": "Kamloops Blazers",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Sandman Centre",
-  "city": "Kamloops, British Columbia",
-  "date": "2026-11-11T21:00:00Z"
-},
-{
-  "id": "whl_2026111143",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Penticton Vees",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-11T21:00:00Z"
-},
-{
-  "id": "whl_2026111344",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Wenatchee Wild",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-11-14T01:00:00Z"
-},
-{
-  "id": "whl_2026111345",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-14T01:00:00Z"
-},
-{
-  "id": "whl_2026111346",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Portland Winterhawks",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-11-14T01:00:00Z"
-},
-{
-  "id": "whl_2026111347",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Red Deer Rebels",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-14T02:00:00Z"
-},
-{
-  "id": "whl_2026111348",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Calgary Hitmen",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-14T02:00:00Z"
-},
-{
-  "id": "whl_2026111349",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Everett Silvertips",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-11-14T02:05:00Z"
-},
-{
-  "id": "whl_2026111350",
-  "league": "WHL",
-  "team": "Kamloops Blazers",
-  "opponent": "Victoria Royals",
-  "arena": "Sandman Centre",
-  "city": "Kamloops, British Columbia",
-  "date": "2026-11-14T02:00:00Z"
-},
-{
-  "id": "whl_2026111351",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-11-14T02:05:00Z"
-},
-{
-  "id": "whl_2026111352",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-11-14T03:05:00Z"
-},
-{
-  "id": "whl_2026111453",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Wenatchee Wild",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-11-15T00:00:00Z"
-},
-{
-  "id": "whl_2026111454",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Portland Winterhawks",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-11-15T00:00:00Z"
-},
-{
-  "id": "whl_2026111455",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-15T01:00:00Z"
-},
-{
-  "id": "whl_2026111456",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-15T01:00:00Z"
-},
-{
-  "id": "whl_2026111457",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Calgary Hitmen",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-15T01:00:00Z"
-},
-{
-  "id": "whl_2026111458",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Red Deer Rebels",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-15T02:00:00Z"
-},
-{
-  "id": "whl_2026111459",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kamloops Blazers",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-15T01:00:00Z"
-},
-{
-  "id": "whl_2026111460",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Victoria Royals",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-11-15T01:05:00Z"
-},
-{
-  "id": "whl_2026111461",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Spokane Chiefs",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-11-15T02:05:00Z"
-},
-{
-  "id": "whl_2026111462",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Everett Silvertips",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-11-15T02:05:00Z"
-},
-{
-  "id": "whl_2026111463",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Penticton Vees",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-15T02:00:00Z"
-},
-{
-  "id": "whl_2026111764",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Wenatchee Wild",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-18T01:00:00Z"
-},
-{
-  "id": "whl_2026111765",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Portland Winterhawks",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-18T01:00:00Z"
-},
-{
-  "id": "whl_2026111766",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-18T02:00:00Z"
-},
-{
-  "id": "whl_2026111767",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-11-18T01:35:00Z"
-},
-{
-  "id": "whl_2026111768",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Kamloops Blazers",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-18T02:05:00Z"
-},
-{
-  "id": "whl_2026111869",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Wenatchee Wild",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-11-19T01:00:00Z"
-},
-{
-  "id": "whl_2026111870",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-11-19T01:00:00Z"
-},
-{
-  "id": "whl_2026111871",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Regina Pats",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-19T02:00:00Z"
-},
-{
-  "id": "whl_2026111872",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Kamloops Blazers",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-19T02:05:00Z"
-},
-{
-  "id": "whl_2026112073",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-11-21T01:00:00Z"
-},
-{
-  "id": "whl_2026112074",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Portland Winterhawks",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-21T01:00:00Z"
-},
-{
-  "id": "whl_2026112075",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Wenatchee Wild",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-21T01:00:00Z"
-},
-{
-  "id": "whl_2026112076",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-21T02:00:00Z"
-},
-{
-  "id": "whl_2026112077",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-11-21T02:00:00Z"
-},
-{
-  "id": "whl_2026112078",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Prince George Cougars",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-11-21T02:05:00Z"
-},
-{
-  "id": "whl_2026112079",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Regina Pats",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-11-21T02:05:00Z"
-},
-{
-  "id": "whl_2026112080",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Tri-City Americans",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-11-21T03:05:00Z"
-},
-{
-  "id": "whl_2026112081",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Victoria Royals",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-11-21T03:05:00Z"
-},
-{
-  "id": "whl_2026112082",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Kamloops Blazers",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-21T03:05:00Z"
-},
-{
-  "id": "whl_2026112183",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Portland Winterhawks",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-11-22T00:00:00Z"
-},
-{
-  "id": "whl_2026112184",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-22T01:00:00Z"
-},
-{
-  "id": "whl_2026112185",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-22T01:00:00Z"
-},
-{
-  "id": "whl_2026112186",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Swift Current Broncos",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-11-22T01:00:00Z"
-},
-{
-  "id": "whl_2026112187",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Regina Pats",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-11-22T01:05:00Z"
-},
-{
-  "id": "whl_2026112188",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Penticton Vees",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-11-22T02:05:00Z"
-},
-{
-  "id": "whl_2026112189",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Victoria Royals",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-11-22T02:05:00Z"
-},
-{
-  "id": "whl_2026112190",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-22T02:05:00Z"
-},
-{
-  "id": "whl_2026112191",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Prince George Cougars",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-22T02:00:00Z"
-},
-{
-  "id": "whl_2026112292",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Swift Current Broncos",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-22T21:00:00Z"
-},
-{
-  "id": "whl_2026112293",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-11-22T22:00:00Z"
-},
-{
-  "id": "whl_2026112294",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Kamloops Blazers",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-22T23:00:00Z"
-},
-{
-  "id": "whl_2026112495",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-25T02:00:00Z"
-},
-{
-  "id": "whl_2026112596",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Swift Current Broncos",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-11-26T01:00:00Z"
-},
-{
-  "id": "whl_2026112597",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Red Deer Rebels",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-11-26T02:00:00Z"
-},
-{
-  "id": "whl_2026112598",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-26T02:00:00Z"
-},
-{
-  "id": "whl_2026112599",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Saskatoon Blades",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-26T02:00:00Z"
-},
-{
-  "id": "whl_20261125100",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Regina Pats",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-26T02:05:00Z"
-},
-{
-  "id": "whl_20261125101",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Tri-City Americans",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-11-26T03:05:00Z"
-},
-{
-  "id": "whl_20261125102",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Kelowna Rockets",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-11-26T03:05:00Z"
-},
-{
-  "id": "whl_20261125103",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Vancouver Giants",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-26T03:05:00Z"
-},
-{
-  "id": "whl_20261127104",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Swift Current Broncos",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-11-28T01:00:00Z"
-},
-{
-  "id": "whl_20261127105",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Saskatoon Blades",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-11-28T02:00:00Z"
-},
-{
-  "id": "whl_20261127106",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Calgary Hitmen",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-28T02:00:00Z"
-},
-{
-  "id": "whl_20261127107",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-11-28T02:00:00Z"
-},
-{
-  "id": "whl_20261127108",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kamloops Blazers",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-11-28T02:00:00Z"
-},
-{
-  "id": "whl_20261127109",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Regina Pats",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-11-28T02:00:00Z"
-},
-{
-  "id": "whl_20261127110",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Kelowna Rockets",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-11-28T03:00:00Z"
-},
-{
-  "id": "whl_20261127111",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-28T02:05:00Z"
-},
-{
-  "id": "whl_20261127112",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Penticton Vees",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-11-28T03:05:00Z"
-},
-{
-  "id": "whl_20261127113",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Portland Winterhawks",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-11-28T03:05:00Z"
-},
-{
-  "id": "whl_20261128114",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-11-29T00:00:00Z"
-},
-{
-  "id": "whl_20261128115",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Calgary Hitmen",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-11-29T00:00:00Z"
-},
-{
-  "id": "whl_20261128116",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-29T01:00:00Z"
-},
-{
-  "id": "whl_20261128117",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Saskatoon Blades",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-11-29T02:00:00Z"
-},
-{
-  "id": "whl_20261128118",
-  "league": "WHL",
-  "team": "Kamloops Blazers",
-  "opponent": "Regina Pats",
-  "arena": "Sandman Centre",
-  "city": "Kamloops, British Columbia",
-  "date": "2026-11-29T01:00:00Z"
-},
-{
-  "id": "whl_20261128119",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Everett Silvertips",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-11-29T02:00:00Z"
-},
-{
-  "id": "whl_20261128120",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Penticton Vees",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-11-29T02:00:00Z"
-},
-{
-  "id": "whl_20261128121",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Kelowna Rockets",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-11-29T02:05:00Z"
-},
-{
-  "id": "whl_20261129122",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-11-29T23:00:00Z"
-},
-{
-  "id": "whl_20261129123",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-11-29T23:05:00Z"
-},
-{
-  "id": "whl_20261129124",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Portland Winterhawks",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-11-30T00:05:00Z"
-},
-
-  {
-    
-  "id": "whl_2026120101",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Prince George Cougars",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-12-02T02:00:00Z"
-},
-{
-  "id": "whl_2026120202",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Prince George Cougars",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-12-03T02:00:00Z"
-},
-{
-  "id": "whl_2026120203",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Spokane Chiefs",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-03T03:05:00Z"
-},
-{
-  "id": "whl_2026120404",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Saskatoon Blades",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-12-05T01:00:00Z"
-},
-{
-  "id": "whl_2026120405",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Swift Current Broncos",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-05T01:00:00Z"
-},
-{
-  "id": "whl_2026120406",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-12-05T02:00:00Z"
-},
-{
-  "id": "whl_2026120407",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-12-05T02:00:00Z"
-},
-{
-  "id": "whl_2026120408",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Prince George Cougars",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-12-05T02:00:00Z"
-},
-{
-  "id": "whl_2026120409",
-  "league": "WHL",
-  "team": "Kamloops Blazers",
-  "opponent": "Penticton Vees",
-  "arena": "Sandman Centre",
-  "city": "Kamloops, British Columbia",
-  "date": "2026-12-05T02:00:00Z"
-},
-{
-  "id": "whl_2026120410",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Victoria Royals",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-12-05T03:00:00Z"
-},
-{
-  "id": "whl_2026120411",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Kelowna Rockets",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-12-05T03:05:00Z"
-},
-{
-  "id": "whl_2026120412",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Vancouver Giants",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-12-05T03:05:00Z"
-},
-{
-  "id": "whl_2026120413",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Wenatchee Wild",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-12-05T03:05:00Z"
-},
-{
-  "id": "whl_2026120514",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Swift Current Broncos",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-12-06T00:00:00Z"
-},
-{
-  "id": "whl_2026120515",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Saskatoon Blades",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-06T00:00:00Z"
-},
-{
-  "id": "whl_2026120516",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-12-06T01:00:00Z"
-},
-{
-  "id": "whl_2026120517",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-12-06T01:00:00Z"
-},
-{
-  "id": "whl_2026120518",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-12-06T01:00:00Z"
-},
-{
-  "id": "whl_2026120519",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Victoria Royals",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-12-06T02:00:00Z"
-},
-{
-  "id": "whl_2026120520",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Kamloops Blazers",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-12-06T01:05:00Z"
-},
-{
-  "id": "whl_2026120521",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Wenatchee Wild",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-12-06T02:05:00Z"
-},
-{
-  "id": "whl_2026120522",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Vancouver Giants",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-12-06T02:05:00Z"
-},
-{
-  "id": "whl_2026120523",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Kelowna Rockets",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-06T02:05:00Z"
-},
-{
-  "id": "whl_2026120624",
-  "league": "WHL",
-  "team": "Calgary Hitmen",
-  "opponent": "Prince George Cougars",
-  "arena": "Scotiabank Saddledome",
-  "city": "Calgary, Alberta",
-  "date": "2026-12-06T21:00:00Z"
-},
-{
-  "id": "whl_2026120625",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Regina Pats",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-12-06T22:00:00Z"
-},
-{
-  "id": "whl_2026120626",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-12-06T23:00:00Z"
-},
-{
-  "id": "whl_2026120627",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Vancouver Giants",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-12-07T00:00:00Z"
-},
-{
-  "id": "whl_2026120628",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Victoria Royals",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-12-07T00:05:00Z"
-},
-{
-  "id": "whl_2026120629",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Tri-City Americans",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-07T00:05:00Z"
-},
-{
-  "id": "whl_2026120830",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Red Deer Rebels",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-09T01:00:00Z"
-},
-{
-  "id": "whl_2026120831",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-12-09T01:00:00Z"
-},
-{
-  "id": "whl_2026120832",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Prince George Cougars",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-12-09T02:00:00Z"
-},
-{
-  "id": "whl_2026120833",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Portland Winterhawks",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-12-09T01:35:00Z"
-},
-{
-  "id": "whl_2026120934",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Red Deer Rebels",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-12-10T01:00:00Z"
-},
-{
-  "id": "whl_2026120935",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-12-10T01:00:00Z"
-},
-{
-  "id": "whl_2026120936",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Calgary Hitmen",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-12-10T03:05:00Z"
-},
-{
-  "id": "whl_2026121137",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-12-12T01:00:00Z"
-},
-{
-  "id": "whl_2026121138",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-12-12T01:00:00Z"
-},
-{
-  "id": "whl_2026121139",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Red Deer Rebels",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-12-12T01:00:00Z"
-},
-{
-  "id": "whl_2026121140",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Saskatoon Blades",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-12T01:00:00Z"
-},
-{
-  "id": "whl_2026121141",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Swift Current Broncos",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-12-12T02:00:00Z"
-},
-{
-  "id": "whl_2026121142",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kamloops Blazers",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-12-12T02:00:00Z"
-},
-{
-  "id": "whl_2026121143",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-12-12T03:00:00Z"
-},
-{
-  "id": "whl_2026121144",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Vancouver Giants",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-12-12T02:05:00Z"
-},
-{
-  "id": "whl_2026121145",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Victoria Royals",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-12-12T02:05:00Z"
-},
-{
-  "id": "whl_2026121146",
-  "league": "WHL",
-  "team": "Tri-City Americans",
-  "opponent": "Calgary Hitmen",
-  "arena": "Toyota Center",
-  "city": "Kennewick, Washington",
-  "date": "2026-12-12T03:05:00Z"
-},
-{
-  "id": "whl_2026121147",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Spokane Chiefs",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-12T03:05:00Z"
-},
-{
-  "id": "whl_2026121248",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-12-13T00:00:00Z"
-},
-{
-  "id": "whl_2026121249",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-12-13T00:00:00Z"
-},
-{
-  "id": "whl_2026121250",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Red Deer Rebels",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-12-13T01:00:00Z"
-},
-{
-  "id": "whl_2026121251",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-12-13T02:00:00Z"
-},
-{
-  "id": "whl_2026121252",
-  "league": "WHL",
-  "team": "Prince George Cougars",
-  "opponent": "Kamloops Blazers",
-  "arena": "CN Centre",
-  "city": "Prince George, British Columbia",
-  "date": "2026-12-13T01:00:00Z"
-},
-{
-  "id": "whl_2026121253",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Calgary Hitmen",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-12-13T02:00:00Z"
-},
-{
-  "id": "whl_2026121254",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Spokane Chiefs",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-12-13T02:00:00Z"
-},
-{
-  "id": "whl_2026121255",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Victoria Royals",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-12-13T01:05:00Z"
-},
-{
-  "id": "whl_2026121256",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Tri-City Americans",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-12-13T02:05:00Z"
-},
-{
-  "id": "whl_2026121257",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Penticton Vees",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-12-13T02:00:00Z"
-},
-{
-  "id": "whl_2026121358",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-13T20:00:00Z"
-},
-{
-  "id": "whl_2026121359",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Wenatchee Wild",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-12-13T23:00:00Z"
-},
-{
-  "id": "whl_2026121360",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Seattle Thunderbirds",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-12-14T00:00:00Z"
-},
-{
-  "id": "whl_2026121361",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Penticton Vees",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-14T00:05:00Z"
-},
-{
-  "id": "whl_2026121562",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-12-16T01:00:00Z"
-},
-{
-  "id": "whl_2026121563",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Swift Current Broncos",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-12-16T01:00:00Z"
-},
-{
-  "id": "whl_2026121564",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Medicine Hat Tigers",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-12-16T02:00:00Z"
-},
-{
-  "id": "whl_2026121565",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Calgary Hitmen",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-12-16T02:00:00Z"
-},
-{
-  "id": "whl_2026121666",
-  "league": "WHL",
-  "team": "Brandon Wheat Kings",
-  "opponent": "Prince Albert Raiders",
-  "arena": "Assiniboine Credit Union Place",
-  "city": "Brandon, Manitoba",
-  "date": "2026-12-17T01:00:00Z"
-},
-{
-  "id": "whl_2026121667",
-  "league": "WHL",
-  "team": "Swift Current Broncos",
-  "opponent": "Lethbridge Hurricanes",
-  "arena": "InnovationPlex",
-  "city": "Swift Current, Saskatchewan",
-  "date": "2026-12-17T01:00:00Z"
-},
-{
-  "id": "whl_2026121668",
-  "league": "WHL",
-  "team": "Medicine Hat Tigers",
-  "opponent": "Kamloops Blazers",
-  "arena": "Co-op Place",
-  "city": "Medicine Hat, Alberta",
-  "date": "2026-12-17T02:00:00Z"
-},
-{
-  "id": "whl_2026121669",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Spokane Chiefs",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-12-17T01:35:00Z"
-},
-{
-  "id": "whl_2026121670",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Prince George Cougars",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-12-17T02:05:00Z"
-},
-{
-  "id": "whl_2026121671",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Calgary Hitmen",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-17T03:05:00Z"
-},
-{
-  "id": "whl_2026121772",
-  "league": "WHL",
-  "team": "Victoria Royals",
-  "opponent": "Vancouver Giants",
-  "arena": "Save-On-Foods Memorial Centre",
-  "city": "Victoria, British Columbia",
-  "date": "2026-12-18T02:05:00Z"
-},
-{
-  "id": "whl_2026121873",
-  "league": "WHL",
-  "team": "Prince Albert Raiders",
-  "opponent": "Swift Current Broncos",
-  "arena": "Art Hauser Centre",
-  "city": "Prince Albert, Saskatchewan",
-  "date": "2026-12-19T01:00:00Z"
-},
-{
-  "id": "whl_2026121874",
-  "league": "WHL",
-  "team": "Regina Pats",
-  "opponent": "Moose Jaw Warriors",
-  "arena": "Brandt Centre",
-  "city": "Regina, Saskatchewan",
-  "date": "2026-12-19T01:00:00Z"
-},
-{
-  "id": "whl_2026121875",
-  "league": "WHL",
-  "team": "Saskatoon Blades",
-  "opponent": "Brandon Wheat Kings",
-  "arena": "SaskTel Centre",
-  "city": "Saskatoon, Saskatchewan",
-  "date": "2026-12-19T01:00:00Z"
-},
-{
-  "id": "whl_2026121876",
-  "league": "WHL",
-  "team": "Lethbridge Hurricanes",
-  "opponent": "Kamloops Blazers",
-  "arena": "VisitLethbridge.com Arena",
-  "city": "Lethbridge, Alberta",
-  "date": "2026-12-19T02:00:00Z"
-},
-{
-  "id": "whl_2026121877",
-  "league": "WHL",
-  "team": "Edmonton Oil Kings",
-  "opponent": "Red Deer Rebels",
-  "arena": "Rogers Place",
-  "city": "Edmonton, Alberta",
-  "date": "2026-12-19T02:00:00Z"
-},
-{
-  "id": "whl_2026121878",
-  "league": "WHL",
-  "team": "Vancouver Giants",
-  "opponent": "Victoria Royals",
-  "arena": "Langley Events Centre",
-  "city": "Langley, British Columbia",
-  "date": "2026-12-19T02:00:00Z"
-},
-{
-  "id": "whl_2026121879",
-  "league": "WHL",
-  "team": "Portland Winterhawks",
-  "opponent": "Tri-City Americans",
-  "arena": "Veterans Memorial Coliseum",
-  "city": "Portland, Oregon",
-  "date": "2026-12-19T03:00:00Z"
-},
-{
-  "id": "whl_2026121880",
-  "league": "WHL",
-  "team": "Wenatchee Wild",
-  "opponent": "Spokane Chiefs",
-  "arena": "Town Toyota Center",
-  "city": "Wenatchee, Washington",
-  "date": "2026-12-19T03:00:00Z"
-},
-{
-  "id": "whl_2026121881",
-  "league": "WHL",
-  "team": "Penticton Vees",
-  "opponent": "Kelowna Rockets",
-  "arena": "South Okanagan Events Centre",
-  "city": "Penticton, British Columbia",
-  "date": "2026-12-19T02:05:00Z"
-},
-{
-  "id": "whl_2026121882",
-  "league": "WHL",
-  "team": "Seattle Thunderbirds",
-  "opponent": "Calgary Hitmen",
-  "arena": "accesso ShoWare Center",
-  "city": "Kent, Washington",
-  "date": "2026-12-19T03:05:00Z"
-},
-{
-  "id": "whl_2026121883",
-  "league": "WHL",
-  "team": "Everett Silvertips",
-  "opponent": "Prince George Cougars",
-  "arena": "Angel of the Winds Arena",
-  "city": "Everett, Washington",
-  "date": "2026-12-19T03:05:00Z"
-},
-{
-  "id": "whl_2026121984",
-  "league": "WHL",
-  "team": "Red Deer Rebels",
-  "opponent": "Edmonton Oil Kings",
-  "arena": "Marchant Crane Centrium",
-  "city": "Red Deer, Alberta",
-  "date": "2026-12-19T20:00:00Z"
-},
-{
-  "id": "whl_2026121985",
-  "league": "WHL",
-  "team": "Moose Jaw Warriors",
-  "opponent": "Regina Pats",
-  "arena": "Temple Gardens Centre",
-  "city": "Moose Jaw, Saskatchewan",
-  "date": "2026-12-20T00:00:00Z"
-},
-{
-  "id": "whl_2026121986",
-  "league": "WHL",
-  "team": "Kelowna Rockets",
-  "opponent": "Wenatchee Wild",
-  "arena": "Prospera Place",
-  "city": "Kelowna, British Columbia",
-  "date": "2026-12-20T01:05:00Z"
-},
-{
-  "id": "whl_2026121987",
-  "league": "WHL",
-  "team": "Spokane Chiefs",
-  "opponent": "Tri-City Americans",
-  "arena": "Numerica Veterans Arena",
-  "city": "Spokane, Washington",
-  "date": "2026-12-20T02:05:00Z"
-},
 {
   "id": "whl_2026122788",
   "league": "WHL",
@@ -2142,5 +241,3480 @@
   "arena": "Toyota Center",
   "city": "Kennewick, Washington",
   "date": "2027-01-01T02:05:00Z"
-}
+},
+  {
+  "id": "whl_2027010101",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Red Deer Rebels",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-01T20:00:00Z"
+},
+{
+  "id": "whl_2027010102",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-01T22:00:00Z"
+},
+{
+  "id": "whl_2027010103",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Swift Current Broncos",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-01T22:00:00Z"
+},
+{
+  "id": "whl_2027010104",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Kelowna Rockets",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-01T23:00:00Z"
+},
+{
+  "id": "whl_2027010105",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Vancouver Giants",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-01-01T23:00:00Z"
+},
+{
+  "id": "whl_2027010106",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Victoria Royals",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-01-01T23:00:00Z"
+},
+{
+  "id": "whl_2027010107",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-01-02T01:00:00Z"
+},
+{
+  "id": "whl_2027010108",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-02T01:05:00Z"
+},
+{
+  "id": "whl_2027010209",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-03T00:00:00Z"
+},
+{
+  "id": "whl_2027010210",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Saskatoon Blades",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-03T00:00:00Z"
+},
+{
+  "id": "whl_2027010211",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Regina Pats",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-03T01:00:00Z"
+},
+{
+  "id": "whl_2027010212",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-01-03T01:00:00Z"
+},
+{
+  "id": "whl_2027010213",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Vancouver Giants",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-01-03T01:00:00Z"
+},
+{
+  "id": "whl_2027010214",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Portland Winterhawks",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-03T02:00:00Z"
+},
+{
+  "id": "whl_2027010215",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Victoria Royals",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-03T01:05:00Z"
+},
+{
+  "id": "whl_2027010216",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-03T02:05:00Z"
+},
+{
+  "id": "whl_2027010217",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-01-03T02:05:00Z"
+},
+{
+  "id": "whl_2027010318",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-03T21:00:00Z"
+},
+{
+  "id": "whl_2027010319",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Everett Silvertips",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-04T00:00:00Z"
+},
+{
+  "id": "whl_2027010520",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-06T03:05:00Z"
+},
+{
+  "id": "whl_2027010621",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Tri-City Americans",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-07T01:00:00Z"
+},
+{
+  "id": "whl_2027010622",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-01-07T02:00:00Z"
+},
+{
+  "id": "whl_2027010623",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-07T02:00:00Z"
+},
+{
+  "id": "whl_2027010824",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Spokane Chiefs",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-09T01:00:00Z"
+},
+{
+  "id": "whl_2027010825",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Tri-City Americans",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-09T01:00:00Z"
+},
+{
+  "id": "whl_2027010826",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Prince Albert Raiders",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-09T01:00:00Z"
+},
+{
+  "id": "whl_2027010827",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-01-09T02:00:00Z"
+},
+{
+  "id": "whl_2027010828",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-01-09T02:00:00Z"
+},
+{
+  "id": "whl_2027010829",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Everett Silvertips",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-09T02:00:00Z"
+},
+{
+  "id": "whl_2027010830",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Vancouver Giants",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-09T02:05:00Z"
+},
+{
+  "id": "whl_2027010831",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Portland Winterhawks",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-09T02:05:00Z"
+},
+{
+  "id": "whl_2027010832",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Prince George Cougars",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-01-09T02:05:00Z"
+},
+{
+  "id": "whl_2027010833",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Wenatchee Wild",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-09T03:05:00Z"
+},
+{
+  "id": "whl_2027010934",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Spokane Chiefs",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-01-10T00:00:00Z"
+},
+{
+  "id": "whl_2027010935",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Tri-City Americans",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-10T00:00:00Z"
+},
+{
+  "id": "whl_2027010936",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Saskatoon Blades",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-10T01:00:00Z"
+},
+{
+  "id": "whl_2027010937",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-01-10T01:00:00Z"
+},
+{
+  "id": "whl_2027010938",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-10T02:00:00Z"
+},
+{
+  "id": "whl_2027010939",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Vancouver Giants",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-10T01:00:00Z"
+},
+{
+  "id": "whl_2027010940",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Prince George Cougars",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-10T01:05:00Z"
+},
+{
+  "id": "whl_2027010941",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Portland Winterhawks",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-10T01:05:00Z"
+},
+{
+  "id": "whl_2027010942",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Everett Silvertips",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-01-10T01:05:00Z"
+},
+{
+  "id": "whl_2027010943",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Wenatchee Wild",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-10T02:05:00Z"
+},
+{
+  "id": "whl_2027011044",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Swift Current Broncos",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-01-10T22:00:00Z"
+},
+{
+  "id": "whl_2027011045",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Calgary Hitmen",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-10T23:00:00Z"
+},
+{
+  "id": "whl_2027011046",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Prince George Cougars",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-01-10T23:00:00Z"
+},
+{
+  "id": "whl_2027011247",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Tri-City Americans",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-01-13T01:00:00Z"
+},
+{
+  "id": "whl_2027011248",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Spokane Chiefs",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-13T01:00:00Z"
+},
+{
+  "id": "whl_2027011249",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Saskatoon Blades",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-01-13T02:00:00Z"
+},
+{
+  "id": "whl_2027011350",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Spokane Chiefs",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-14T01:00:00Z"
+},
+{
+  "id": "whl_2027011351",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Saskatoon Blades",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-14T02:00:00Z"
+},
+{
+  "id": "whl_2027011352",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Regina Pats",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-14T02:00:00Z"
+},
+{
+  "id": "whl_2027011353",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Wenatchee Wild",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-14T02:00:00Z"
+},
+{
+  "id": "whl_2027011354",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-14T03:00:00Z"
+},
+{
+  "id": "whl_2027011355",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Everett Silvertips",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-14T02:05:00Z"
+},
+{
+  "id": "whl_2027011556",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Tri-City Americans",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-16T01:00:00Z"
+},
+{
+  "id": "whl_2027011557",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Spokane Chiefs",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-16T01:00:00Z"
+},
+{
+  "id": "whl_2027011558",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Regina Pats",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-16T02:00:00Z"
+},
+{
+  "id": "whl_2027011559",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Swift Current Broncos",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-16T02:00:00Z"
+},
+{
+  "id": "whl_2027011560",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Victoria Royals",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-01-16T02:00:00Z"
+},
+{
+  "id": "whl_2027011561",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Kamloops Blazers",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-01-16T02:05:00Z"
+},
+{
+  "id": "whl_2027011562",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-16T03:05:00Z"
+},
+{
+  "id": "whl_2027011563",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Vancouver Giants",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-16T03:05:00Z"
+},
+{
+  "id": "whl_2027011664",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Kelowna Rockets",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-16T21:00:00Z"
+},
+{
+  "id": "whl_2027011665",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Tri-City Americans",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-17T00:00:00Z"
+},
+{
+  "id": "whl_2027011666",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-17T01:00:00Z"
+},
+{
+  "id": "whl_2027011667",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Regina Pats",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-01-17T01:00:00Z"
+},
+{
+  "id": "whl_2027011668",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Calgary Hitmen",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-17T02:00:00Z"
+},
+{
+  "id": "whl_2027011669",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Penticton Vees",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-17T01:00:00Z"
+},
+{
+  "id": "whl_2027011670",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Victoria Royals",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-01-17T01:00:00Z"
+},
+{
+  "id": "whl_2027011671",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Vancouver Giants",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-17T02:00:00Z"
+},
+{
+  "id": "whl_2027011672",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-17T02:00:00Z"
+},
+{
+  "id": "whl_2027011673",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-17T02:05:00Z"
+},
+{
+  "id": "whl_2027011774",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-17T19:00:00Z"
+},
+{
+  "id": "whl_2027011775",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-17T22:00:00Z"
+},
+{
+  "id": "whl_2027011776",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Spokane Chiefs",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-17T22:00:00Z"
+},
+{
+  "id": "whl_2027011777",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Kelowna Rockets",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-17T23:00:00Z"
+},
+{
+  "id": "whl_2027011778",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-18T00:00:00Z"
+},
+{
+  "id": "whl_2027011879",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Penticton Vees",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-18T23:00:00Z"
+},
+{
+  "id": "whl_2027011980",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Kelowna Rockets",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-01-20T02:00:00Z"
+},
+{
+  "id": "whl_2027012081",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Calgary Hitmen",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-20T17:00:00Z"
+},
+{
+  "id": "whl_2027012082",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-21T00:30:00Z"
+},
+{
+  "id": "whl_2027012083",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Kelowna Rockets",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-21T02:00:00Z"
+},
+{
+  "id": "whl_2027012284",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-23T01:00:00Z"
+},
+{
+  "id": "whl_2027012285",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Calgary Hitmen",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-23T01:00:00Z"
+},
+{
+  "id": "whl_2027012286",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-23T01:00:00Z"
+},
+{
+  "id": "whl_2027012287",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-23T01:00:00Z"
+},
+{
+  "id": "whl_2027012288",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Kelowna Rockets",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-01-23T02:00:00Z"
+},
+{
+  "id": "whl_2027012289",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Kamloops Blazers",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-01-23T02:00:00Z"
+},
+{
+  "id": "whl_2027012290",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Portland Winterhawks",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-23T03:00:00Z"
+},
+{
+  "id": "whl_2027012291",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Penticton Vees",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-23T02:05:00Z"
+},
+{
+  "id": "whl_2027012292",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Prince George Cougars",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-23T03:05:00Z"
+},
+{
+  "id": "whl_2027012293",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Red Deer Rebels",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-01-23T03:05:00Z"
+},
+{
+  "id": "whl_2027012394",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Calgary Hitmen",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-01-24T00:00:00Z"
+},
+{
+  "id": "whl_2027012395",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Regina Pats",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-24T00:00:00Z"
+},
+{
+  "id": "whl_2027012396",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-24T00:00:00Z"
+},
+{
+  "id": "whl_2027012397",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-01-24T01:00:00Z"
+},
+{
+  "id": "whl_2027012398",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Vancouver Giants",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-01-24T01:00:00Z"
+},
+{
+  "id": "whl_2027012399",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Red Deer Rebels",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-24T02:00:00Z"
+},
+{
+  "id": "whl_20270123100",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Tri-City Americans",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-24T02:00:00Z"
+},
+{
+  "id": "whl_20270123101",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Penticton Vees",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-24T01:05:00Z"
+},
+{
+  "id": "whl_20270123102",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Prince George Cougars",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-24T02:05:00Z"
+},
+{
+  "id": "whl_20270123103",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-24T02:05:00Z"
+},
+{
+  "id": "whl_20270124104",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-24T22:00:00Z"
+},
+{
+  "id": "whl_20270124105",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Prince Albert Raiders",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-24T22:00:00Z"
+},
+{
+  "id": "whl_20270124106",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Everett Silvertips",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-01-24T23:00:00Z"
+},
+{
+  "id": "whl_20270124107",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Prince George Cougars",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-01-25T00:05:00Z"
+},
+{
+  "id": "whl_20270124108",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-25T01:05:00Z"
+},
+{
+  "id": "whl_20270126109",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-27T02:00:00Z"
+},
+{
+  "id": "whl_20270126110",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Red Deer Rebels",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-27T03:05:00Z"
+},
+{
+  "id": "whl_20270127111",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-01-28T02:00:00Z"
+},
+{
+  "id": "whl_20270127112",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Prince George Cougars",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-28T03:00:00Z"
+},
+{
+  "id": "whl_20270127113",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Red Deer Rebels",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-28T03:05:00Z"
+},
+{
+  "id": "whl_20270129114",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Regina Pats",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-01-30T01:00:00Z"
+},
+{
+  "id": "whl_20270129115",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-01-30T02:00:00Z"
+},
+{
+  "id": "whl_20270129116",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-30T02:00:00Z"
+},
+{
+  "id": "whl_20270129117",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-01-30T02:00:00Z"
+},
+{
+  "id": "whl_20270129118",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Red Deer Rebels",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-01-30T03:00:00Z"
+},
+{
+  "id": "whl_20270129119",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-30T02:05:00Z"
+},
+{
+  "id": "whl_20270129120",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Kamloops Blazers",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-30T02:05:00Z"
+},
+{
+  "id": "whl_20270129121",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Penticton Vees",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-30T03:05:00Z"
+},
+{
+  "id": "whl_20270129122",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Portland Winterhawks",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-01-30T03:05:00Z"
+},
+{
+  "id": "whl_20270129123",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Prince George Cougars",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-01-30T03:05:00Z"
+},
+{
+  "id": "whl_20270130124",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Saskatoon Blades",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-01-31T00:00:00Z"
+},
+{
+  "id": "whl_20270130125",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-01-31T00:00:00Z"
+},
+{
+  "id": "whl_20270130126",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Swift Current Broncos",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-01-31T02:00:00Z"
+},
+{
+  "id": "whl_20270130127",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Prince George Cougars",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-01-31T02:00:00Z"
+},
+{
+  "id": "whl_20270130128",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Vancouver Giants",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-01-31T01:05:00Z"
+},
+{
+  "id": "whl_20270130129",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Kamloops Blazers",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-01-31T01:05:00Z"
+},
+{
+  "id": "whl_20270130130",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Prince Albert Raiders",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-01-31T01:05:00Z"
+},
+{
+  "id": "whl_20270130131",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Everett Silvertips",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-01-31T02:05:00Z"
+},
+{
+  "id": "whl_20270130132",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Red Deer Rebels",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-01-31T02:05:00Z"
+},
+{
+  "id": "whl_20270130133",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Wenatchee Wild",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-01-31T02:05:00Z"
+},
+{
+  "id": "whl_20270131134",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-01-31T22:00:00Z"
+},
+{
+  "id": "whl_20270131135",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-01-31T23:00:00Z"
+},
+  {
+  "id": "whl_2027020201",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-02-03T01:00:00Z"
+},
+{
+  "id": "whl_2027020202",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Kelowna Rockets",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-02-03T02:00:00Z"
+},
+{
+  "id": "whl_2027020203",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-03T02:05:00Z"
+},
+{
+  "id": "whl_2027020304",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Swift Current Broncos",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-04T01:00:00Z"
+},
+{
+  "id": "whl_2027020305",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Kelowna Rockets",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-02-04T02:00:00Z"
+},
+{
+  "id": "whl_2027020306",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-04T02:00:00Z"
+},
+{
+  "id": "whl_2027020507",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-02-06T01:00:00Z"
+},
+{
+  "id": "whl_2027020508",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-06T02:00:00Z"
+},
+{
+  "id": "whl_2027020509",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Regina Pats",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-06T02:00:00Z"
+},
+{
+  "id": "whl_2027020510",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Red Deer Rebels",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-06T02:00:00Z"
+},
+{
+  "id": "whl_2027020511",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-06T02:00:00Z"
+},
+{
+  "id": "whl_2027020512",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Everett Silvertips",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-02-06T03:00:00Z"
+},
+{
+  "id": "whl_2027020513",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Victoria Royals",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-02-06T02:05:00Z"
+},
+{
+  "id": "whl_2027020514",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-06T03:05:00Z"
+},
+{
+  "id": "whl_2027020515",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Wenatchee Wild",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-02-06T03:05:00Z"
+},
+{
+  "id": "whl_2027020616",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Saskatoon Blades",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-07T00:00:00Z"
+},
+{
+  "id": "whl_2027020617",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Calgary Hitmen",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-07T01:00:00Z"
+},
+{
+  "id": "whl_2027020618",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Swift Current Broncos",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-02-07T01:00:00Z"
+},
+{
+  "id": "whl_2027020619",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-07T01:00:00Z"
+},
+{
+  "id": "whl_2027020620",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Regina Pats",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-07T02:00:00Z"
+},
+{
+  "id": "whl_2027020621",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Prince Albert Raiders",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-02-07T01:00:00Z"
+},
+{
+  "id": "whl_2027020622",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Tri-City Americans",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-02-07T02:00:00Z"
+},
+{
+  "id": "whl_2027020623",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Victoria Royals",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-02-07T01:05:00Z"
+},
+{
+  "id": "whl_2027020624",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Penticton Vees",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-07T02:05:00Z"
+},
+{
+  "id": "whl_2027020625",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Wenatchee Wild",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-07T02:05:00Z"
+},
+{
+  "id": "whl_2027020626",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Kamloops Blazers",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-07T02:00:00Z"
+},
+{
+  "id": "whl_2027020727",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-07T23:00:00Z"
+},
+{
+  "id": "whl_2027020728",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Swift Current Broncos",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-07T23:00:00Z"
+},
+{
+  "id": "whl_2027020729",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Penticton Vees",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-07T23:00:00Z"
+},
+{
+  "id": "whl_2027020730",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Portland Winterhawks",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-08T00:05:00Z"
+},
+{
+  "id": "whl_2027020731",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Tri-City Americans",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-02-08T00:05:00Z"
+},
+{
+  "id": "whl_2027021032",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Swift Current Broncos",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-02-11T00:30:00Z"
+},
+{
+  "id": "whl_2027021033",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-11T02:00:00Z"
+},
+{
+  "id": "whl_2027021034",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Red Deer Rebels",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-11T02:00:00Z"
+},
+{
+  "id": "whl_2027021035",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Vancouver Giants",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-11T02:00:00Z"
+},
+{
+  "id": "whl_2027021036",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Everett Silvertips",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-11T03:05:00Z"
+},
+{
+  "id": "whl_2027021237",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-02-13T01:00:00Z"
+},
+{
+  "id": "whl_2027021238",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Calgary Hitmen",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-13T01:00:00Z"
+},
+{
+  "id": "whl_2027021239",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-02-13T01:00:00Z"
+},
+{
+  "id": "whl_2027021240",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Saskatoon Blades",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-13T02:00:00Z"
+},
+{
+  "id": "whl_2027021241",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Tri-City Americans",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-02-13T03:00:00Z"
+},
+{
+  "id": "whl_2027021242",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Kamloops Blazers",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-02-13T02:05:00Z"
+},
+{
+  "id": "whl_2027021243",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Prince George Cougars",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-13T02:05:00Z"
+},
+{
+  "id": "whl_2027021244",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Vancouver Giants",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-02-13T02:05:00Z"
+},
+{
+  "id": "whl_2027021245",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Everett Silvertips",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-13T03:05:00Z"
+},
+{
+  "id": "whl_2027021246",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Wenatchee Wild",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-13T03:05:00Z"
+},
+{
+  "id": "whl_2027021347",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Calgary Hitmen",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-14T00:00:00Z"
+},
+{
+  "id": "whl_2027021348",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Regina Pats",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-02-14T00:00:00Z"
+},
+{
+  "id": "whl_2027021349",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-02-14T01:00:00Z"
+},
+{
+  "id": "whl_2027021350",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Saskatoon Blades",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-14T02:00:00Z"
+},
+{
+  "id": "whl_2027021351",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Penticton Vees",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-14T01:00:00Z"
+},
+{
+  "id": "whl_2027021352",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Spokane Chiefs",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-02-14T02:00:00Z"
+},
+{
+  "id": "whl_2027021353",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Prince George Cougars",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-14T01:05:00Z"
+},
+{
+  "id": "whl_2027021354",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Portland Winterhawks",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-02-14T02:05:00Z"
+},
+{
+  "id": "whl_2027021355",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-02-14T02:05:00Z"
+},
+{
+  "id": "whl_2027021356",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Kelowna Rockets",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-14T02:00:00Z"
+},
+{
+  "id": "whl_2027021557",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Calgary Hitmen",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-02-15T20:00:00Z"
+},
+{
+  "id": "whl_2027021558",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-15T20:30:00Z"
+},
+{
+  "id": "whl_2027021559",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-02-15T21:00:00Z"
+},
+{
+  "id": "whl_2027021560",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-15T21:00:00Z"
+},
+{
+  "id": "whl_2027021561",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Saskatoon Blades",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-02-15T22:00:00Z"
+},
+{
+  "id": "whl_2027021562",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-15T21:00:00Z"
+},
+{
+  "id": "whl_2027021563",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Portland Winterhawks",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-15T21:00:00Z"
+},
+{
+  "id": "whl_2027021564",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Prince George Cougars",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-02-15T21:00:00Z"
+},
+{
+  "id": "whl_2027021565",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Tri-City Americans",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-02-15T21:05:00Z"
+},
+{
+  "id": "whl_2027021566",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Wenatchee Wild",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-15T21:05:00Z"
+},
+{
+  "id": "whl_2027021567",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Spokane Chiefs",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-02-16T00:00:00Z"
+},
+{
+  "id": "whl_2027021968",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Swift Current Broncos",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-02-20T01:00:00Z"
+},
+{
+  "id": "whl_2027021969",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-20T01:00:00Z"
+},
+{
+  "id": "whl_2027021970",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Calgary Hitmen",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-02-20T01:00:00Z"
+},
+{
+  "id": "whl_2027021971",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Penticton Vees",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-20T02:00:00Z"
+},
+{
+  "id": "whl_2027021972",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-20T02:00:00Z"
+},
+{
+  "id": "whl_2027021973",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Kelowna Rockets",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-20T02:00:00Z"
+},
+{
+  "id": "whl_2027021974",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Everett Silvertips",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-02-20T02:00:00Z"
+},
+{
+  "id": "whl_2027021975",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Tri-City Americans",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-02-20T03:00:00Z"
+},
+{
+  "id": "whl_2027021976",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Vancouver Giants",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-20T02:05:00Z"
+},
+{
+  "id": "whl_2027021977",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Portland Winterhawks",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-20T03:05:00Z"
+},
+{
+  "id": "whl_2027022078",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Regina Pats",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-21T00:00:00Z"
+},
+{
+  "id": "whl_2027022079",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-02-21T00:00:00Z"
+},
+{
+  "id": "whl_2027022080",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Calgary Hitmen",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-02-21T01:00:00Z"
+},
+{
+  "id": "whl_2027022081",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-02-21T01:00:00Z"
+},
+{
+  "id": "whl_2027022082",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Penticton Vees",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-21T02:00:00Z"
+},
+{
+  "id": "whl_2027022083",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Everett Silvertips",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-02-21T01:00:00Z"
+},
+{
+  "id": "whl_2027022084",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Wenatchee Wild",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-02-21T02:00:00Z"
+},
+{
+  "id": "whl_2027022085",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Kamloops Blazers",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-02-21T01:05:00Z"
+},
+{
+  "id": "whl_2027022086",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Spokane Chiefs",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-02-21T02:05:00Z"
+},
+{
+  "id": "whl_2027022087",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Victoria Royals",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-21T02:00:00Z"
+},
+{
+  "id": "whl_2027022188",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-02-22T00:00:00Z"
+},
+{
+  "id": "whl_2027022389",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-23T18:00:00Z"
+},
+{
+  "id": "whl_2027022390",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-24T01:00:00Z"
+},
+{
+  "id": "whl_2027022391",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Kelowna Rockets",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-24T02:05:00Z"
+},
+{
+  "id": "whl_2027022392",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Wenatchee Wild",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-24T03:05:00Z"
+},
+{
+  "id": "whl_2027022393",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Kamloops Blazers",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-24T03:05:00Z"
+},
+{
+  "id": "whl_2027022494",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-25T01:00:00Z"
+},
+{
+  "id": "whl_2027022495",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Regina Pats",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-02-25T01:00:00Z"
+},
+{
+  "id": "whl_2027022496",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Red Deer Rebels",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-02-25T01:00:00Z"
+},
+{
+  "id": "whl_2027022497",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-25T02:00:00Z"
+},
+{
+  "id": "whl_2027022498",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Saskatoon Blades",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-02-25T02:00:00Z"
+},
+{
+  "id": "whl_2027022499",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Kelowna Rockets",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-25T02:05:00Z"
+},
+{
+  "id": "whl_20270224100",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Kamloops Blazers",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-02-25T03:05:00Z"
+},
+{
+  "id": "whl_20270226101",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Red Deer Rebels",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-02-27T01:00:00Z"
+},
+{
+  "id": "whl_20270226102",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-02-27T01:00:00Z"
+},
+{
+  "id": "whl_20270226103",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Swift Current Broncos",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-27T02:00:00Z"
+},
+{
+  "id": "whl_20270226104",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Prince George Cougars",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-27T02:00:00Z"
+},
+{
+  "id": "whl_20270226105",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Penticton Vees",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-02-27T02:05:00Z"
+},
+{
+  "id": "whl_20270226106",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Saskatoon Blades",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-02-27T02:05:00Z"
+},
+{
+  "id": "whl_20270226107",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-27T03:05:00Z"
+},
+{
+  "id": "whl_20270226108",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Wenatchee Wild",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-02-27T03:05:00Z"
+},
+{
+  "id": "whl_20270226109",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Portland Winterhawks",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-02-27T03:05:00Z"
+},
+{
+  "id": "whl_20270227110",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Red Deer Rebels",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-28T00:00:00Z"
+},
+{
+  "id": "whl_20270227111",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Vancouver Giants",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-02-28T02:00:00Z"
+},
+{
+  "id": "whl_20270227112",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Calgary Hitmen",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-02-28T02:00:00Z"
+},
+{
+  "id": "whl_20270227113",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Prince George Cougars",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-02-28T01:00:00Z"
+},
+{
+  "id": "whl_20270227114",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Portland Winterhawks",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-02-28T02:00:00Z"
+},
+{
+  "id": "whl_20270227115",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Kelowna Rockets",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-02-28T01:05:00Z"
+},
+{
+  "id": "whl_20270227116",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Everett Silvertips",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-02-28T02:05:00Z"
+},
+{
+  "id": "whl_20270227117",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Tri-City Americans",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-02-28T02:05:00Z"
+},
+{
+  "id": "whl_20270228118",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-02-28T20:00:00Z"
+},
+{
+  "id": "whl_20270228119",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-02-28T20:00:00Z"
+},
+{
+  "id": "whl_20270228120",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Vancouver Giants",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-02-28T22:00:00Z"
+},
+{
+  "id": "whl_20270228121",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Saskatoon Blades",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-02-28T23:00:00Z"
+},
+{
+  "id": "whl_20270228122",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Tri-City Americans",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-01T00:00:00Z"
+},
+{
+  "id": "whl_20270228123",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Victoria Royals",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-01T00:05:00Z"
+},
+{
+  "id": "whl_20270228124",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Swift Current Broncos",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-01T01:00:00Z"
+},
+  {
+  "id": "whl_20270228122",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Tri-City Americans",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-01T00:00:00Z"
+},
+{
+  "id": "whl_20270228123",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Victoria Royals",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-01T00:05:00Z"
+},
+{
+  "id": "whl_20270228124",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Swift Current Broncos",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-01T01:00:00Z"
+},
+{
+  "id": "whl_2027030201",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-03T02:00:00Z"
+},
+{
+  "id": "whl_2027030202",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Spokane Chiefs",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-03T02:00:00Z"
+},
+{
+  "id": "whl_2027030203",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Saskatoon Blades",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-03T02:05:00Z"
+},
+{
+  "id": "whl_2027030304",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Vancouver Giants",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-03T18:00:00Z"
+},
+{
+  "id": "whl_2027030305",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-03-04T01:00:00Z"
+},
+{
+  "id": "whl_2027030306",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Prince Albert Raiders",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-04T01:00:00Z"
+},
+{
+  "id": "whl_2027030307",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Saskatoon Blades",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-04T02:00:00Z"
+},
+{
+  "id": "whl_2027030308",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Spokane Chiefs",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-04T02:00:00Z"
+},
+{
+  "id": "whl_2027030509",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-03-06T01:00:00Z"
+},
+{
+  "id": "whl_2027030510",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-03-06T01:00:00Z"
+},
+{
+  "id": "whl_2027030511",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Vancouver Giants",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-06T02:00:00Z"
+},
+{
+  "id": "whl_2027030512",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-06T02:00:00Z"
+},
+{
+  "id": "whl_2027030513",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Spokane Chiefs",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-06T02:00:00Z"
+},
+{
+  "id": "whl_2027030514",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Saskatoon Blades",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-06T02:00:00Z"
+},
+{
+  "id": "whl_2027030515",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Victoria Royals",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-06T02:05:00Z"
+},
+{
+  "id": "whl_2027030516",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Portland Winterhawks",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-03-06T03:05:00Z"
+},
+{
+  "id": "whl_2027030517",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Kelowna Rockets",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-06T03:05:00Z"
+},
+{
+  "id": "whl_2027030618",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-07T00:00:00Z"
+},
+{
+  "id": "whl_2027030619",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-07T00:00:00Z"
+},
+{
+  "id": "whl_2027030620",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Regina Pats",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-07T01:00:00Z"
+},
+{
+  "id": "whl_2027030621",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-03-07T02:00:00Z"
+},
+{
+  "id": "whl_2027030622",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Kamloops Blazers",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-07T01:05:00Z"
+},
+{
+  "id": "whl_2027030623",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Kelowna Rockets",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-07T02:05:00Z"
+},
+{
+  "id": "whl_2027030624",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Wenatchee Wild",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-07T02:05:00Z"
+},
+{
+  "id": "whl_2027030725",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Vancouver Giants",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-07T21:00:00Z"
+},
+{
+  "id": "whl_2027030726",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Regina Pats",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-07T23:00:00Z"
+},
+{
+  "id": "whl_2027030727",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Kelowna Rockets",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-08T00:00:00Z"
+},
+{
+  "id": "whl_2027030728",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Spokane Chiefs",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-03-07T23:05:00Z"
+},
+{
+  "id": "whl_2027030729",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Portland Winterhawks",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-08T00:05:00Z"
+},
+{
+  "id": "whl_2027030930",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Swift Current Broncos",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-10T01:00:00Z"
+},
+{
+  "id": "whl_2027030931",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Regina Pats",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-03-10T02:00:00Z"
+},
+{
+  "id": "whl_2027030932",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Penticton Vees",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-03-10T02:05:00Z"
+},
+{
+  "id": "whl_2027031033",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-03-11T01:00:00Z"
+},
+{
+  "id": "whl_2027031034",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-11T02:00:00Z"
+},
+{
+  "id": "whl_2027031035",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Wenatchee Wild",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-11T02:00:00Z"
+},
+{
+  "id": "whl_2027031036",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Penticton Vees",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-03-11T02:05:00Z"
+},
+{
+  "id": "whl_2027031237",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-03-13T01:00:00Z"
+},
+{
+  "id": "whl_2027031238",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-03-13T01:00:00Z"
+},
+{
+  "id": "whl_2027031239",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-13T01:00:00Z"
+},
+{
+  "id": "whl_2027031240",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Prince Albert Raiders",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-03-13T02:00:00Z"
+},
+{
+  "id": "whl_2027031241",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Calgary Hitmen",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-13T02:00:00Z"
+},
+{
+  "id": "whl_2027031242",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Wenatchee Wild",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-13T02:00:00Z"
+},
+{
+  "id": "whl_2027031243",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Penticton Vees",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-03-13T02:00:00Z"
+},
+{
+  "id": "whl_2027031244",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Kamloops Blazers",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-13T02:05:00Z"
+},
+{
+  "id": "whl_2027031245",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Portland Winterhawks",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-03-13T03:05:00Z"
+},
+{
+  "id": "whl_2027031246",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-13T03:05:00Z"
+},
+{
+  "id": "whl_2027031347",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-14T00:00:00Z"
+},
+{
+  "id": "whl_2027031348",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Swift Current Broncos",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-03-14T01:00:00Z"
+},
+{
+  "id": "whl_2027031349",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-14T01:00:00Z"
+},
+{
+  "id": "whl_2027031350",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-03-14T02:00:00Z"
+},
+{
+  "id": "whl_2027031351",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Kelowna Rockets",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-14T01:00:00Z"
+},
+{
+  "id": "whl_2027031352",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Wenatchee Wild",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-14T01:00:00Z"
+},
+{
+  "id": "whl_2027031353",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Vancouver Giants",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-14T01:05:00Z"
+},
+{
+  "id": "whl_2027031354",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Tri-City Americans",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-03-14T02:05:00Z"
+},
+{
+  "id": "whl_2027031355",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Portland Winterhawks",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-03-14T02:05:00Z"
+},
+{
+  "id": "whl_2027031356",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Victoria Royals",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-14T02:05:00Z"
+},
+{
+  "id": "whl_2027031457",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-03-14T22:00:00Z"
+},
+{
+  "id": "whl_2027031458",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Everett Silvertips",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-03-14T23:05:00Z"
+},
+{
+  "id": "whl_2027031459",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-15T00:00:00Z"
+},
+{
+  "id": "whl_2027031660",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-17T01:00:00Z"
+},
+{
+  "id": "whl_2027031661",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-17T01:00:00Z"
+},
+{
+  "id": "whl_2027031662",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Wenatchee Wild",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-03-17T02:00:00Z"
+},
+{
+  "id": "whl_2027031663",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-17T02:05:00Z"
+},
+{
+  "id": "whl_2027031764",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-03-18T01:00:00Z"
+},
+{
+  "id": "whl_2027031765",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Saskatoon Blades",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-03-18T01:00:00Z"
+},
+{
+  "id": "whl_2027031766",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-18T01:00:00Z"
+},
+{
+  "id": "whl_2027031767",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Victoria Royals",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-18T02:00:00Z"
+},
+{
+  "id": "whl_2027031768",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Everett Silvertips",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-03-18T02:00:00Z"
+},
+{
+  "id": "whl_2027031769",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Spokane Chiefs",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-18T02:05:00Z"
+},
+{
+  "id": "whl_2027031970",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-03-20T00:00:00Z"
+},
+{
+  "id": "whl_2027031971",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Swift Current Broncos",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-03-20T01:00:00Z"
+},
+{
+  "id": "whl_2027031972",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Regina Pats",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-03-20T01:00:00Z"
+},
+{
+  "id": "whl_2027031973",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-03-20T01:00:00Z"
+},
+{
+  "id": "whl_2027031974",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-20T01:00:00Z"
+},
+{
+  "id": "whl_2027031975",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Victoria Royals",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-20T02:00:00Z"
+},
+{
+  "id": "whl_2027031976",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Portland Winterhawks",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-20T02:00:00Z"
+},
+{
+  "id": "whl_2027031977",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Kamloops Blazers",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-20T02:05:00Z"
+},
+{
+  "id": "whl_2027031978",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Spokane Chiefs",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-03-20T02:05:00Z"
+},
+{
+  "id": "whl_2027031979",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Tri-City Americans",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-20T02:05:00Z"
+},
+{
+  "id": "whl_2027032080",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-21T00:00:00Z"
+},
+{
+  "id": "whl_2027032081",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Prince Albert Raiders",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-03-21T00:00:00Z"
+},
+{
+  "id": "whl_2027032082",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Saskatoon Blades",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-21T00:00:00Z"
+},
+{
+  "id": "whl_2027032083",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-21T00:00:00Z"
+},
+{
+  "id": "whl_2027032084",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Red Deer Rebels",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-03-21T01:00:00Z"
+},
+{
+  "id": "whl_2027032085",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Penticton Vees",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-21T01:00:00Z"
+},
+{
+  "id": "whl_2027032086",
+  "league": "WHL",
+  "team": "Prince George Cougars",
+  "opponent": "Victoria Royals",
+  "arena": "CN Centre - Prince George, BC",
+  "city": "Prince George, British Columbia",
+  "date": "2027-03-21T01:00:00Z"
+},
+{
+  "id": "whl_2027032087",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Everett Silvertips",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-03-21T01:00:00Z"
+},
+{
+  "id": "whl_2027032088",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Spokane Chiefs",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-21T01:00:00Z"
+},
+{
+  "id": "whl_2027032089",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Vancouver Giants",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-21T01:05:00Z"
+},
+{
+  "id": "whl_2027032090",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-21T01:05:00Z"
+},
+{
+  "id": "whl_2027032191",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Calgary Hitmen",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-21T22:00:00Z"
+},
+{
+  "id": "whl_2027032192",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Kelowna Rockets",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-03-21T23:00:00Z"
+},
+{
+  "id": "whl_2027032193",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Wenatchee Wild",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-03-21T23:00:00Z"
+},
+{
+  "id": "whl_2027032194",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Everett Silvertips",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-03-21T23:05:00Z"
+},
+{
+  "id": "whl_2027032395",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Saskatoon Blades",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-24T01:00:00Z"
+},
+{
+  "id": "whl_2027032496",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Regina Pats",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-25T01:00:00Z"
+},
+{
+  "id": "whl_2027032497",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Red Deer Rebels",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-03-25T01:00:00Z"
+},
+{
+  "id": "whl_2027032498",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-25T01:00:00Z"
+},
+{
+  "id": "whl_2027032499",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Prince George Cougars",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-25T01:35:00Z"
+},
+{
+  "id": "whl_20270324100",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-25T02:05:00Z"
+},
+{
+  "id": "whl_20270324101",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Kamloops Blazers",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-03-25T02:05:00Z"
+},
+{
+  "id": "whl_20270326102",
+  "league": "WHL",
+  "team": "Brandon Wheat Kings",
+  "opponent": "Regina Pats",
+  "arena": "Assiniboine Credit Union Place - Brandon, MB",
+  "city": "Brandon, Manitoba",
+  "date": "2027-03-27T00:00:00Z"
+},
+{
+  "id": "whl_20270326103",
+  "league": "WHL",
+  "team": "Calgary Hitmen",
+  "opponent": "Edmonton Oil Kings",
+  "arena": "Scotiabank Saddledome - Calgary, AB",
+  "city": "Calgary, Alberta",
+  "date": "2027-03-27T00:00:00Z"
+},
+{
+  "id": "whl_20270326104",
+  "league": "WHL",
+  "team": "Prince Albert Raiders",
+  "opponent": "Saskatoon Blades",
+  "arena": "Art Hauser Centre - Prince Albert, SK",
+  "city": "Prince Albert, Saskatchewan",
+  "date": "2027-03-27T01:00:00Z"
+},
+{
+  "id": "whl_20270326105",
+  "league": "WHL",
+  "team": "Swift Current Broncos",
+  "opponent": "Moose Jaw Warriors",
+  "arena": "InnovationPlex - Swift Current, SK",
+  "city": "Swift Current, Saskatchewan",
+  "date": "2027-03-27T01:00:00Z"
+},
+{
+  "id": "whl_20270326106",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Prince George Cougars",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-27T02:00:00Z"
+},
+{
+  "id": "whl_20270326107",
+  "league": "WHL",
+  "team": "Portland Winterhawks",
+  "opponent": "Seattle Thunderbirds",
+  "arena": "Veterans Memorial Coliseum - Portland, OR",
+  "city": "Portland, Oregon",
+  "date": "2027-03-27T02:00:00Z"
+},
+{
+  "id": "whl_20270326108",
+  "league": "WHL",
+  "team": "Victoria Royals",
+  "opponent": "Vancouver Giants",
+  "arena": "Save-On-Foods Memorial Centre - Victoria, BC",
+  "city": "Victoria, British Columbia",
+  "date": "2027-03-27T02:05:00Z"
+},
+{
+  "id": "whl_20270326109",
+  "league": "WHL",
+  "team": "Penticton Vees",
+  "opponent": "Kelowna Rockets",
+  "arena": "South Okanagan Events Centre - Penticton, BC",
+  "city": "Penticton, British Columbia",
+  "date": "2027-03-27T02:05:00Z"
+},
+{
+  "id": "whl_20270326110",
+  "league": "WHL",
+  "team": "Tri-City Americans",
+  "opponent": "Spokane Chiefs",
+  "arena": "Toyota Center - Kennewick, WA",
+  "city": "Kennewick, Washington",
+  "date": "2027-03-27T02:05:00Z"
+},
+{
+  "id": "whl_20270326111",
+  "league": "WHL",
+  "team": "Everett Silvertips",
+  "opponent": "Wenatchee Wild",
+  "arena": "Angel of the Winds Arena - Everett, WA",
+  "city": "Everett, Washington",
+  "date": "2027-03-27T02:05:00Z"
+},
+{
+  "id": "whl_20270327112",
+  "league": "WHL",
+  "team": "Moose Jaw Warriors",
+  "opponent": "Swift Current Broncos",
+  "arena": "Temple Gardens Centre - Moose Jaw, SK",
+  "city": "Moose Jaw, Saskatchewan",
+  "date": "2027-03-28T00:00:00Z"
+},
+{
+  "id": "whl_20270327113",
+  "league": "WHL",
+  "team": "Regina Pats",
+  "opponent": "Brandon Wheat Kings",
+  "arena": "Brandt Centre - Regina, SK",
+  "city": "Regina, Saskatchewan",
+  "date": "2027-03-28T00:00:00Z"
+},
+{
+  "id": "whl_20270327114",
+  "league": "WHL",
+  "team": "Lethbridge Hurricanes",
+  "opponent": "Medicine Hat Tigers",
+  "arena": "VisitLethbridge.com Arena - Lethbridge, AB",
+  "city": "Lethbridge, Alberta",
+  "date": "2027-03-28T00:00:00Z"
+},
+{
+  "id": "whl_20270327115",
+  "league": "WHL",
+  "team": "Red Deer Rebels",
+  "opponent": "Calgary Hitmen",
+  "arena": "Marchant Crane Centrium - Red Deer, AB",
+  "city": "Red Deer, Alberta",
+  "date": "2027-03-28T00:00:00Z"
+},
+{
+  "id": "whl_20270327116",
+  "league": "WHL",
+  "team": "Saskatoon Blades",
+  "opponent": "Prince Albert Raiders",
+  "arena": "SaskTel Centre - Saskatoon, SK",
+  "city": "Saskatoon, Saskatchewan",
+  "date": "2027-03-28T01:00:00Z"
+},
+{
+  "id": "whl_20270327117",
+  "league": "WHL",
+  "team": "Kamloops Blazers",
+  "opponent": "Prince George Cougars",
+  "arena": "Sandman Centre - Kamloops, BC",
+  "city": "Kamloops, British Columbia",
+  "date": "2027-03-28T01:00:00Z"
+},
+{
+  "id": "whl_20270327118",
+  "league": "WHL",
+  "team": "Wenatchee Wild",
+  "opponent": "Everett Silvertips",
+  "arena": "Town Toyota Center - Wenatchee, WA",
+  "city": "Wenatchee, Washington",
+  "date": "2027-03-28T01:00:00Z"
+},
+{
+  "id": "whl_20270327119",
+  "league": "WHL",
+  "team": "Kelowna Rockets",
+  "opponent": "Penticton Vees",
+  "arena": "Prospera Place - Kelowna, BC",
+  "city": "Kelowna, British Columbia",
+  "date": "2027-03-28T01:05:00Z"
+},
+{
+  "id": "whl_20270327120",
+  "league": "WHL",
+  "team": "Seattle Thunderbirds",
+  "opponent": "Portland Winterhawks",
+  "arena": "accesso ShoWare Center - Kent, WA",
+  "city": "Kent, Washington",
+  "date": "2027-03-28T01:05:00Z"
+},
+{
+  "id": "whl_20270327121",
+  "league": "WHL",
+  "team": "Spokane Chiefs",
+  "opponent": "Tri-City Americans",
+  "arena": "Numerica Veterans Arena - Spokane, WA",
+  "city": "Spokane, Washington",
+  "date": "2027-03-28T01:05:00Z"
+},
+{
+  "id": "whl_20270327122",
+  "league": "WHL",
+  "team": "Vancouver Giants",
+  "opponent": "Victoria Royals",
+  "arena": "Langley Events Centre - Langley, BC",
+  "city": "Langley, British Columbia",
+  "date": "2027-03-28T02:00:00Z"
+},
+{
+  "id": "whl_20270328123",
+  "league": "WHL",
+  "team": "Medicine Hat Tigers",
+  "opponent": "Lethbridge Hurricanes",
+  "arena": "Co-op Place - Medicine Hat, AB",
+  "city": "Medicine Hat, Alberta",
+  "date": "2027-03-28T22:00:00Z"
+},
+{
+  "id": "whl_20270328124",
+  "league": "WHL",
+  "team": "Edmonton Oil Kings",
+  "opponent": "Red Deer Rebels",
+  "arena": "Rogers Place - Edmonton, AB",
+  "city": "Edmonton, Alberta",
+  "date": "2027-03-28T22:00:00Z"
+},
+  
 ]
