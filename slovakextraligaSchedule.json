@@ -1,884 +1,4 @@
 [
-  {
-  "id": "slovakextraliga_2026111101",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HC Košice",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111102",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "HC Prešov",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111103",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HK Poprad",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-11-11T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111104",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-11-11T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111105",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HK Nitra",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-11-11T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111106",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-11-11T17:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111307",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111308",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111309",
-  "league": "slovakextraliga",
-  "team": "HK Spišská Nová Ves",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "TiposBet Arena Spišská Nová Ves",
-  "city": "Spišská Nová Ves, Slovakia",
-  "date": "2026-11-13T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111310",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HKM Zvolen",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-11-13T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111311",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-11-13T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111412",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Trenčín",
-  "opponent": "HC Prešov",
-  "arena": "Zimný štadión Pavla Demitru",
-  "city": "Trenčín, Slovakia",
-  "date": "2026-11-14T18:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111513",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-11-15T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111514",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "Vlci Žilina",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-11-15T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111515",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "HC Košice",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-11-15T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111516",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HK Nitra",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-11-15T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111517",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HK Poprad",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-11-15T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026111718",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-11-17T17:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112019",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HKM Zvolen",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112020",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112021",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-11-20T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112022",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-11-20T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112023",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-11-20T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112124",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HC Slovan Bratislava",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-11-21T18:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112225",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Trenčín",
-  "opponent": "HC Košice",
-  "arena": "Zimný štadión Pavla Demitru",
-  "city": "Trenčín, Slovakia",
-  "date": "2026-11-22T13:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112226",
-  "league": "slovakextraliga",
-  "team": "HK Spišská Nová Ves",
-  "opponent": "HK Nitra",
-  "arena": "TiposBet Arena Spišská Nová Ves",
-  "city": "Spišská Nová Ves, Slovakia",
-  "date": "2026-11-22T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112227",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HK Poprad",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-11-22T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112228",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-11-22T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112229",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "Vlci Žilina",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-11-22T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112430",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112431",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112432",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112433",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HKM Zvolen",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-11-24T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112434",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-11-24T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112435",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HC Prešov",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-11-24T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112736",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HC Prešov",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112737",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112738",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-11-27T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112739",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HC Slovan Bratislava",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-11-27T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112740",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-11-27T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112741",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-11-27T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112942",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Trenčín",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Zimný štadión Pavla Demitru",
-  "city": "Trenčín, Slovakia",
-  "date": "2026-11-29T14:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112943",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HK Nitra",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-11-29T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112944",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HK Poprad",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-11-29T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112945",
-  "league": "slovakextraliga",
-  "team": "HK Spišská Nová Ves",
-  "opponent": "Vlci Žilina",
-  "arena": "TiposBet Arena Spišská Nová Ves",
-  "city": "Spišská Nová Ves, Slovakia",
-  "date": "2026-11-29T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026112946",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-11-29T16:15:00Z"
-},
- 
-  {
-  "id": "slovakextraliga_2026120101",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HK Poprad",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-12-01T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120402",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120403",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "HKM Zvolen",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120404",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HK Nitra",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120405",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HC Prešov",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-04T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120406",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-12-04T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120607",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Trenčín",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Zimný štadión Pavla Demitru",
-  "city": "Trenčín, Slovakia",
-  "date": "2026-12-06T14:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120608",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-12-06T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120609",
-  "league": "slovakextraliga",
-  "team": "HK Spišská Nová Ves",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "TiposBet Arena Spišská Nová Ves",
-  "city": "Spišská Nová Ves, Slovakia",
-  "date": "2026-12-06T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120610",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HC Slovan Bratislava",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-12-06T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026120611",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HK Nitra",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-06T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121312",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "Vlci Žilina",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-12-13T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121513",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HK Nitra",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121514",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121515",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HC Košice",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-15T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121516",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-12-15T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121517",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HC Prešov",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-12-15T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121518",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HK Poprad",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-12-15T17:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121819",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HKM Zvolen",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121820",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121821",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-18T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121822",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HC Košice",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-12-18T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121823",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HC Slovan Bratislava",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-12-18T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121824",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-12-18T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026121925",
-  "league": "slovakextraliga",
-  "team": "HK Spišská Nová Ves",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "TiposBet Arena Spišská Nová Ves",
-  "city": "Spišská Nová Ves, Slovakia",
-  "date": "2026-12-19T18:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122026",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Trenčín",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Zimný štadión Pavla Demitru",
-  "city": "Trenčín, Slovakia",
-  "date": "2026-12-20T14:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122027",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HK Poprad",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-12-20T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122028",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HKM Zvolen",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-12-20T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122029",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-12-20T15:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122030",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "Vlci Žilina",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-12-20T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122231",
-  "league": "slovakextraliga",
-  "team": "HC 05 Banská Bystrica",
-  "opponent": "HK Nitra",
-  "arena": "Tipsport Arena Banská Bystrica",
-  "city": "Banská Bystrica, Slovakia",
-  "date": "2026-12-22T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122232",
-  "league": "slovakextraliga",
-  "team": "HK Dukla Michalovce",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "TiposBet Arena Michalovce",
-  "city": "Michalovce, Slovakia",
-  "date": "2026-12-22T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122233",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "HC Prešov",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-12-22T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122234",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HC Slovan Bratislava",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-22T16:30:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122235",
-  "league": "slovakextraliga",
-  "team": "HKM Zvolen",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "TiposBet Arena Zvolen",
-  "city": "Zvolen, Slovakia",
-  "date": "2026-12-22T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122236",
-  "league": "slovakextraliga",
-  "team": "MHK 32 Liptovský Mikuláš",
-  "opponent": "HC Košice",
-  "arena": "JL Aréna",
-  "city": "Liptovský Mikuláš, Slovakia",
-  "date": "2026-12-22T17:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122637",
-  "league": "slovakextraliga",
-  "team": "HC Košice",
-  "opponent": "HK Dukla Michalovce",
-  "arena": "Steel Arena",
-  "city": "Košice, Slovakia",
-  "date": "2026-12-26T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122638",
-  "league": "slovakextraliga",
-  "team": "HC Slovan Bratislava",
-  "opponent": "HK Dukla Trenčín",
-  "arena": "Tipos Arena",
-  "city": "Bratislava, Slovakia",
-  "date": "2026-12-26T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122639",
-  "league": "slovakextraliga",
-  "team": "HK Nitra",
-  "opponent": "HKM Zvolen",
-  "arena": "Tipsport Arena Nitra",
-  "city": "Nitra, Slovakia",
-  "date": "2026-12-26T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122640",
-  "league": "slovakextraliga",
-  "team": "HK Poprad",
-  "opponent": "MHK 32 Liptovský Mikuláš",
-  "arena": "Zimný štadión Poprad",
-  "city": "Poprad, Slovakia",
-  "date": "2026-12-26T15:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122641",
-  "league": "slovakextraliga",
-  "team": "Vlci Žilina",
-  "opponent": "HC 05 Banská Bystrica",
-  "arena": "Niké Arena",
-  "city": "Žilina, Slovakia",
-  "date": "2026-12-26T16:00:00Z"
-},
-
-{
-  "id": "slovakextraliga_2026122642",
-  "league": "slovakextraliga",
-  "team": "HC Prešov",
-  "opponent": "HK Spišská Nová Ves",
-  "arena": "Zimný štadión Prešov",
-  "city": "Prešov, Slovakia",
-  "date": "2026-12-26T18:00:00Z"
-},
-
 {
   "id": "slovakextraliga_2026122843",
   "league": "slovakextraliga",
@@ -997,6 +117,1282 @@
   "arena": "Tipos Arena",
   "city": "Bratislava, Slovakia",
   "date": "2026-12-30T17:30:00Z"
+},
+  {
+  "id": "slovakextraliga_2027010301",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HK Nitra",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-01-03T14:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010302",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-01-03T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010303",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HC Košice",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-01-03T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010304",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HC Prešov",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-01-03T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010305",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-01-03T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010306",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-01-03T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010507",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010508",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-01-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010509",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HK Poprad",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-01-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010510",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HKM Zvolen",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010511",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-01-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010512",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "Vlci Žilina",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-05T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010813",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "Vlci Žilina",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010814",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HC Košice",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010815",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HC Prešov",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-01-08T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010816",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010817",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HK Nitra",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010818",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HK Poprad",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-01-08T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027010919",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-09T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011020",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-01-10T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011021",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-01-10T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011022",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-01-10T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011023",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-01-10T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011024",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HKM Zvolen",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-01-10T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011525",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011526",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "Vlci Žilina",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011527",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HKM Zvolen",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-01-15T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011528",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011529",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011530",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-01-15T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011631",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HK Nitra",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-01-16T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011732",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HK Poprad",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-01-17T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011733",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-17T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011734",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "Vlci Žilina",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-17T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011735",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HC Prešov",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-01-17T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027011736",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HC Košice",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-01-17T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012237",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012238",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012239",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-01-22T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012240",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HC Prešov",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012241",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HKM Zvolen",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-01-22T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012242",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-22T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012443",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HC Prešov",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-01-24T10:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012444",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HK Nitra",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-24T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012445",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-24T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012446",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HK Poprad",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-01-24T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012447",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HC Košice",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-01-24T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012448",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "Vlci Žilina",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-01-24T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012949",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012950",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012951",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HKM Zvolen",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012952",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-01-29T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012953",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-01-29T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027012954",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HC Prešov",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-01-29T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013055",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-01-30T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013056",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "Vlci Žilina",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-01-30T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013057",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-01-30T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013058",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HC Košice",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-01-30T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013059",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HK Poprad",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-01-30T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027013060",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HK Nitra",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-01-30T18:00:00Z"
+},
+  {
+  "id": "slovakextraliga_2027020201",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HC Prešov",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020202",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020203",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HK Poprad",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-02-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020204",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "Vlci Žilina",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-02-02T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020205",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-02-02T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020206",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HK Nitra",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-02-02T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020507",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020508",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HK Nitra",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020509",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HC Prešov",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020510",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-02-05T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020511",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HKM Zvolen",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-02-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020512",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-02-05T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020713",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-02-07T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020714",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020715",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "Vlci Žilina",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020716",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-02-07T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020717",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HK Poprad",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-02-07T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027020718",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-02-07T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021419",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HC Prešov",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-02-14T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021420",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HKM Zvolen",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-02-14T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021421",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HC Košice",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-02-14T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021422",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-02-14T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021423",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-02-14T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021624",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-16T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021625",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "Vlci Žilina",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-02-16T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021626",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-02-16T17:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021927",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "Vlci Žilina",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021928",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021929",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-02-19T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021930",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021931",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HKM Zvolen",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027021932",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-02-19T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022033",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-02-20T18:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022134",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-02-21T14:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022135",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HC Košice",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022136",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HC Prešov",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-02-21T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022137",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HK Nitra",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-02-21T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022138",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HK Poprad",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-02-21T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022639",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022640",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022641",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022642",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-02-26T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022643",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HKM Zvolen",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022644",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-02-26T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022745",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "Vlci Žilina",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-02-27T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022846",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022847",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "HC Košice",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022848",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-02-28T15:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022849",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HK Nitra",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-02-28T16:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027022850",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HK Poprad",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-02-28T16:00:00Z"
+},
+  {
+  "id": "slovakextraliga_2027030201",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030202",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HKM Zvolen",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030203",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030204",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "Vlci Žilina",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Niké Arena",
+  "city": "Žilina, Slovakia",
+  "date": "2027-03-02T16:30:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030205",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-03-02T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030206",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-03-02T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030507",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Prešov",
+  "opponent": "HC Slovan Bratislava",
+  "arena": "Zimný štadión Prešov",
+  "city": "Prešov, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030508",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Michalovce",
+  "opponent": "Vlci Žilina",
+  "arena": "TiposBet Arena Michalovce",
+  "city": "Michalovce, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030509",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Dukla Trenčín",
+  "opponent": "HC Košice",
+  "arena": "Zimný štadión Pavla Demitru",
+  "city": "Trenčín, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030510",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Spišská Nová Ves",
+  "opponent": "HK Nitra",
+  "arena": "TiposBet Arena Spišská Nová Ves",
+  "city": "Spišská Nová Ves, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030511",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "HK Poprad",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030512",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "MHK 32 Liptovský Mikuláš",
+  "opponent": "HC 05 Banská Bystrica",
+  "arena": "JL Aréna",
+  "city": "Liptovský Mikuláš, Slovakia",
+  "date": "2027-03-05T17:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030713",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC 05 Banská Bystrica",
+  "opponent": "HK Dukla Michalovce",
+  "arena": "Tipsport Arena Banská Bystrica",
+  "city": "Banská Bystrica, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030714",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Košice",
+  "opponent": "HK Spišská Nová Ves",
+  "arena": "Steel Arena",
+  "city": "Košice, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030715",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HC Slovan Bratislava",
+  "opponent": "MHK 32 Liptovský Mikuláš",
+  "arena": "Tipos Arena",
+  "city": "Bratislava, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030716",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Nitra",
+  "opponent": "HC Prešov",
+  "arena": "Tipsport Arena Nitra",
+  "city": "Nitra, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030717",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HK Poprad",
+  "opponent": "HK Dukla Trenčín",
+  "arena": "Zimný štadión Poprad",
+  "city": "Poprad, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
+},
+
+{
+  "id": "slovakextraliga_2027030718",
+  "league": "SLOVAKEXTRALIGA",
+  "team": "HKM Zvolen",
+  "opponent": "Vlci Žilina",
+  "arena": "TiposBet Arena Zvolen",
+  "city": "Zvolen, Slovakia",
+  "date": "2027-03-07T15:00:00Z"
 }
-  
 ]
