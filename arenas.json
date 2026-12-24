@@ -9475,7 +9475,7 @@
     "endDate": null
   },
   {
-    "teamName": "PWHL Detroit",
+    "teamName": "Detroit Clutch",
     "teamCode": "DET",
     "arena": "Little Caesars Arena",
     "arenaId": "little_caesars_arena_detroit",
@@ -9495,7 +9495,7 @@
     "endDate": null
   },
   {
-    "teamName": "PWHL Hamilton",
+    "teamName": "Hamilton Havoc",
     "teamCode": "HAM",
     "arena": "TD Coliseum",
     "arenaId": "td_coliseum_hamilton",
@@ -9514,8 +9514,8 @@
     "endDate": null
   },
   {
-    "teamName": "PWHL Las Vegas",
-    "teamCode": "LV",
+    "teamName": "Vegas Vanguards",
+    "teamCode": "VEG",
     "arena": "T-Mobile Arena",
     "arenaId": "t_mobile_arena_paradise",
     "city": "Paradise, Nevada",
@@ -9611,7 +9611,7 @@
     "arenaId": "canadian_tire_centre_ottawa"
   },
   {
-    "teamName": "PWHL San Jose",
+    "teamName": "San Jose Sea Lions",
     "teamCode": "SJ",
     "arena": "SAP Center",
     "arenaId": "sap_center_san_jose",
