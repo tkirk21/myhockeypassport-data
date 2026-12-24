@@ -557,6 +557,425 @@
   "arena": "Benchmark International Arena",
   "city": "Tampa, Florida",
   "date": "2027-01-31T18:00:00Z"
+},
+  {
+  "id": "pwhl_2027020201",
+  "league": "PWHL",
+  "team": "Toronto Sceptres",
+  "opponent": "Boston Fleet",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-02T23:30:00Z"
+},
+
+{
+  "id": "pwhl_2027020202",
+  "league": "PWHL",
+  "team": "Minnesota Frost",
+  "opponent": "Vegas Vanguards",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-02-03T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020303",
+  "league": "PWHL",
+  "team": "Ottawa Charge",
+  "opponent": "Hamilton Havoc",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-03T23:30:00Z"
+},
+
+{
+  "id": "pwhl_2027020404",
+  "league": "PWHL",
+  "team": "New York Sirens",
+  "opponent": "Vegas Vanguards",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-02-05T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020405",
+  "league": "PWHL",
+  "team": "Detroit Clutch",
+  "opponent": "Minnesota Frost",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-02-05T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020406",
+  "league": "PWHL",
+  "team": "Seattle Torrent",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-02-05T03:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020607",
+  "league": "PWHL",
+  "team": "Minnesota Frost",
+  "opponent": "San Jose Sea Lions",
+  "arena": "Lenovo Center",
+  "city": "Raleigh, North Carolina",
+  "date": "2027-02-06T17:30:00Z"
+},
+
+{
+  "id": "pwhl_2027020608",
+  "league": "PWHL",
+  "team": "Ottawa Charge",
+  "opponent": "Montreal Victoire",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-02-06T19:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020609",
+  "league": "PWHL",
+  "team": "Boston Fleet",
+  "opponent": "Detroit Clutch",
+  "arena": "Agganis Arena",
+  "city": "Boston, Massachusetts",
+  "date": "2027-02-07T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020710",
+  "league": "PWHL",
+  "team": "New York Sirens",
+  "opponent": "Seattle Torrent",
+  "arena": "UBS Arena",
+  "city": "Elmont, New York",
+  "date": "2027-02-07T20:30:00Z"
+},
+
+{
+  "id": "pwhl_2027020711",
+  "league": "PWHL",
+  "team": "Vegas Vanguards",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "Ball Arena",
+  "city": "Denver, Colorado",
+  "date": "2027-02-07T23:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020912",
+  "league": "PWHL",
+  "team": "New York Sirens",
+  "opponent": "San Jose Sea Lions",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-02-10T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027020913",
+  "league": "PWHL",
+  "team": "Toronto Sceptres",
+  "opponent": "Ottawa Charge",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-10T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021014",
+  "league": "PWHL",
+  "team": "Hamilton Havoc",
+  "opponent": "Boston Fleet",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-11T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021015",
+  "league": "PWHL",
+  "team": "Vancouver Goldeneyes",
+  "opponent": "Minnesota Frost",
+  "arena": "Pacific Coliseum",
+  "city": "Vancouver, British Columbia",
+  "date": "2027-02-11T02:30:00Z"
+},
+
+{
+  "id": "pwhl_2027021116",
+  "league": "PWHL",
+  "team": "Vegas Vanguards",
+  "opponent": "Seattle Torrent",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-02-12T03:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021217",
+  "league": "PWHL",
+  "team": "Montreal Victoire",
+  "opponent": "Boston Fleet",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021318",
+  "league": "PWHL",
+  "team": "San Jose Sea Lions",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia, Pennsylvania",
+  "date": "2027-02-13T18:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021319",
+  "league": "PWHL",
+  "team": "Seattle Torrent",
+  "opponent": "Detroit Clutch",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-02-13T20:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021520",
+  "league": "PWHL",
+  "team": "New York Sirens",
+  "opponent": "Toronto Sceptres",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-02-15T19:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021521",
+  "league": "PWHL",
+  "team": "Hamilton Havoc",
+  "opponent": "Ottawa Charge",
+  "arena": "Scotiabank Saddledome",
+  "city": "Calgary, Alberta",
+  "date": "2027-02-15T22:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021722",
+  "league": "PWHL",
+  "team": "Boston Fleet",
+  "opponent": "Seattle Torrent",
+  "arena": "Agganis Arena",
+  "city": "Boston, Massachusetts",
+  "date": "2027-02-18T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021723",
+  "league": "PWHL",
+  "team": "Montreal Victoire",
+  "opponent": "Toronto Sceptres",
+  "arena": "Place Bell",
+  "city": "Laval, Quebec",
+  "date": "2027-02-18T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021724",
+  "league": "PWHL",
+  "team": "Minnesota Frost",
+  "opponent": "New York Sirens",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-02-18T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021725",
+  "league": "PWHL",
+  "team": "San Jose Sea Lions",
+  "opponent": "Ottawa Charge",
+  "arena": "SAP Center",
+  "city": "San Jose, California",
+  "date": "2027-02-18T03:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021926",
+  "league": "PWHL",
+  "team": "Detroit Clutch",
+  "opponent": "Hamilton Havoc",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027021927",
+  "league": "PWHL",
+  "team": "Vegas Vanguards",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-02-20T03:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022028",
+  "league": "PWHL",
+  "team": "Boston Fleet",
+  "opponent": "Montreal Victoire",
+  "arena": "Crypto.com Arena",
+  "city": "Los Angeles, California",
+  "date": "2027-02-20T20:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022029",
+  "league": "PWHL",
+  "team": "Toronto Sceptres",
+  "opponent": "Seattle Torrent",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-21T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022030",
+  "league": "PWHL",
+  "team": "Minnesota Frost",
+  "opponent": "Ottawa Charge",
+  "arena": "Grand Casino Arena",
+  "city": "Saint Paul, Minnesota",
+  "date": "2027-02-21T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022131",
+  "league": "PWHL",
+  "team": "San Jose Sea Lions",
+  "opponent": "Detroit Clutch",
+  "arena": "SAP Center",
+  "city": "San Jose, California",
+  "date": "2027-02-22T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022332",
+  "league": "PWHL",
+  "team": "Hamilton Havoc",
+  "opponent": "New York Sirens",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-24T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022333",
+  "league": "PWHL",
+  "team": "Vegas Vanguards",
+  "opponent": "Montreal Victoire",
+  "arena": "T-Mobile Arena",
+  "city": "Paradise, Nevada",
+  "date": "2027-02-24T03:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022434",
+  "league": "PWHL",
+  "team": "Ottawa Charge",
+  "opponent": "Seattle Torrent",
+  "arena": "Canadian Tire Centre",
+  "city": "Ottawa, Ontario",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022435",
+  "league": "PWHL",
+  "team": "Detroit Clutch",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-02-25T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022636",
+  "league": "PWHL",
+  "team": "Detroit Clutch",
+  "opponent": "Vegas Vanguards",
+  "arena": "Little Caesars Arena",
+  "city": "Detroit, Michigan",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022737",
+  "league": "PWHL",
+  "team": "Toronto Sceptres",
+  "opponent": "Minnesota Frost",
+  "arena": "Coca-Cola Coliseum",
+  "city": "Toronto, Ontario",
+  "date": "2027-02-27T19:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022738",
+  "league": "PWHL",
+  "team": "Boston Fleet",
+  "opponent": "Vancouver Goldeneyes",
+  "arena": "TD Garden",
+  "city": "Boston, Massachusetts",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022839",
+  "league": "PWHL",
+  "team": "Hamilton Havoc",
+  "opponent": "Montreal Victoire",
+  "arena": "TD Coliseum",
+  "city": "Hamilton, Ontario",
+  "date": "2027-02-28T18:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022840",
+  "league": "PWHL",
+  "team": "Detroit Clutch",
+  "opponent": "San Jose Sea Lions",
+  "arena": "Nationwide Arena",
+  "city": "Columbus, Ohio",
+  "date": "2027-02-28T19:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022841",
+  "league": "PWHL",
+  "team": "New York Sirens",
+  "opponent": "Ottawa Charge",
+  "arena": "Prudential Center",
+  "city": "Newark, New Jersey",
+  "date": "2027-03-01T00:00:00Z"
+},
+
+{
+  "id": "pwhl_2027022842",
+  "league": "PWHL",
+  "team": "Seattle Torrent",
+  "opponent": "Vegas Vanguards",
+  "arena": "Climate Pledge Arena",
+  "city": "Seattle, Washington",
+  "date": "2027-03-01T00:00:00Z"
 }
 
   
