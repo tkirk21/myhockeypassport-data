@@ -21575,7 +21575,26 @@
     "timezone": "America/Vancouver",
     "startDate": "2026-11-24",
     "endDate": "2026-11-25"
-  }
+  },
+  {
+  "teamName": "Vegas Vanguards",
+  "teamCode": "VEG",
+  "arena": "Lee's Family Forum",
+  "arenaId": "lees_family_forum_henderson",
+  "city": "Henderson, Nevada",
+  "address": "200 S Green Valley Pkwy, Henderson, NV 89012",
+  "website": "https://www.thepwhl.com/en/teams/vegas-vanguards",
+  "latitude": 36.018977,
+  "longitude": -115.081632,
+  "capacity": 5567,
+  "colorCode": "#687030",
+  "colorCode2": "#FDB71C",
+  "colorCode3": "#0A1F41",
+  "league": "PWHL",
+  "timezone": "America/Los_Angeles",
+  "startDate": "2027-04-14",
+  "endDate": "2027-04-15"
+}
 
   
   
