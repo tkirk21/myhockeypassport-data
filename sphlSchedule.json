@@ -1,1044 +1,4 @@
 [
-  {
-    "id": "sphl_2026110101",
-    "league": "SPHL",
-    "team": "Pensacola Ice Flyers",
-    "opponent": "Birmingham Bulls",
-    "arena": "Pensacola Bay Center",
-    "city": "Pensacola, Florida",
-    "date": "2026-11-01T21:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110502",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Roanoke Rail Yard Dawgs",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-05T15:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110503",
-    "league": "SPHL",
-    "team": "Knoxville Ice Bears",
-    "opponent": "Macon Mayhem",
-    "arena": "Knoxville Civic Coliseum",
-    "city": "Knoxville, Tennessee",
-    "date": "2026-11-06T00:30:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110604",
-    "league": "SPHL",
-    "team": "Athens Rock Lobsters",
-    "opponent": "Fayetteville Marksmen",
-    "arena": "Akins Ford Arena",
-    "city": "Athens, Georgia",
-    "date": "2026-11-07T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110605",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Pensacola Ice Flyers",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-07T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110606",
-    "league": "SPHL",
-    "team": "Birmingham Bulls",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Pelham Civic Complex",
-    "city": "Pelham, Alabama",
-    "date": "2026-11-07T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110607",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Macon Mayhem",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-07T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110608",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-07T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110609",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-07T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110710",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Huntsville Havoc",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-07T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110711",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Pensacola Ice Flyers",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-08T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110712",
-    "league": "SPHL",
-    "team": "Athens Rock Lobsters",
-    "opponent": "Birmingham Bulls",
-    "arena": "Akins Ford Arena",
-    "city": "Athens, Georgia",
-    "date": "2026-11-08T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110713",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-08T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026110814",
-    "league": "SPHL",
-    "team": "Knoxville Ice Bears",
-    "opponent": "Huntsville Havoc",
-    "arena": "Knoxville Civic Coliseum",
-    "city": "Knoxville, Tennessee",
-    "date": "2026-11-08T20:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111015",
-    "league": "SPHL",
-    "team": "Evansville Thunderbolts",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Ford Center",
-    "city": "Evansville, Indiana",
-    "date": "2026-11-10T15:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111216",
-    "league": "SPHL",
-    "team": "Birmingham Bulls",
-    "opponent": "Macon Mayhem",
-    "arena": "Pelham Civic Complex",
-    "city": "Pelham, Alabama",
-    "date": "2026-11-13T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111317",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Birmingham Bulls",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-14T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111318",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-14T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111319",
-    "league": "SPHL",
-    "team": "Knoxville Ice Bears",
-    "opponent": "Huntsville Havoc",
-    "arena": "Knoxville Civic Coliseum",
-    "city": "Knoxville, Tennessee",
-    "date": "2026-11-14T00:30:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111320",
-    "league": "SPHL",
-    "team": "Evansville Thunderbolts",
-    "opponent": "Peoria Rivermen",
-    "arena": "Ford Center",
-    "city": "Evansville, Indiana",
-    "date": "2026-11-14T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111321",
-    "league": "SPHL",
-    "team": "Pensacola Ice Flyers",
-    "opponent": "Macon Mayhem",
-    "arena": "Pensacola Bay Center",
-    "city": "Pensacola, Florida",
-    "date": "2026-11-14T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111322",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-14T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111423",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Birmingham Bulls",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-14T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111424",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-15T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111425",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-15T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111426",
-    "league": "SPHL",
-    "team": "Pensacola Ice Flyers",
-    "opponent": "Macon Mayhem",
-    "arena": "Pensacola Bay Center",
-    "city": "Pensacola, Florida",
-    "date": "2026-11-15T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111427",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-15T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111428",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-15T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111529",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-15T20:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026111530",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-15T20:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112031",
-    "league": "SPHL",
-    "team": "Macon Mayhem",
-    "opponent": "Roanoke Rail Yard Dawgs",
-    "arena": "Macon Coliseum",
-    "city": "Macon, Georgia",
-    "date": "2026-11-21T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112032",
-    "league": "SPHL",
-    "team": "Athens Rock Lobsters",
-    "opponent": "Pensacola Ice Flyers",
-    "arena": "Akins Ford Arena",
-    "city": "Athens, Georgia",
-    "date": "2026-11-21T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112033",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Fayetteville Marksmen",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-21T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112034",
-    "league": "SPHL",
-    "team": "Birmingham Bulls",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Pelham Civic Complex",
-    "city": "Pelham, Alabama",
-    "date": "2026-11-21T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112035",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-21T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112136",
-    "league": "SPHL",
-    "team": "Macon Mayhem",
-    "opponent": "Roanoke Rail Yard Dawgs",
-    "arena": "Macon Coliseum",
-    "city": "Macon, Georgia",
-    "date": "2026-11-21T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112137",
-    "league": "SPHL",
-    "team": "Athens Rock Lobsters",
-    "opponent": "Pensacola Ice Flyers",
-    "arena": "Akins Ford Arena",
-    "city": "Athens, Georgia",
-    "date": "2026-11-22T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112138",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Fayetteville Marksmen",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-22T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112139",
-    "league": "SPHL",
-    "team": "Birmingham Bulls",
-    "opponent": "Pee Dee IceCats",
-    "arena": "Pelham Civic Complex",
-    "city": "Pelham, Alabama",
-    "date": "2026-11-22T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112140",
-    "league": "SPHL",
-    "team": "Evansville Thunderbolts",
-    "opponent": "Peoria Rivermen",
-    "arena": "Ford Center",
-    "city": "Evansville, Indiana",
-    "date": "2026-11-22T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112141",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-22T00:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112242",
-    "league": "SPHL",
-    "team": "Macon Mayhem",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Macon Coliseum",
-    "city": "Macon, Georgia",
-    "date": "2026-11-22T20:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112243",
-    "league": "SPHL",
-    "team": "Evansville Thunderbolts",
-    "opponent": "Quad City Storm",
-    "arena": "Ford Center",
-    "city": "Evansville, Indiana",
-    "date": "2026-11-22T20:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112244",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-22T20:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112545",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Macon Mayhem",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-26T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112546",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-26T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112547",
-    "league": "SPHL",
-    "team": "Athens Rock Lobsters",
-    "opponent": "Birmingham Bulls",
-    "arena": "Akins Ford Arena",
-    "city": "Athens, Georgia",
-    "date": "2026-11-26T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112548",
-    "league": "SPHL",
-    "team": "Quad City Storm",
-    "opponent": "Peoria Rivermen",
-    "arena": "Vibrant Arena at The MARK",
-    "city": "Moline, Illinois",
-    "date": "2026-11-25T23:10:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112549",
-    "league": "SPHL",
-    "team": "Pensacola Ice Flyers",
-    "opponent": "Huntsville Havoc",
-    "arena": "Pensacola Bay Center",
-    "city": "Pensacola, Florida",
-    "date": "2026-11-26T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112650",
-    "league": "SPHL",
-    "team": "Pee Dee IceCats",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Florence Center",
-    "city": "Florence, South Carolina",
-    "date": "2026-11-27T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112651",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-27T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112752",
-    "league": "SPHL",
-    "team": "Knoxville Ice Bears",
-    "opponent": "Athens Rock Lobsters",
-    "arena": "Knoxville Civic Coliseum",
-    "city": "Knoxville, Tennessee",
-    "date": "2026-11-27T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112753",
-    "league": "SPHL",
-    "team": "Roanoke Rail Yard Dawgs",
-    "opponent": "Fayetteville Marksmen",
-    "arena": "Berglund Center",
-    "city": "Roanoke, Virginia",
-    "date": "2026-11-28T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112754",
-    "league": "SPHL",
-    "team": "Pee Dee IceCats",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Florence Center",
-    "city": "Florence, South Carolina",
-    "date": "2026-11-28T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112755",
-    "league": "SPHL",
-    "team": "Huntsville Havoc",
-    "opponent": "Pensacola Ice Flyers",
-    "arena": "Polaris Ice at Propst Arena",
-    "city": "Huntsville, Alabama",
-    "date": "2026-11-28T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112756",
-    "league": "SPHL",
-    "team": "Birmingham Bulls",
-    "opponent": "Macon Mayhem",
-    "arena": "Pelham Civic Complex",
-    "city": "Pelham, Alabama",
-    "date": "2026-11-28T00:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112757",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Quad City Storm",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-28T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112858",
-    "league": "SPHL",
-    "team": "Macon Mayhem",
-    "opponent": "Knoxville Ice Bears",
-    "arena": "Macon Coliseum",
-    "city": "Macon, Georgia",
-    "date": "2026-11-28T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112859",
-    "league": "SPHL",
-    "team": "Fayetteville Marksmen",
-    "opponent": "Roanoke Rail Yard Dawgs",
-    "arena": "Crown Coliseum",
-    "city": "Fayetteville, North Carolina",
-    "date": "2026-11-28T23:00:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112860",
-    "league": "SPHL",
-    "team": "Pee Dee IceCats",
-    "opponent": "Evansville Thunderbolts",
-    "arena": "Florence Center",
-    "city": "Florence, South Carolina",
-    "date": "2026-11-29T00:15:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112861",
-    "league": "SPHL",
-    "team": "Pensacola Ice Flyers",
-    "opponent": "Birmingham Bulls",
-    "arena": "Pensacola Bay Center",
-    "city": "Pensacola, Florida",
-    "date": "2026-11-29T00:05:00Z"
-  },
-  
-  {
-    "id": "sphl_2026112862",
-    "league": "SPHL",
-    "team": "Peoria Rivermen",
-    "opponent": "Quad City Storm",
-    "arena": "Peoria Civic Center",
-    "city": "Peoria, Illinois",
-    "date": "2026-11-29T00:15:00Z"
-  },
-
-  {
-  "id": "sphl_2026120401",
-  "league": "SPHL",
-  "team": "Macon Mayhem",
-  "opponent": "Peoria Rivermen",
-  "arena": "Macon Coliseum",
-  "city": "Macon, Georgia",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026120402",
-  "league": "SPHL",
-  "team": "Fayetteville Marksmen",
-  "opponent": "Roanoke Rail Yard Dawgs",
-  "arena": "Crown Coliseum",
-  "city": "Fayetteville, North Carolina",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026120403",
-  "league": "SPHL",
-  "team": "Pee Dee IceCats",
-  "opponent": "Athens Rock Lobsters",
-  "arena": "Florence Center",
-  "city": "Florence, South Carolina",
-  "date": "2026-12-05T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026120404",
-  "league": "SPHL",
-  "team": "Knoxville Ice Bears",
-  "opponent": "Quad City Storm",
-  "arena": "Knoxville Civic Coliseum",
-  "city": "Knoxville, Tennessee",
-  "date": "2026-12-05T00:30:00Z"
-},
-
-{
-  "id": "sphl_2026120405",
-  "league": "SPHL",
-  "team": "Birmingham Bulls",
-  "opponent": "Pensacola Ice Flyers",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026120406",
-  "league": "SPHL",
-  "team": "Huntsville Havoc",
-  "opponent": "Evansville Thunderbolts",
-  "arena": "Polaris Ice at Propst Arena",
-  "city": "Huntsville, Alabama",
-  "date": "2026-12-05T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026120507",
-  "league": "SPHL",
-  "team": "Macon Mayhem",
-  "opponent": "Peoria Rivermen",
-  "arena": "Macon Coliseum",
-  "city": "Macon, Georgia",
-  "date": "2026-12-05T23:00:00Z"
-},
-
-{
-  "id": "sphl_2026120508",
-  "league": "SPHL",
-  "team": "Fayetteville Marksmen",
-  "opponent": "Knoxville Ice Bears",
-  "arena": "Crown Coliseum",
-  "city": "Fayetteville, North Carolina",
-  "date": "2026-12-05T23:00:00Z"
-},
-
-{
-  "id": "sphl_2026120509",
-  "league": "SPHL",
-  "team": "Athens Rock Lobsters",
-  "opponent": "Quad City Storm",
-  "arena": "Akins Ford Arena",
-  "city": "Athens, Georgia",
-  "date": "2026-12-06T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026120510",
-  "league": "SPHL",
-  "team": "Pee Dee IceCats",
-  "opponent": "Roanoke Rail Yard Dawgs",
-  "arena": "Florence Center",
-  "city": "Florence, South Carolina",
-  "date": "2026-12-06T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026120511",
-  "league": "SPHL",
-  "team": "Evansville Thunderbolts",
-  "opponent": "Huntsville Havoc",
-  "arena": "Ford Center",
-  "city": "Evansville, Indiana",
-  "date": "2026-12-06T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026120512",
-  "league": "SPHL",
-  "team": "Pensacola Ice Flyers",
-  "opponent": "Birmingham Bulls",
-  "arena": "Pensacola Bay Center",
-  "city": "Pensacola, Florida",
-  "date": "2026-12-06T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026120613",
-  "league": "SPHL",
-  "team": "Athens Rock Lobsters",
-  "opponent": "Quad City Storm",
-  "arena": "Akins Ford Arena",
-  "city": "Athens, Georgia",
-  "date": "2026-12-06T21:05:00Z"
-},
-
-{
-  "id": "sphl_2026121114",
-  "league": "SPHL",
-  "team": "Athens Rock Lobsters",
-  "opponent": "Macon Mayhem",
-  "arena": "Akins Ford Arena",
-  "city": "Athens, Georgia",
-  "date": "2026-12-12T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121115",
-  "league": "SPHL",
-  "team": "Pee Dee IceCats",
-  "opponent": "Roanoke Rail Yard Dawgs",
-  "arena": "Florence Center",
-  "city": "Florence, South Carolina",
-  "date": "2026-12-12T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026121116",
-  "league": "SPHL",
-  "team": "Huntsville Havoc",
-  "opponent": "Quad City Storm",
-  "arena": "Polaris Ice at Propst Arena",
-  "city": "Huntsville, Alabama",
-  "date": "2026-12-12T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121117",
-  "league": "SPHL",
-  "team": "Evansville Thunderbolts",
-  "opponent": "Fayetteville Marksmen",
-  "arena": "Ford Center",
-  "city": "Evansville, Indiana",
-  "date": "2026-12-12T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121118",
-  "league": "SPHL",
-  "team": "Peoria Rivermen",
-  "opponent": "Pensacola Ice Flyers",
-  "arena": "Peoria Civic Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-12T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026121219",
-  "league": "SPHL",
-  "team": "Roanoke Rail Yard Dawgs",
-  "opponent": "Knoxville Ice Bears",
-  "arena": "Berglund Center",
-  "city": "Roanoke, Virginia",
-  "date": "2026-12-13T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121220",
-  "league": "SPHL",
-  "team": "Athens Rock Lobsters",
-  "opponent": "Macon Mayhem",
-  "arena": "Akins Ford Arena",
-  "city": "Athens, Georgia",
-  "date": "2026-12-13T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121221",
-  "league": "SPHL",
-  "team": "Pee Dee IceCats",
-  "opponent": "Birmingham Bulls",
-  "arena": "Florence Center",
-  "city": "Florence, South Carolina",
-  "date": "2026-12-13T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026121222",
-  "league": "SPHL",
-  "team": "Huntsville Havoc",
-  "opponent": "Quad City Storm",
-  "arena": "Polaris Ice at Propst Arena",
-  "city": "Huntsville, Alabama",
-  "date": "2026-12-13T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121223",
-  "league": "SPHL",
-  "team": "Evansville Thunderbolts",
-  "opponent": "Fayetteville Marksmen",
-  "arena": "Ford Center",
-  "city": "Evansville, Indiana",
-  "date": "2026-12-13T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121224",
-  "league": "SPHL",
-  "team": "Peoria Rivermen",
-  "opponent": "Pensacola Ice Flyers",
-  "arena": "Peoria Civic Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-13T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026121325",
-  "league": "SPHL",
-  "team": "Birmingham Bulls",
-  "opponent": "Evansville Thunderbolts",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-13T19:00:00Z"
-},
-
-{
-  "id": "sphl_2026121326",
-  "league": "SPHL",
-  "team": "Peoria Rivermen",
-  "opponent": "Pensacola Ice Flyers",
-  "arena": "Peoria Civic Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-13T20:15:00Z"
-},
-
-{
-  "id": "sphl_2026121727",
-  "league": "SPHL",
-  "team": "Peoria Rivermen",
-  "opponent": "Quad City Storm",
-  "arena": "Peoria Civic Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-17T15:30:00Z"
-},
-
-{
-  "id": "sphl_2026121728",
-  "league": "SPHL",
-  "team": "Macon Mayhem",
-  "opponent": "Pee Dee IceCats",
-  "arena": "Macon Coliseum",
-  "city": "Macon, Georgia",
-  "date": "2026-12-18T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121829",
-  "league": "SPHL",
-  "team": "Macon Mayhem",
-  "opponent": "Pensacola Ice Flyers",
-  "arena": "Macon Coliseum",
-  "city": "Macon, Georgia",
-  "date": "2026-12-19T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121830",
-  "league": "SPHL",
-  "team": "Fayetteville Marksmen",
-  "opponent": "Pee Dee IceCats",
-  "arena": "Crown Coliseum",
-  "city": "Fayetteville, North Carolina",
-  "date": "2026-12-19T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121831",
-  "league": "SPHL",
-  "team": "Roanoke Rail Yard Dawgs",
-  "opponent": "Huntsville Havoc",
-  "arena": "Berglund Center",
-  "city": "Roanoke, Virginia",
-  "date": "2026-12-19T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121832",
-  "league": "SPHL",
-  "team": "Birmingham Bulls",
-  "opponent": "Knoxville Ice Bears",
-  "arena": "Pelham Civic Complex",
-  "city": "Pelham, Alabama",
-  "date": "2026-12-19T00:00:00Z"
-},
-
-{
-  "id": "sphl_2026121833",
-  "league": "SPHL",
-  "team": "Evansville Thunderbolts",
-  "opponent": "Peoria Rivermen",
-  "arena": "Ford Center",
-  "city": "Evansville, Indiana",
-  "date": "2026-12-19T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121834",
-  "league": "SPHL",
-  "team": "Quad City Storm",
-  "opponent": "Athens Rock Lobsters",
-  "arena": "Vibrant Arena at The MARK",
-  "city": "Moline, Illinois",
-  "date": "2026-12-19T00:10:00Z"
-},
-
-{
-  "id": "sphl_2026121935",
-  "league": "SPHL",
-  "team": "Fayetteville Marksmen",
-  "opponent": "Pee Dee IceCats",
-  "arena": "Crown Coliseum",
-  "city": "Fayetteville, North Carolina",
-  "date": "2026-12-19T23:00:00Z"
-},
-
-{
-  "id": "sphl_2026121936",
-  "league": "SPHL",
-  "team": "Roanoke Rail Yard Dawgs",
-  "opponent": "Huntsville Havoc",
-  "arena": "Berglund Center",
-  "city": "Roanoke, Virginia",
-  "date": "2026-12-20T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121937",
-  "league": "SPHL",
-  "team": "Knoxville Ice Bears",
-  "opponent": "Birmingham Bulls",
-  "arena": "Knoxville Civic Coliseum",
-  "city": "Knoxville, Tennessee",
-  "date": "2026-12-20T00:30:00Z"
-},
-
-{
-  "id": "sphl_2026121938",
-  "league": "SPHL",
-  "team": "Pensacola Ice Flyers",
-  "opponent": "Macon Mayhem",
-  "arena": "Pensacola Bay Center",
-  "city": "Pensacola, Florida",
-  "date": "2026-12-20T00:05:00Z"
-},
-
-{
-  "id": "sphl_2026121939",
-  "league": "SPHL",
-  "team": "Quad City Storm",
-  "opponent": "Athens Rock Lobsters",
-  "arena": "Vibrant Arena at The MARK",
-  "city": "Moline, Illinois",
-  "date": "2026-12-20T00:10:00Z"
-},
-
-{
-  "id": "sphl_2026121940",
-  "league": "SPHL",
-  "team": "Peoria Rivermen",
-  "opponent": "Evansville Thunderbolts",
-  "arena": "Peoria Civic Center",
-  "city": "Peoria, Illinois",
-  "date": "2026-12-20T00:15:00Z"
-},
-
-{
-  "id": "sphl_2026122041",
-  "league": "SPHL",
-  "team": "Knoxville Ice Bears",
-  "opponent": "Roanoke Rail Yard Dawgs",
-  "arena": "Knoxville Civic Coliseum",
-  "city": "Knoxville, Tennessee",
-  "date": "2026-12-20T20:00:00Z"
-},
-
-{
-  "id": "sphl_2026122042",
-  "league": "SPHL",
-  "team": "Huntsville Havoc",
-  "opponent": "Birmingham Bulls",
-  "arena": "Polaris Ice at Propst Arena",
-  "city": "Huntsville, Alabama",
-  "date": "2026-12-20T22:00:00Z"
-},
-
 {
   "id": "sphl_2026122343",
   "league": "SPHL",
@@ -1247,5 +207,2071 @@
   "arena": "Ford Center",
   "city": "Evansville, Indiana",
   "date": "2027-01-01T00:05:00Z"
+},
+  {
+  "id": "sphl_2027010101",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-02T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010102",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Peoria Rivermen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-01-02T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027010103",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-02T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010104",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Birmingham Bulls",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-01-02T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027010205",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Huntsville Havoc",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-02T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027010206",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-03T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010207",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Peoria Rivermen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-01-03T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027010208",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-03T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027010209",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-03T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010210",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Birmingham Bulls",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-01-03T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027010311",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-03T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027010812",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Quad City Storm",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027010813",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027010814",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Peoria Rivermen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-09T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010815",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027010816",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-09T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027010917",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Quad City Storm",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-09T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027010918",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-01-09T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027010919",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Peoria Rivermen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-10T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027010920",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-10T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027010921",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027010922",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-10T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027011023",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Quad City Storm",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-10T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027011024",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Birmingham Bulls",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-10T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027011025",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-10T21:05:00Z"
+},
+
+{
+  "id": "sphl_2027011426",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-01-15T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027011527",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-16T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027011528",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Macon Mayhem",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-01-16T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027011529",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Birmingham Bulls",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-16T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027011530",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-16T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027011531",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-16T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027011532",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Quad City Storm",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-16T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027011633",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-17T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027011634",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Macon Mayhem",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-01-17T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027011635",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Birmingham Bulls",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-17T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027011636",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-17T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027011637",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-17T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027011638",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Peoria Rivermen",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-01-17T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027011739",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Quad City Storm",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-17T20:15:00Z"
+},
+
+{
+  "id": "sphl_2027011740",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-17T21:05:00Z"
+},
+
+{
+  "id": "sphl_2027011841",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Huntsville Havoc",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-18T18:00:00Z"
+},
+
+{
+  "id": "sphl_2027012242",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Quad City Storm",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012243",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012244",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Birmingham Bulls",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-23T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027012245",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-23T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012246",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Macon Mayhem",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-23T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012247",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-23T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027012348",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Quad City Storm",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-01-23T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027012349",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-01-24T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027012350",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012351",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-01-24T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012352",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Macon Mayhem",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-24T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012353",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-24T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027012454",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Quad City Storm",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-01-24T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027012455",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-24T21:05:00Z"
+},
+
+{
+  "id": "sphl_2027012456",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-01-25T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012857",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-01-29T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012958",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012959",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012960",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-30T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027012961",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Huntsville Havoc",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012962",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-30T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027012963",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Peoria Rivermen",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-01-30T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027013064",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-01-30T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027013065",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027013066",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-01-31T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027013067",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Huntsville Havoc",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027013068",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-31T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027013069",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Peoria Rivermen",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-01-31T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027013170",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-01-31T21:05:00Z"
+},
+  {
+  "id": "sphl_2027020401",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-05T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027020502",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027020503",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027020504",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Peoria Rivermen",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-06T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020505",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Birmingham Bulls",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-02-06T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020506",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-02-06T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027020507",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Quad City Storm",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-02-06T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020608",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-06T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027020609",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-02-06T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027020610",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Peoria Rivermen",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-07T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020611",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Birmingham Bulls",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-02-07T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020612",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-02-07T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027020613",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Quad City Storm",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-02-07T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027020714",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-07T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027020715",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Huntsville Havoc",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-07T21:05:00Z"
+},
+
+{
+  "id": "sphl_2027020716",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Peoria Rivermen",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-08T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021117",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-11T16:00:00Z"
+},
+
+{
+  "id": "sphl_2027021218",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-13T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027021219",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Macon Mayhem",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-13T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027021220",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021221",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Quad City Storm",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-02-13T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021222",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Peoria Rivermen",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-02-13T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021223",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-13T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021324",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-14T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027021325",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Macon Mayhem",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-14T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027021326",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021327",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Quad City Storm",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-02-14T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021328",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-14T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021329",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-02-14T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027021530",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Huntsville Havoc",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-02-15T18:00:00Z"
+},
+
+{
+  "id": "sphl_2027021531",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Peoria Rivermen",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-02-15T19:10:00Z"
+},
+
+{
+  "id": "sphl_2027021732",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Macon Mayhem",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-17T15:35:00Z"
+},
+
+{
+  "id": "sphl_2027021833",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-02-19T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021934",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021935",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-20T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027021936",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Birmingham Bulls",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-20T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027021937",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-20T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027021938",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-02-20T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027021939",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Huntsville Havoc",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-02-20T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027022040",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-02-20T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027022041",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-20T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027022042",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Birmingham Bulls",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-02-21T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022043",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-21T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027022044",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Huntsville Havoc",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-02-21T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027022145",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-02-21T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027022146",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-02-21T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027022147",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Birmingham Bulls",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-02-21T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027022448",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-02-24T15:30:00Z"
+},
+
+{
+  "id": "sphl_2027022649",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-02-27T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022650",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-27T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027022651",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Macon Mayhem",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-02-27T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027022652",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Peoria Rivermen",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-02-27T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022653",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-27T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022654",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Huntsville Havoc",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-02-27T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027022755",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-02-28T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022756",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-28T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027022757",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Macon Mayhem",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-02-28T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027022758",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-28T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027022759",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Huntsville Havoc",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-02-28T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027022760",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-02-28T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027022861",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-02-28T20:15:00Z"
+},
+
+{
+  "id": "sphl_2027022862",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Quad City Storm",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-02-28T20:15:00Z"
+},
+
+{
+  "id": "sphl_2027022863",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-02-28T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027022864",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Birmingham Bulls",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-02-28T21:05:00Z"
+},
+{
+  "id": "sphl_2027030201",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-03T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027030402",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-04T15:30:00Z"
+},
+
+{
+  "id": "sphl_2027030403",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-03-05T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027030504",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-06T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027030505",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-03-06T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027030506",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-06T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027030507",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-03-06T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027030508",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-03-06T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027030509",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Birmingham Bulls",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-06T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027030610",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-06T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027030611",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-07T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027030612",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-03-07T00:30:00Z"
+},
+
+{
+  "id": "sphl_2027030613",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-03-07T00:10:00Z"
+},
+
+{
+  "id": "sphl_2027030614",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Birmingham Bulls",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-07T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027030715",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-03-07T20:00:00Z"
+},
+
+{
+  "id": "sphl_2027030716",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Birmingham Bulls",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-07T20:15:00Z"
+},
+
+{
+  "id": "sphl_2027030717",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Huntsville Havoc",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-03-07T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027031118",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-03-11T15:00:00Z"
+},
+
+{
+  "id": "sphl_2027031219",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Huntsville Havoc",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-03-13T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027031220",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Peoria Rivermen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-03-13T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031221",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-13T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031222",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Macon Mayhem",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-13T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027031223",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Quad City Storm",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-03-13T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027031224",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-03-13T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031325",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Huntsville Havoc",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-03-13T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027031326",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Peoria Rivermen",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-03-14T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031327",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-14T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031328",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Macon Mayhem",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-14T00:15:00Z"
+},
+
+{
+  "id": "sphl_2027031329",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Quad City Storm",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-03-14T00:00:00Z"
+},
+
+{
+  "id": "sphl_2027031330",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-03-14T00:05:00Z"
+},
+
+{
+  "id": "sphl_2027031431",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Quad City Storm",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-14T20:05:00Z"
+},
+
+{
+  "id": "sphl_2027031432",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Peoria Rivermen",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-03-14T21:00:00Z"
+},
+
+{
+  "id": "sphl_2027031733",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-17T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027031934",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-19T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027031935",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-03-19T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027031936",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-03-19T23:30:00Z"
+},
+
+{
+  "id": "sphl_2027031937",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Peoria Rivermen",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-03-19T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027031938",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-03-19T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027031939",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Quad City Storm",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-03-19T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032040",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-20T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027032041",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-20T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032042",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-03-20T23:30:00Z"
+},
+
+{
+  "id": "sphl_2027032043",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Peoria Rivermen",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-03-20T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027032044",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-03-20T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027032045",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Quad City Storm",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-03-20T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032146",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Peoria Rivermen",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-03-21T19:00:00Z"
+},
+
+{
+  "id": "sphl_2027032147",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-03-21T18:10:00Z"
+},
+
+{
+  "id": "sphl_2027032148",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Birmingham Bulls",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-21T21:00:00Z"
+},
+
+{
+  "id": "sphl_2027032549",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-03-25T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027032650",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Birmingham Bulls",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-03-26T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027032651",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Huntsville Havoc",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-26T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032652",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-03-26T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032653",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-03-26T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032654",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Macon Mayhem",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-03-26T23:10:00Z"
+},
+
+{
+  "id": "sphl_2027032655",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-26T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027032756",
+  "league": "SPHL",
+  "team": "Fayetteville Marksmen",
+  "opponent": "Birmingham Bulls",
+  "arena": "Crown Coliseum",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-03-27T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027032757",
+  "league": "SPHL",
+  "team": "Athens Rock Lobsters",
+  "opponent": "Huntsville Havoc",
+  "arena": "Akins Ford Arena",
+  "city": "Athens, Georgia",
+  "date": "2027-03-27T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032758",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Roanoke Rail Yard Dawgs",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-03-27T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032759",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Pee Dee IceCats",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-03-27T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027032760",
+  "league": "SPHL",
+  "team": "Quad City Storm",
+  "opponent": "Macon Mayhem",
+  "arena": "Vibrant Arena at The MARK",
+  "city": "Moline, Illinois",
+  "date": "2027-03-27T23:10:00Z"
+},
+
+{
+  "id": "sphl_2027032761",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-03-27T23:15:00Z"
+},  
+  {
+  "id": "sphl_2027040201",
+  "league": "SPHL",
+  "team": "Knoxville Ice Bears",
+  "opponent": "Huntsville Havoc",
+  "arena": "Knoxville Civic Coliseum",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-04-02T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027040202",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-04-02T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027040203",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Quad City Storm",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-04-02T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027040204",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-04-02T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027040205",
+  "league": "SPHL",
+  "team": "Pensacola Ice Flyers",
+  "opponent": "Birmingham Bulls",
+  "arena": "Pensacola Bay Center",
+  "city": "Pensacola, Florida",
+  "date": "2027-04-02T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027040206",
+  "league": "SPHL",
+  "team": "Peoria Rivermen",
+  "opponent": "Evansville Thunderbolts",
+  "arena": "Peoria Civic Center",
+  "city": "Peoria, Illinois",
+  "date": "2027-04-02T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027040307",
+  "league": "SPHL",
+  "team": "Huntsville Havoc",
+  "opponent": "Knoxville Ice Bears",
+  "arena": "Polaris Ice at Propst Arena",
+  "city": "Huntsville, Alabama",
+  "date": "2027-04-03T21:00:00Z"
+},
+
+{
+  "id": "sphl_2027040308",
+  "league": "SPHL",
+  "team": "Macon Mayhem",
+  "opponent": "Athens Rock Lobsters",
+  "arena": "Macon Coliseum",
+  "city": "Macon, Georgia",
+  "date": "2027-04-03T22:00:00Z"
+},
+
+{
+  "id": "sphl_2027040309",
+  "league": "SPHL",
+  "team": "Roanoke Rail Yard Dawgs",
+  "opponent": "Quad City Storm",
+  "arena": "Berglund Center",
+  "city": "Roanoke, Virginia",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "sphl_2027040310",
+  "league": "SPHL",
+  "team": "Pee Dee IceCats",
+  "opponent": "Fayetteville Marksmen",
+  "arena": "Florence Center",
+  "city": "Florence, South Carolina",
+  "date": "2027-04-03T23:15:00Z"
+},
+
+{
+  "id": "sphl_2027040311",
+  "league": "SPHL",
+  "team": "Birmingham Bulls",
+  "opponent": "Pensacola Ice Flyers",
+  "arena": "Pelham Civic Complex",
+  "city": "Pelham, Alabama",
+  "date": "2027-04-03T23:00:00Z"
+},
+
+{
+  "id": "sphl_2027040312",
+  "league": "SPHL",
+  "team": "Evansville Thunderbolts",
+  "opponent": "Peoria Rivermen",
+  "arena": "Ford Center",
+  "city": "Evansville, Indiana",
+  "date": "2027-04-03T23:05:00Z"
 }
 ]
