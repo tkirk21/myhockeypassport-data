@@ -1425,6 +1425,15 @@
   "city": "Boston, Massachusetts",
   "date": "2027-04-14T23:00:00Z"
 },
+  {
+  "id": "pwhl_2027041315",
+  "league": "PWHL",
+  "team": "Vegas Vanguards",
+  "opponent": "Detroit Clutch",
+  "arena": "Lee's Family Forum",
+  "city": "Henderson, Nevada",
+  "date": "2027-04-14T02:00:00Z"
+},
 
 {
   "id": "pwhl_2027041616",
