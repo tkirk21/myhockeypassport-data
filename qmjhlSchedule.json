@@ -1,1345 +1,4 @@
 [
-  {
-  "id": "qmjhl_2026110507",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Moncton Wildcats",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-11-05T22:30:00Z"
-},
-{
-  "id": "qmjhl_2026110508",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-06T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110509",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Rimouski Océanic",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-06T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110610",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Moncton Wildcats",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-11-06T22:30:00Z"
-},
-{
-  "id": "qmjhl_2026110611",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-06T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026110612",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Rimouski Océanic",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-11-07T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110613",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-11-07T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110614",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-07T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110615",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Shawinigan Cataractes",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-11-07T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026110716",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-11-07T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026110717",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-11-07T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026110718",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-07T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026110719",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-07T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026110720",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-07T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026110821",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-08T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026110822",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-08T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026110823",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Quebec Remparts",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-11-08T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026110824",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-08T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026110825",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-11-08T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026110826",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-08T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026110827",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-08T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111128",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Quebec Remparts",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-11T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111229",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Quebec Remparts",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-11-12T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111230",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-13T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111231",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-11-13T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111332",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-13T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111333",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-11-14T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111334",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Rimouski Océanic",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-13T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111335",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Shawinigan Cataractes",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-14T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111336",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-14T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111337",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-11-14T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111438",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-11-14T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111439",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-14T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111440",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-11-14T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111441",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Rimouski Océanic",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-14T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111442",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-11-15T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111443",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Quebec Remparts",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-14T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111544",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-15T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026111545",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Quebec Remparts",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-15T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026111546",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Rimouski Océanic",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-11-15T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026111547",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-11-15T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026111548",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-15T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111549",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-15T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111550",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-15T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026111851",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-11-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111952",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-19T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026111953",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-11-20T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026111954",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-11-20T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112055",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-20T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026112056",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-11-20T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026112057",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112058",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112059",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112060",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Ottawa 67's",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112061",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112062",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112063",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Halifax Mooseheads",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-11-21T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112164",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Moncton Wildcats",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-11-21T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112165",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-11-21T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112166",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Halifax Mooseheads",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-21T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112267",
-  "league": "QMJHL",
-  "team": "Kingston Frontenacs",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Slush Puppie Place",
-  "city": "Kingston, Ontario",
-  "date": "2026-11-22T19:05:00Z"
-},
-{
-  "id": "qmjhl_2026112268",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-11-22T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112269",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Quebec Remparts",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-11-22T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112270",
-  "league": "QMJHL",
-  "team": "Ottawa 67's",
-  "opponent": "Gatineau Olympiques",
-  "arena": "TD Place",
-  "city": "Ottawa, Ontario",
-  "date": "2026-11-22T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112271",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-11-22T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112272",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-11-22T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112273",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Halifax Mooseheads",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-22T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112574",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Shawinigan Cataractes",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-11-26T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112575",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-11-26T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112676",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-11-26T22:30:00Z"
-},
-{
-  "id": "qmjhl_2026112677",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-11-27T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112678",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-11-27T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112679",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-27T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112780",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-11-27T22:30:00Z"
-},
-{
-  "id": "qmjhl_2026112781",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112782",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Moncton Wildcats",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-27T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026112783",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112784",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112785",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112786",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112787",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-28T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026112888",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-11-28T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112889",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-11-28T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112890",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-11-28T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112991",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-11-29T18:00:00Z"
-},
-{
-  "id": "qmjhl_2026112992",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Moncton Wildcats",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-11-29T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112993",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-11-29T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112994",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-11-29T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026112995",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-11-29T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026112996",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-11-29T21:00:00Z"
-},
-  {
-  "id": "qmjhl_2026120301",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-12-04T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026120402",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-12-04T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026120403",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-12-04T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026120404",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Halifax Mooseheads",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-12-04T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026120405",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Rimouski Océanic",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-12-05T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026120406",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-12-05T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026120407",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Shawinigan Cataractes",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-12-05T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026120508",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-12-05T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026120509",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-12-05T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026120510",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Rimouski Océanic",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-12-05T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026120511",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-12-05T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026120512",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-12-05T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026120513",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-12-05T22:30:00Z"
-},
-{
-  "id": "qmjhl_2026120514",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-12-05T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026120615",
-  "league": "QMJHL",
-  "team": "Newfoundland Regiment",
-  "opponent": "Cape Breton Eagles",
-  "arena": "Mary Brown's Centre",
-  "city": "St. John's, Newfoundland and Labrador",
-  "date": "2026-12-06T18:30:00Z"
-},
-{
-  "id": "qmjhl_2026120616",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-12-06T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026120617",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-12-06T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026120618",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-12-06T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026120619",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-12-06T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026120620",
-  "league": "QMJHL",
-  "team": "Sherbrooke Phoenix",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Palais des Sports Léopold-Drolet",
-  "city": "Sherbrooke, Quebec",
-  "date": "2026-12-06T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026120621",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-12-06T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026120922",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Newfoundland Regiment",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-12-09T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121023",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Halifax Mooseheads",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-12-11T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121024",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Quebec Remparts",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-12-11T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121025",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-12-11T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121026",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Moncton Wildcats",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-12-11T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121127",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121128",
-  "league": "QMJHL",
-  "team": "Baie-Comeau Drakkar",
-  "opponent": "Quebec Remparts",
-  "arena": "Centre sportif Alcoa",
-  "city": "Baie-Comeau, Quebec",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121129",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121130",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Victoriaville Tigres",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121131",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121132",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-12-12T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121233",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Blainville-Boisbriand Armada",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-12-12T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121234",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-12-12T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121235",
-  "league": "QMJHL",
-  "team": "Val-d'Or Foreurs",
-  "opponent": "Moncton Wildcats",
-  "arena": "Centre Agnico Eagle",
-  "city": "Val-d'Or, Quebec",
-  "date": "2026-12-12T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121236",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-12-12T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121337",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-12-13T18:00:00Z"
-},
-{
-  "id": "qmjhl_2026121338",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-12-13T19:00:00Z"
-},
-{
-  "id": "qmjhl_2026121339",
-  "league": "QMJHL",
-  "team": "Quebec Remparts",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Centre Vidéotron",
-  "city": "Quebec City, Quebec",
-  "date": "2026-12-13T20:00:00Z"
-},
-{
-  "id": "qmjhl_2026121340",
-  "league": "QMJHL",
-  "team": "Rouyn-Noranda Huskies",
-  "opponent": "Moncton Wildcats",
-  "arena": "Aréna Glencore",
-  "city": "Rouyn-Noranda, Quebec",
-  "date": "2026-12-13T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121341",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-12-13T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121342",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Drummondville Voltigeurs",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-12-13T21:00:00Z"
-},
-{
-  "id": "qmjhl_2026121643",
-  "league": "QMJHL",
-  "team": "Charlottetown Islanders",
-  "opponent": "Saint John Sea Dogs",
-  "arena": "Eastlink Centre",
-  "city": "Charlottetown, Prince Edward Island",
-  "date": "2026-12-16T15:00:00Z"
-},
-{
-  "id": "qmjhl_2026121644",
-  "league": "QMJHL",
-  "team": "Cape Breton Eagles",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Centre 200",
-  "city": "Sydney, Nova Scotia",
-  "date": "2026-12-17T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121645",
-  "league": "QMJHL",
-  "team": "Chicoutimi Saguenéens",
-  "opponent": "Quebec Remparts",
-  "arena": "Centre Georges-Vézina",
-  "city": "Saguenay, Quebec",
-  "date": "2026-12-17T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121646",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Gatineau Olympiques",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-12-17T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121747",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Halifax Mooseheads",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-12-17T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121748",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-12-18T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121749",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-12-18T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121750",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-12-18T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121851",
-  "league": "QMJHL",
-  "team": "Moncton Wildcats",
-  "opponent": "Charlottetown Islanders",
-  "arena": "Avenir Centre",
-  "city": "Moncton, New Brunswick",
-  "date": "2026-12-18T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121852",
-  "league": "QMJHL",
-  "team": "Halifax Mooseheads",
-  "opponent": "Newfoundland Regiment",
-  "arena": "Scotiabank Centre",
-  "city": "Halifax, Nova Scotia",
-  "date": "2026-12-18T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121853",
-  "league": "QMJHL",
-  "team": "Saint John Sea Dogs",
-  "opponent": "Cape Breton Eagles",
-  "arena": "TD Station",
-  "city": "Saint John, New Brunswick",
-  "date": "2026-12-18T23:00:00Z"
-},
-{
-  "id": "qmjhl_2026121854",
-  "league": "QMJHL",
-  "team": "Rimouski Océanic",
-  "opponent": "Baie-Comeau Drakkar",
-  "arena": "Colisée Financière Sun Life",
-  "city": "Rimouski, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121855",
-  "league": "QMJHL",
-  "team": "Gatineau Olympiques",
-  "opponent": "Sherbrooke Phoenix",
-  "arena": "Centre Slush Puppie",
-  "city": "Gatineau, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121856",
-  "league": "QMJHL",
-  "team": "Shawinigan Cataractes",
-  "opponent": "Rouyn-Noranda Huskies",
-  "arena": "Centre Gervais Auto",
-  "city": "Shawinigan, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121857",
-  "league": "QMJHL",
-  "team": "Drummondville Voltigeurs",
-  "opponent": "Val-d'Or Foreurs",
-  "arena": "Centre Marcel Dionne",
-  "city": "Drummondville, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121858",
-  "league": "QMJHL",
-  "team": "Victoriaville Tigres",
-  "opponent": "Chicoutimi Saguenéens",
-  "arena": "Colisée Desjardins",
-  "city": "Victoriaville, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
-{
-  "id": "qmjhl_2026121859",
-  "league": "QMJHL",
-  "team": "Blainville-Boisbriand Armada",
-  "opponent": "Quebec Remparts",
-  "arena": "Centre Excellence Sports Rousseau",
-  "city": "Boisbriand, Quebec",
-  "date": "2026-12-19T00:00:00Z"
-},
 {
   "id": "qmjhl_2026122860",
   "league": "QMJHL",
@@ -1564,5 +223,2399 @@
   "arena": "Avenir Centre",
   "city": "Moncton, New Brunswick",
   "date": "2026-12-31T20:00:00Z"
-}
+},
+  {
+  "id": "qmjhl_2027010201",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-01-02T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027010202",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Charlottetown Islanders",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-01-02T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027010203",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-02T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010204",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-02T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010205",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-02T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010306",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-03T18:00:00Z"
+},
+{
+  "id": "qmjhl_2027010307",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Moncton Wildcats",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-03T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027010308",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Quebec Remparts",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-03T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027010309",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-03T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010310",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-03T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010311",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-01-03T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010412",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-01-04T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010713",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-08T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010714",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-07T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027010715",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Moncton Wildcats",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-08T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010716",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-08T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010717",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-01-08T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010818",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-08T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027010819",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-09T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010820",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-09T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010821",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-01-09T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010822",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-01-09T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010923",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-09T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010924",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-09T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010925",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-09T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027010926",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-09T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027010927",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-10T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027010928",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-09T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027011029",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-10T18:00:00Z"
+},
+{
+  "id": "qmjhl_2027011030",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-10T18:30:00Z"
+},
+{
+  "id": "qmjhl_2027011031",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-10T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027011032",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-10T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027011033",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-01-10T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027011034",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-10T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011035",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-10T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011036",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Moncton Wildcats",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-01-10T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011337",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-14T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011338",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-14T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011439",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-15T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011440",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-15T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011441",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-01-15T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011542",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Quebec Remparts",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-15T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027011543",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Moncton Wildcats",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-15T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027011544",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-16T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011545",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-16T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011546",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-16T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011547",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-01-16T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027011648",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-16T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011649",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-16T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011650",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-16T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011651",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-01-16T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011652",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Quebec Remparts",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-16T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027011653",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-01-16T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027011754",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Kingston Frontenacs",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-17T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027011755",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-17T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011756",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-17T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027011757",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-17T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027012058",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-20T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012059",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-01-21T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012060",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-21T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012061",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-21T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012162",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-22T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012163",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Moncton Wildcats",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-01-21T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012164",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-22T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012165",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Rimouski Océanic",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-22T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012266",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-23T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012267",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-22T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012268",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Rimouski Océanic",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-23T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012269",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-23T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012270",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "North Bay Batallion",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-01-23T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012271",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-23T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012372",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-23T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027012373",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Moncton Wildcats",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-23T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027012374",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-23T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012475",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Moncton Wildcats",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-01-24T18:30:00Z"
+},
+{
+  "id": "qmjhl_2027012476",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-24T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027012477",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Gatineau Olympiques",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-01-24T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027012478",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-24T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027012479",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-01-24T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027012480",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-01-24T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027012481",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-01-24T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027012482",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-24T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027012783",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-01-27T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012784",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-28T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012785",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-28T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012886",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-01-28T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012887",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-29T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012888",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-01-29T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012989",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-01-30T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012990",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-29T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027012991",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-30T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012992",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-30T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012993",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-01-30T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027012994",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-30T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027013095",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-01-30T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027013096",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-30T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027013097",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-01-30T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027013098",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-01-30T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027013199",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-01-31T19:00:00Z"
+},
+{
+  "id": "qmjhl_20270131100",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-01-31T19:00:00Z"
+},
+{
+  "id": "qmjhl_20270131101",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-01-31T20:00:00Z"
+},
+{
+  "id": "qmjhl_20270131102",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-01-31T20:00:00Z"
+},
+{
+  "id": "qmjhl_20270131103",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-01-31T20:00:00Z"
+},
+{
+  "id": "qmjhl_20270131104",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-01-31T20:00:00Z"
+},
+{
+  "id": "qmjhl_20270131105",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-01-31T20:00:00Z"
+},
+{
+  "id": "qmjhl_20270131106",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-01-31T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027020301",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-02-04T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020302",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-02-04T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020403",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Rimouski Océanic",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-04T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027020404",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-02-04T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027020405",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-05T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020506",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-02-05T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027020507",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020508",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020509",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020510",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020511",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Quebec Remparts",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020512",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020613",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-06T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027020614",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027020615",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027020616",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-02-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027020617",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-07T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020618",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-02-07T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027020719",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027020720",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Halifax Mooseheads",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-07T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027020721",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027020722",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-02-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027020723",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-07T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021024",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-11T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021025",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-11T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021126",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-02-11T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027021127",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-02-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021128",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021129",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021230",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-02-12T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027021231",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-02-12T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027021232",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021233",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-02-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021234",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021235",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-02-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021336",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021337",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-02-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021338",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-02-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021339",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021340",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-13T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027021441",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Quebec Remparts",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-02-14T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027021442",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-14T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027021443",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-02-14T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027021544",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Moncton Wildcats",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-15T18:00:00Z"
+},
+{
+  "id": "qmjhl_2027021545",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Cape Breton Eagles",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-15T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027021646",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-02-17T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021747",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-02-18T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021848",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Halifax Mooseheads",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-18T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027021849",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-19T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021850",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-19T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021851",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-02-19T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021852",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-19T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021953",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-20T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021954",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-02-20T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021955",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-02-20T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027021956",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Quebec Remparts",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-20T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022057",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-20T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022058",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-20T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022059",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-02-20T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022060",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-02-20T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027022061",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-02-20T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027022062",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-21T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022163",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-02-21T18:30:00Z"
+},
+{
+  "id": "qmjhl_2027022164",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-02-21T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027022165",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-02-21T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027022166",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-21T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027022167",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-21T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022168",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-21T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022169",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Sudbury Wolves",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-21T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022470",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-25T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022471",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-24T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027022472",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-02-25T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022473",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-02-25T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022674",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022675",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-02-26T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027022676",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Newfoundland Regiment",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-26T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027022677",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022678",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022679",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022680",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022681",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-02-27T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022782",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-02-27T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027022783",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-02-27T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022784",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-02-27T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022785",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-02-27T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022786",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-02-27T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022787",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-02-27T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027022788",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-02-28T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027022889",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-02-28T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027022890",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-02-28T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027022891",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-02-28T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027022892",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-02-28T21:00:00Z"
+},  
+{
+  "id": "qmjhl_2027030101",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-03-02T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030302",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Newfoundland Regiment",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-03-03T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027030303",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-03-03T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027030304",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-03-04T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030405",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-03-04T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027030406",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-03-05T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030407",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-05T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030408",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-03-05T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030409",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-03-05T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030510",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-03-05T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027030511",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-03-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030512",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-03-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030513",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-03-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030514",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-03-06T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027030615",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Charlottetown Islanders",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-03-06T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027030616",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-03-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027030617",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-03-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027030618",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-06T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027030619",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-06T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027030620",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-03-06T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027030721",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-07T18:30:00Z"
+},
+{
+  "id": "qmjhl_2027030722",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Victoriaville Tigres",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-03-07T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027030723",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-03-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027030724",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-03-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027030725",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-03-07T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027030726",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-03-07T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027030727",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-03-07T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027031028",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Shawinigan Cataractes",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-03-11T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031129",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Moncton Wildcats",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-03-11T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031130",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-03-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031131",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-03-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031132",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-03-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031133",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-03-12T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031234",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-12T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027031235",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-03-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031236",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-03-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031237",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-03-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031238",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-03-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031239",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-03-13T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031340",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Quebec Remparts",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027031341",
+  "league": "QMJHL",
+  "team": "Blainville-Boisbriand Armada",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Excellence Sports Rousseau",
+  "city": "Boisbriand, Quebec",
+  "date": "2027-03-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027031342",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-03-13T21:00:00Z"
+},
+{
+  "id": "qmjhl_2027031343",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-13T22:30:00Z"
+},
+{
+  "id": "qmjhl_2027031344",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Charlottetown Islanders",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-03-14T00:00:00Z"
+},
+{
+  "id": "qmjhl_2027031445",
+  "league": "QMJHL",
+  "team": "Cape Breton Eagles",
+  "opponent": "Moncton Wildcats",
+  "arena": "Centre 200",
+  "city": "Sydney, Nova Scotia",
+  "date": "2027-03-14T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027031446",
+  "league": "QMJHL",
+  "team": "Rimouski Océanic",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Colisée Financière Sun Life",
+  "city": "Rimouski, Quebec",
+  "date": "2027-03-14T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027031447",
+  "league": "QMJHL",
+  "team": "Gatineau Olympiques",
+  "opponent": "Rouyn-Noranda Huskies",
+  "arena": "Centre Slush Puppie",
+  "city": "Gatineau, Quebec",
+  "date": "2027-03-14T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027031448",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Val-d'Or Foreurs",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-14T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027031449",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-03-14T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027031450",
+  "league": "QMJHL",
+  "team": "Victoriaville Tigres",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Colisée Desjardins",
+  "city": "Victoriaville, Quebec",
+  "date": "2027-03-14T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027031951",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-19T21:30:00Z"
+},
+{
+  "id": "qmjhl_2027031952",
+  "league": "QMJHL",
+  "team": "Moncton Wildcats",
+  "opponent": "Saint John Sea Dogs",
+  "arena": "Avenir Centre",
+  "city": "Moncton, New Brunswick",
+  "date": "2027-03-19T22:00:00Z"
+},
+{
+  "id": "qmjhl_2027031953",
+  "league": "QMJHL",
+  "team": "Charlottetown Islanders",
+  "opponent": "Halifax Mooseheads",
+  "arena": "Eastlink Centre",
+  "city": "Charlottetown, Prince Edward Island",
+  "date": "2027-03-19T22:00:00Z"
+},
+{
+  "id": "qmjhl_2027031954",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Sherbrooke Phoenix",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031955",
+  "league": "QMJHL",
+  "team": "Chicoutimi Saguenéens",
+  "opponent": "Baie-Comeau Drakkar",
+  "arena": "Centre Georges-Vézina",
+  "city": "Saguenay, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031956",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031957",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031958",
+  "league": "QMJHL",
+  "team": "Drummondville Voltigeurs",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Centre Marcel Dionne",
+  "city": "Drummondville, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027031959",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-03-19T23:00:00Z"
+},
+{
+  "id": "qmjhl_2027032060",
+  "league": "QMJHL",
+  "team": "Newfoundland Regiment",
+  "opponent": "Cape Breton Eagles",
+  "arena": "Mary Brown's Centre",
+  "city": "St. John's, Newfoundland and Labrador",
+  "date": "2027-03-20T17:30:00Z"
+},
+{
+  "id": "qmjhl_2027032061",
+  "league": "QMJHL",
+  "team": "Halifax Mooseheads",
+  "opponent": "Moncton Wildcats",
+  "arena": "Scotiabank Centre",
+  "city": "Halifax, Nova Scotia",
+  "date": "2027-03-20T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027032062",
+  "league": "QMJHL",
+  "team": "Saint John Sea Dogs",
+  "opponent": "Charlottetown Islanders",
+  "arena": "TD Station",
+  "city": "Saint John, New Brunswick",
+  "date": "2027-03-20T19:00:00Z"
+},
+{
+  "id": "qmjhl_2027032063",
+  "league": "QMJHL",
+  "team": "Quebec Remparts",
+  "opponent": "Rimouski Océanic",
+  "arena": "Centre Vidéotron",
+  "city": "Quebec City, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027032064",
+  "league": "QMJHL",
+  "team": "Baie-Comeau Drakkar",
+  "opponent": "Chicoutimi Saguenéens",
+  "arena": "Centre sportif Alcoa",
+  "city": "Baie-Comeau, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027032065",
+  "league": "QMJHL",
+  "team": "Rouyn-Noranda Huskies",
+  "opponent": "Gatineau Olympiques",
+  "arena": "Aréna Glencore",
+  "city": "Rouyn-Noranda, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027032066",
+  "league": "QMJHL",
+  "team": "Shawinigan Cataractes",
+  "opponent": "Drummondville Voltigeurs",
+  "arena": "Centre Gervais Auto",
+  "city": "Shawinigan, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027032067",
+  "league": "QMJHL",
+  "team": "Val-d'Or Foreurs",
+  "opponent": "Victoriaville Tigres",
+  "arena": "Centre Agnico Eagle",
+  "city": "Val-d'Or, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+},
+{
+  "id": "qmjhl_2027032068",
+  "league": "QMJHL",
+  "team": "Sherbrooke Phoenix",
+  "opponent": "Blainville-Boisbriand Armada",
+  "arena": "Palais des Sports Léopold-Drolet",
+  "city": "Sherbrooke, Quebec",
+  "date": "2027-03-20T20:00:00Z"
+}  
 ]
